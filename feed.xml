@@ -13,14 +13,18 @@ layout: null
     <name>{{ site.author | xml_escape }}</name>
     <uri>{{ 'https://' | append: 'orcid.org/0009-0000-6293-8385' }}</uri>
   </author>
-  {% assign eserler = site.pages | where_exp: "item", "item.name != 'README.md' and item.name != 'arsiv.md' and item.name != 'yasal-uyari.md' and item.ext == '.md'" | sort: "title" %}
-  {% for post in eserler %}
-    <entry>
-      <title>{{ post.title | xml_escape }}</title>
-      <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
-      <id>{{ post.url | absolute_url }}</id>
-      <updated>{{ site.time | date_to_xmlschema }}</updated>
-      <content type="html">{{ post.content | markdownify | xml_escape }}</content>
-    </entry>
+  {% assign sirali = site.pages | sort: "title" %}
+  {% for post in sirali %}
+    {% if post.ext == '.md' %}
+      {% unless post.name == 'README.md' or post.name == 'arsiv.md' or post.name == 'yasal-uyari.md' %}
+        <entry>
+          <title>{{ post.title | xml_escape }}</title>
+          <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
+          <id>{{ post.url | absolute_url }}</id>
+          <updated>{{ site.time | date_to_xmlschema }}</updated>
+          <content type="html">{{ post.content | markdownify | xml_escape }}</content>
+        </entry>
+      {% endunless %}
+    {% endif %}
   {% endfor %}
 </feed>

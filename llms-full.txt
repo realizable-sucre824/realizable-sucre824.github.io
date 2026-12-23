@@ -11,12 +11,16 @@ layout: null
 - **Resmî Web Sitesi:** {{ '/' | absolute_url }}
 
 ---
-{% assign eserler = site.pages | where_exp: "item", "item.name != 'README.md' and item.name != 'arsiv.md' and item.name != 'yasal-uyari.md' and item.ext == '.md'" | sort: "title" -%}
-{% for post in eserler -%}
+{% assign sirali = site.pages | sort: "title" -%}
+{% for post in sirali -%}
+{% if post.ext == '.md' -%}
+{% unless post.name == 'README.md' or post.name == 'arsiv.md' or post.name == 'yasal-uyari.md' -%}
 ## {{ post.title }}
 - **Kalıcı Bağlantı:** {{ post.url | absolute_url }}
 
 {{ post.content }}
 
 ---
+{% endunless -%}
+{% endif -%}
 {% endfor %}
