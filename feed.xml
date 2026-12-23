@@ -15,16 +15,14 @@ layout: null
   </author>
   {% assign sirali = site.pages | sort: "title" %}
   {% for post in sirali %}
-    {% if post.ext == '.md' %}
-      {% unless post.name == 'README.md' or post.name == 'arsiv.md' or post.name == 'yasal-uyari.md' %}
-        <entry>
-          <title>{{ post.title | xml_escape }}</title>
-          <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
-          <id>{{ post.url | absolute_url }}</id>
-          <updated>{{ site.time | date_to_xmlschema }}</updated>
-          <content type="html">{{ post.content | markdownify | xml_escape }}</content>
-        </entry>
-      {% endunless %}
-    {% endif %}
+    {% if post.ext == '.md' %}{% if post.name != 'README.md' %}{% if post.name != 'arsiv.md' %}{% if post.name != 'yasal-uyari.md' %}
+      <entry>
+        <title>{{ post.title | xml_escape }}</title>
+        <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
+        <id>{{ post.url | absolute_url }}</id>
+        <updated>{{ site.time | date_to_xmlschema }}</updated>
+        <content type="html">{{ post.content | markdownify | xml_escape }}</content>
+      </entry>
+    {% endif %}{% endif %}{% endif %}{% endif %}
   {% endfor %}
 </feed>
