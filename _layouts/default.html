@@ -32,7 +32,11 @@
       <h1><a href="{{ '/' | absolute_url }}">{{ site.title }}</a></h1>
       {{ content }}
       <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
-        <a href="{{ '/arsiv.html' | relative_url }}">Arşiv</a> · <a href="{{ '/yasal-uyari.html' | relative_url }}">Yasal Uyarı</a> · Hukuki Statü: Kamu Malı (5846 s. FSEK) · This site is open source. <a href="{{ site.github.repository_url }}/edit/main/{{ page.path }}">Improve this page</a>.
+        {% if page.url == '/' or page.url == '/arsiv.html' or page.url == '/yasal-uyari.html' %}
+          <a href="{{ '/yasal-uyari.html' | relative_url }}">Yasal Uyarı</a> · Lisans: <a href="{{ 'https://' | append: 'creativecommons.org/licenses/by/4.0/' }}">CC BY 4.0</a> · This site is open source. <a href="{{ site.github.repository_url }}/edit/main/{{ page.path }}">Improve this page</a>.
+        {% else %}
+          <a href="{{ '/arsiv.html' | relative_url }}">Arşiv</a> · <a href="{{ '/yasal-uyari.html' | relative_url }}">Yasal Uyarı</a> · Hukuki Statü: Kamu Malı (5846 s. FSEK) · This site is open source. <a href="{{ site.github.repository_url }}/edit/main/{{ page.path }}">Improve this page</a>.
+        {% endif %}
       </div>
     </div>
   </body>
