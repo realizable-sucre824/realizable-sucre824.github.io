@@ -5,6 +5,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: zenodo-release-queue
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -23,7 +27,7 @@ jobs:
           COMMIT_SHA: ${{ github.sha }}
         run: |
           python3 - << 'PY'
-          import os, json, zipfile, urllib.request
+          import os, time, json, zipfile, urllib.request
           from datetime import datetime, timezone, timedelta
 
           tz = timezone(timedelta(hours=3))
@@ -33,7 +37,6 @@ jobs:
           commit_msg = os.environ.get("COMMIT_MSG", "Habil Özdemir Arşivi").splitlines()[0]
           sha = os.environ["COMMIT_SHA"]
 
-          # 1. GitHub Release olustur
           gh_headers = {
               "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
               "Accept": "application/vnd.github+json"
@@ -49,7 +52,6 @@ jobs:
           }).encode("utf-8")
           urllib.request.urlopen(urllib.request.Request(gh_url, data=gh_body, headers=gh_headers, method="POST"))
 
-          # 2. Temiz ZIP arsivi hazirla (.git ve .github haric)
           zip_name = f"ozdemirhabil.github.io-{tag}.zip"
           with zipfile.ZipFile(zip_name, "w", zipfile.ZIP_DEFLATED) as zf:
               for root, dirs, files in os.walk("."):
@@ -60,8 +62,6 @@ jobs:
                       p = os.path.join(root, f)
                       zf.write(p, os.path.join(f"ozdemirhabil-ozdemirhabil.github.io-{sha[:7]}", os.path.relpath(p, ".")))
 
-          # 3. Eski Zenodo serisi (24657454) uzerine New Version ac
-          import time
           zen_base = "https://" + "zenodo" + ".org/api"
 
           def zen_req(url, data=None, method="GET", ctype="application/json"):
@@ -76,27 +76,28 @@ jobs:
                   print(f"ZENODO HTTP {e.code} ({method} {url}):", e.read().decode("utf-8", errors="ignore"))
                   raise
 
+          time.sleep(10)
           rec_data = zen_req(f"{zen_base}/records/24657454")
           latest_id = rec_data["id"]
 
-          deps = zen_req(f"{zen_base}/deposit/depositions?status=unsubmitted&size=10")
-          draft_id = None
-          for d in deps:
-              if str(d.get("conceptrecid")) == "24657454":
-                  draft_id = d["id"]
+          # Varsa yarim kalmis eski draft'i sil ki temiz yeni surum acilsin
+          try:
+              zen_req(f"{zen_base}/records/{latest_id}/draft", method="DELETE", ctype=None)
+              time.sleep(3)
+          except Exception:
+              pass
+
+          nv_data = None
+          for deneme in range(4):
+              try:
+                  nv_data = zen_req(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", method="POST")
                   break
+              except Exception:
+                  if deneme == 3:
+                      raise
+                  time.sleep(12)
 
-          if not draft_id:
-              for deneme in range(3):
-                  try:
-                      nv_data = zen_req(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", method="POST")
-                      draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
-                      break
-                  except Exception:
-                      if deneme == 2:
-                          raise
-                      time.sleep(6)
-
+          draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
           draft = zen_req(f"{zen_base}/deposit/depositions/{draft_id}")
           bucket_url = draft["links"]["bucket"]
 
