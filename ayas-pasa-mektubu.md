@@ -1,6 +1,6 @@
 ## Ayas Paşa Mektubu
 
-Ayas Mehmed Paşa (1536)
+Fuzûlî / Ayas Mehmed Paşa (1536)
 
 Eyzan sûret-i mektûb-ı merhûm Fuzûlî-i Bagdâdî ki be-merhûm Âyâs Paşa be-tarîk-ı 'ubûdiyet firistâde bûdTâ ki âbâ'-i tâhire-i ecrâm-ı eflâk ümmehât-ı tâhire-i ateş-ü-bâd-ü-âb-ü-hâk ile etdügi es'ad-i ittişâl-ü-izdivâc ve ahsen-i ihtilât-ü-imtizâc sebebi ile mevâlid-i selâs erhâm-ı 'ademden nâzil-i suffe-i vücûd ve bister-i 'ûd-mah-sâr-ı terbiyet-i tabâyi' ile mes'ûd ola taraf-ı sâha-i sa'âdet turef-i tuhaf-i 'alem-i gaybî ile müşerref ve sûret-i hâl-i çihre-i baht-ı hasûd reng-i sevâd-ı nekbetle sûret-i hâle musahhaf ola (Mesnevi)
  هيشت -رارباب موالات - جناب وبود در شل جمات
