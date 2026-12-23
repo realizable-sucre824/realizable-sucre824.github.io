@@ -3,7 +3,7 @@ layout: default
 title: Arşiv
 ---
 
-Bu dijital arşivde **5846 sayılı Fikir ve Sanat Eserleri Kanunu** uyarınca koruma süresi dolmuş, kamu malı statüsünde **131 eser** yer almaktadır. Metinler, asıl nüshaları kaynak gösterilerek birebir aktarılmıştır.
+Bu dijital arşivde **5846 sayılı Fikir ve Sanat Eserleri Kanunu** uyarınca koruma süresi dolmuş, kamu malı statüsünde **133 eser** yer almaktadır. Metinler, asıl nüshaları kaynak gösterilerek birebir aktarılmıştır.
 
 ## Abdülaziz devri Osmanlı belgeleri
 
@@ -108,6 +108,10 @@ Bu dijital arşivde **5846 sayılı Fikir ve Sanat Eserleri Kanunu** uyarınca k
 
 * [Yavuz Sultan Selim'in Kudüs hakkında vermiş olduğu ferman](/yavuz-sultan-selim-in-kudus-hakkinda-vermis-oldugu-ferman.html)
 
+## I. Süleyman devri Osmanlı belgeleri
+
+* [Kanuni Sultan Süleyman’ın Kral Fransuva’ya fermanı](/kanuni-sultan-suleyman-in-kral-fransuva-ya-fermani.html)
+
 ## II. Selim devri Osmanlı belgeleri
 
 * [Lefkoşa'nın fethine ilişkin mektup](/lefkosa-nin-fethine-iliskin-mektup.html)
@@ -127,6 +131,11 @@ Bu dijital arşivde **5846 sayılı Fikir ve Sanat Eserleri Kanunu** uyarınca k
 ## Kul Himmet'in deyişleri
 
 * [Sebü'l-Mesani](/sebu-l-mesani.html)
+
+## Kânûn-ı Esâsî
+
+* [Kânûn-ı Esâsî](/kanun-i-esasi.html)
+* [Kânûn-ı Esâsî'nin ilanı](/kanun-i-esasi-nin-ilani.html)
 
 ## Kıbrıs kitabeleri
 
@@ -206,6 +215,10 @@ Bu dijital arşivde **5846 sayılı Fikir ve Sanat Eserleri Kanunu** uyarınca k
 
 * [Şiir ve İnşâ](/siir-ve-insa.html)
 
+## Teşkîlât-ı Esâsîye Kanunu
+
+* [Teşkîlât-ı Esâsîye Kanunu](/teskilat-i-esasiye-kanunu.html)
+
 ## Tuyuğlar
 
 * [Oldu müsahhar bize çü Şam'la Rum](/oldu-musahhar-bize-cu-sam-la-rum.html)
@@ -218,8 +231,6 @@ Bu dijital arşivde **5846 sayılı Fikir ve Sanat Eserleri Kanunu** uyarınca k
 
 ## Türkiye Cumhuriyeti Cumhurbaşkanlığı kararları
 
-* [Bazı Fakülte ve Enstitülerin Kurulması ve Kapatılması ile Bazı Yüksekokul ve Fakültelerin Adlarının Değiştirilmesi Hakkında Karar](/bazi-fakulte-ve-enstitulerin-kurulmasi-ve-kapatilmasi-ile-bazi-yuksekokul-ve-fakultelerin-.html)
-* [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar](/bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belirlenmesi-hakkinda-kar.html)
 * [Sel Felaketi Nedeniyle Zarar Gören Tüketicilerin Elektrik Tüketimlerine İlişkin Tahsilatların Ertelenmesi Hakkında Karar](/sel-felaketi-nedeniyle-zarar-goren-tuketicilerin-elektrik-tuketimlerine-iliskin-tahsilatla.html)
 
 ## Türkiye'de yayımlanan kamu malı eserler
