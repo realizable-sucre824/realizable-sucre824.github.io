@@ -14,7 +14,6 @@ Afyonunu fazla kaçırmış bir derviş gibi dalmış, gitmiştim. Vatanımın, 
 Razlık'a gidecektim. Demek bu geceki milli şenliği orada görecektim... Hemen giyindim. Giyinirken otelcinin getirdiği sütlü kahveyi bir yudumda içtim.
 Tekrar deminki garip ve mahzun dalgama düştüm!
 
-🙝🙟
 Bir saat sonra Papaz Bayırı'na çıkan dik yokuşu tırmanıyordum. Atımdan inmiştim. Hava çok güzeldi. Gökte ufak bir duman bile yoktu. Sırtlarda beyaz hudut kuleleri parlıyor, hafif bir rüzgar estikçe sanki güneşin sıcağını arttırıyordu. Bir sel yarıntısının içinde yürüdüm. İrili ufaklı taşlar ayaklarımı acıtıyor, atların yürümesine mani oluyordu. Buralarda hiç yol yoktur. Hatta bir keçi yolu bile... Etrafıma bakıyordum; gördüğüm yerler küçükken coğrafya kitaplarında o kadar ehemmiyetle okuyarak tahayyül ettiğimiz, o mâhut portakala benzeyen arzı hiç andırmıyordu. Sanki üzerinde insan ve hayvan yaşamayan bir kürenin, mesela ölmüş ve donmuş denilen ayın bir köşesinde idim. Taşlar, taşlar, taşlar.. Sarı ve akim topraklar, cılız ve sıska ağaçlar, çalılar, çalılıklar, yine çalılıklar. Yalnız telgraf direkleri bu iklimlerden vaktiyle yanılıp da bir kerecik geçmiş zannolunan medeniyet heyulasının belirsiz izlerinde dikilmiş büyük ve öksüz taaccüp işaretleri gibi yükseliyor, onun kaçtığı ormanlı ufuklara doğru birbiri arkasına sıralanıp gidiyordu.
 Ve yolcular, hep bu güneş, soğuk, rüzgar, tipi ve kar altında kapkara olmuş ölü direklerin dibinden gidiyorlardı. İyice terledikten ve nefesim kesildikten sonra tepeye çıktım. Dinlenmek için duracaktım. Biraz ileride bir atlı gördüm. Esvabından, kılıcının parıltısından bir zâbit olduğunu anladım. O da yere inmiş, dinleniyor ve tabakasından cigara sarıyordu. Yanına gittim. Türkler'de "takdim ve takaddüm"e hacet yoktur. Bu teklifsizliğimi çok sever ve çok samimi bulurum. Yaklaştım. Selam verdim. Nereye gittiğini sordum. Gülümseyerek cevap verdi:
 
@@ -112,5 +111,4 @@ Diye haykırdı. Ben ve mülazım, donmuş kalmıştık. Öyle duruyorduk. Sanki
 — Haydi artık gidelim.
 Dedim, cevap vermedi. Beni takip etti. Dumanlaşan gözleri yerde idi. Artık ne onda ne de bende münakaşa edecek kuvvet ve neşe yoktu. Hali bir cehennemin tenha uçurumlarında kalmış günahsız hayvanlar gibi, gayr-i müdrik ve dalgın, tekrar uçuruma girdik. Tırmandığımız yollardan kaymaya başladık.
 
-🙝🙟
 Tepeye, Karaali hanlarına giden keçi yoluna çıkınca arkama döndüm. Ta derenin öbür tarafında kalan köye baktım. Hakikaten, zehir kadar acı olan bu kırmızı biber dizileri uzaktan pek cazibeli ve al hürriyet bayrakları gibi parlıyor, insana ne olursa olsun bir şeyi alkışlamak "Yaşasın! Yaşasın!" diye haykırmak arzuları veriyordu.

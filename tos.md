@@ -7,7 +7,6 @@
 — Lahavle velâ kuvvete illâ billâh... Dedi.
 Başını salladı. "Estağfirullah, estağfirullah" diye geğirdi. İşte yine kocası onun kurbanlığıyla uğraşıyor, bu mübarek hayvanı kızdırıyor, zavallıya tos vurduruyordu.
 
-🙝🙟
 Fatma Hanım'ın yedi ceddi de hacı-hocaydı. Sarıklılar içinde doğmuş, sarıklılar içinde büyümüştü. Çok sofuydu. Çok zengindi. Bir kassam kızı olan anasıyla bir şeyhülislam oğlu olan babasından kendisine, Erenköy ahalisinin "hesapsız..." dedikleri bir miras kalmıştı. On dönümlük koca bir bahçenin ortasında süslü beyaz bir türbeye benzeyen küçük köşkünde sessiz sedasız oturuyor, gece gündüz ibadet ediyor, paralarını tekkelere, dervişlere, fakirlere, mollalara, öksüzlere dağıtıyordu. Hiç dışarı çıkmıyor:
 
 — Gâvurlukları görüp günaha girmekten korkarım, diyordu.

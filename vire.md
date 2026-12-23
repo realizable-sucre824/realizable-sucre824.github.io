@@ -4,7 +4,6 @@
 
 İki senedir Goça taraflarını alan, talan eden on altı bin kişilik Türk ordusundan şimdi, bu kalede yadigâr gibi, yüz elli asker kalmıştı. Onlar da işte iki yazdır padişahın gelmesini bekliyorlardı. Mutlaka alınacak olan "Kızılelma"nın yolu buradandı. Sonbahar başında bir gece Hamza Bey'in ulaklarından bir genç gelmişti. Ondan padişahın Acemistan hudûdunda olduğunu öğrendiler. Vâkıâ cephaneleri çoktu, silahları mükemmeldi. Lâkin sadece üç dört aylık erzakları vardı. Ne yapacaklardı? "Tata"ya giden geçitler kapalıydı. Etrafta her nevi kuşlar uçuşuyor... Ama, hiçbir kervan geçmiyordu.
 
-🙝🙟
 Yüksek burcun demir saçaklı küçük penceresinden ufukları ormanlarla, dağlarla çevrilmiş ıssız vadiye dalgın dalgın bakan Barhan Bey:
 
 — Allah kerim...
@@ -61,7 +60,6 @@ Dedi. Odadan fırladı. Mazgallardan sızan hafif bir ziyâyla aydınlanmış da
 — Mızraklarından, bayraklarından... Yanlarında iki de top var...
 — Şimdi ne yapacağız?
 — Allah kerim... Acele yok. Düşüneceğiz.
-🙝🙟
 İki saat sonra şövalyelerin gürültücü ordusu kaleyi iyice sarmıştı. Barhan Bey, demir kapıyı kapattı. Müdafaadan başka çare yoktu. Zira kalenin medhali pek dardı. Huruç hareketi imkansızdı. Hafif bir yaylım ateşi bile buradan kimseyi çıkartmazdı. Herkes silah başında tetik duruyor, yirmi kişi, hiç dinlenmeden palanganın iç avlusundaki büyük dibekte evvelce hazırlanmış kömürleri dövüyordu. Bu kömürlerin dövülmesi bitince kumandan, cephaneliği açtırdı. Kapının önüne gelen ilk on iki çuvalın üst taraflarından birer karış kadar barut aldırdı. Başka bir çuvala koydurdu. İçlerinden barut alınan çuvalların üst taraflarını da dövülen kömür tozlarıyla doldurttu. Ağızlarını yine eskisi gibi bağlattı. Sonra sarnıcın başına koştu. Yanından hiç ayrılmayan genç silahtarına:
 
 — Benim odamda, kapının arkasında iki büyük kutu var. Haydi, çabuk onları getir.
@@ -148,7 +146,6 @@ Barhan Bey istediğini söyledi:
 . . . .
 Bu teklifin müzakeresi de epeyce sürdü. "Vire"yi zaten bozmayı hiç düşünmeyen şövalyeler, bu teminatı vermekte bir beis görmediler. Sert kumandalarla askeri ikiye ayırdılar. Bir kısmını silahsız bıraktılar. Kalenin açılan kapısından yayan olarak en önde Barhan Bey çıktı. Arkasından, tüfekleri, okları, kalkanları, tolgaları, zırhları parlayan, kaplan postlarına bürünmüş yüz elli cengâver göründü. Silahların, kılıçların şıkırtısından başka hiçbir sada işitilmiyordu. Kapıdan iki yüz adım kadar uzaklaştılar. Düşman askeri, boş kalan kaleye sevinç naraları, zafer hurrâları atarak giriyorlardı. Hemen burcun kulesine bayraklarını çektiler. Çifte katırlara yüklü toplarını da dar kapıdan soktular. Dışarıda, yalnız ağırlıkları, cephaneleri, mekkâre leri kalmıştı.
 
-🙝🙟
 Barhan Bey ansızın haykırdı:
 
 — Mahmud Ağa, çabuk tümseği tut...
@@ -197,7 +194,6 @@ Diye haykırdılar.
 — Silahlarınızın hepsi aşağıya atılmadan bu şart söylenilmez.
 . . . . .
 
-🙝🙟
 Kalede kapalı kalanlar, Barhan Bey'in karşısında, ümitsiz bir inatla üç gün daha dayandılar. Geceleri dar kapıdan çıkmaya çalışıyorlardı. Fakat aksi gibi ayın on dördü idi. Her taraf gündüzden daha aydınlıktı. Sipahiler, dar kapıdan kayan her gölgeyi hemen deviriyorlardı. İçeride dudaklar kurumuş, susuzluk cana tak demişti. Cephaneleri de tükeniyordu. Sonlarını, akıbetlerini düşünmeye başladılar. Nihayet "Vire" şartını anlamak için silahlarının hepsini kalenin bedenlerinden aşağı atmaya karar verdiler. Dördüncü günü sabahı burcun etrafında ansızın bir ok, yay, kılıç, kalkan, tüfek, meç yağmuru başladı. Bu yağmur beş dakika kadar sürdü. Yeniçeriler, sipahiler, azepler için bu silahları kucak kucak toplayıp tümseğin arkasına taşıdılar. Barhan Bey, hepsini dikkatle saydırdı. Denk denk bağlattı. Tam üç yüz kişinin silahları olduğuna kanaat getirdi. Sonra askerleriyle beraber kalenin kapısına doğru ilerledi. Bağırdı:
 
 — Hepiniz iç avluya toplanın!
@@ -221,5 +217,4 @@ Kupayı kumandana verdi. Üç gün susuz duran kumandan kendine uzatılan şeyi 
 — Anladın ya... Baruta ihtiyacım yok. Ne vakit istersen beni muhasaraya gel.
 Dedi. Üç gündür kirli renginden korkup tadamadıkları suları kana kana içince biraz canlanan silahsız düşmanlar, önlerinde yayan kumandanları, gözleri yerlerde, dalkılıç sipahilerin şakaları arasında, dar kapıdan, ikişer ikişer çıkarak, geldikleri tarafa doğru, miskin miskin gittiler.
 
-🙝🙟
 Bir ay geçmeden rehin asilzadelerle şövalyeleri kurtarmak için Prens Petonleç'in gönderdiği büyük erzak kervanı kalenin önüne yıkıldı. Dolu çuvallar, şişkin kazeviler, ağır tulumlar, birer birer içeri taşınıyordu. İç eyaletlerden çok uzaklardaki bu garip kalecik, mutlaka "Kızılelma"yı alacak büyük ordunun gelmesini, artık birkaç yıl daha rahat rahat bekleyecekti.

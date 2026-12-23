@@ -34,7 +34,6 @@ Dedi. Doktor:
 Diye yemini bastı.
 Ne şen, ne babayânî bir delikanlıydı. Adeta kasabanın canlı bir neşesiydi. Hastalar ilacından ziyade onun sözlerinden şifa bulurlardı.
 
-🙝🙟
 Cuma günü cümbür cemaat Bektaşî Tekkesi'ne gittik. Burası eski mesut zamanlarda taptaze kalmış bir cennetin hayaline benziyordu. Sanki tarih denen fırtınanın rüzgarları bu asırlık çınar ağaçlarının arasından, beyaz münzevî binanın sakin çatısı üstünden hiç geçmemişti. Etrafta setleri olmasa tabii bir göl sanılacak derecede büyük havuz zümrüt gölgeler içinde, nilüfer rüyalar açmış, uyuyordu. Dervişlerin yaydığı hasırlara yan geldik. Telgrafçı udunu, tapu memuru kanununu aldı. Kemancı Aleko da gelmişti. Saz başladı. Doktor: "Sâki benim!" diye herkese sunuyor, Bâhir Hoca'nın önünde dikilip kalıyordu:
 
 — İşte benim nargilem var?

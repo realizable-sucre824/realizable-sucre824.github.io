@@ -22,7 +22,6 @@ perdenin yanına gelince:
 — ....
 Padişah bir şey söylemedi, perdenin gerisine çekildi. Yağmur durmuyor, daha ziyâde şiddetleniyordu. Sokullu'nun işaretiyle, altın yaldızlı muhafız mızraklarının arasındaki murassâ gerdûne hareket etti. Sakin ve ıslak vezirler, büyük kavuklarındaki parlak tuğları sallayarak, gözleri yerlerde, altın tekerleklerin yanı sıra yürüyorlardı. Çadırın önüne gelince, gerdûneden inen padişahın kollarına girdiler. Sırma perdeli kapıdan içeri soktular.
 
-🙝🙟
 Hiç durmadan yağmur yağıyordu.
 ... İstanbul'dan kırk dokuz günde Belgrad'a gelen yorgun ordu, yollarda birtakım haydutların taarruzuna uğramıştı. Yeniçeri ağası bunların takibine çıktı. Malkara Beyi, Evren Bey'le birleşti. Hepsini saklandıkları kovuklarda tuttu. Konak boylarında astırdı. Bu takiplerde Dergah-ı âlî mensuplarından ve padişahın gözdelerinden pek genç bir kahraman olan Tosun Bey yine kendini gösterdi. Tek başına dağları, ormanları, mağaraları dolaştı. Beşer, onar rastgeldiği eşkiyalarla tek başına vuruşarak hepsini yere serdi. Bütün ordu yolunu temizledi. Hiçbir yasakçı onun arkasından at süremiyor, kimse ona yetişemiyordu. İleri, geri, üç konağı birden gidiyor; uykusuzluk, yorgunluk nedir bilmiyordu. Dört sene evvel padişah, onu sipâhîler arasında görmüş, güzelliğine, şeci tavırlarına meftun olarak maiyetine almış, kendisine birçok hizmetler vermiş, hatta bir sene içinde çavuşbaşlığa kadar çıkarmıştı. Henüz yirmi beş yaşındaydı. Gür siyah bıyıkları, şahin bakışlı iri ela gözleri, geniş ve kalın omuzları, levendâne yürüyüşü, her göreni hayran ederdi. Muharebelerde, ayrı ayrı yerlerinden şimdiye kadar otuz yara almış ve ne kadar general kafalarını mızrağına takarak paşalara hediye etmişti... O, bütün ordu içinde rakipsiz bir cesaret, kahramanlık ve çabukluk enmuzeci idi. İhtiyar Zal Mahmud'dan daha kuvvetli olduğunu herkes biliyordu. Kuş gibi uçar, yıldırım gibi seğirtir, arslan gibi atılır, kaplan gibi parçalardı. Sadrazam en tehlikeli işlere onu saldırır, büyük ve harikulâde muvaffakiyetlerden sonra padişahın huzuruna sokar, ona iltifat ettirirdi. Kendilerinden başka yiğit olduğuna asla ihtimal vermeyen mağrur yeniçeriler bile önlerinden o geçerken kendilerini tutamazlar, galeyana gelirler:
 
@@ -67,7 +66,6 @@ Perviz Efendi cevap vermedi. Mahmut Çelebi yağmurun, fırtınanın şiddetinde
 — İki konak arasında bir otağa sahip olamayan adam, koca bir devleti nasıl idare eder? dedi.
 Bu çok ağır bir sualdi. Perviz Efendi, kalın halının üzerine serilmiş erguvânî şiltesine çöktü. Mahmud Çelebi bu sözü hıç işitmemiş gibi davrandı. Durmadan yağan yağmurun sayısız ve asabi damlaları tıpır tıpır çadırın üstüne düşüyor, orduğâhın müphem uğultusu içinde, sanki hayali bir akının uzak ve muntazam ayak seslerini duyuruyordu.
 
-🙝🙟
 Tosun Bey dışarı çıkınca, aceleyle adamlarını buldurdu. Atını değiştirdi. Kimseyle konuşmadan, tek başına, otağ-ı hümâyunu aramaya çıktı. Hava gittikçe kararıyordu. Derin yarlardan, sel yarıklarından aştı. Taşan, köpüren derelerden geçti. Ormanlara dalan yollara girdi. Tepelere çıktı. Dört tarafa naralar savurdu. Sesinin boğuk akislerinden başka bir cevap alamadı. Gelen gece pek karanlıktı. Yağmur durmuyordu. "Sabah erkenden çıkar, bulurum" diyerek geri döndü. O kadar karanlıktı ki... Dizgini boş bırakıyor, geldiği yollardan atının sevk-i tabiisiyle dönebiliyordu.
 Meşaleleriyle, ordugâh uzaklardan görünmeye başladı. Karanlığın, yağmurun, rüzgârın içinde at, âdi adımlarla yürüyordu.
 
@@ -119,7 +117,6 @@ Diye mırıldandı. Tolgasını başına geçirdi. Kılıcının kayışını, k
 — Padişahın emrinden dışarı çıkma...
 Halbuki... Halbuki... O, işte padişahın emrinden dışarı çıkıyor, hatta isyana hazırlanıyordu. Bu büyük ve şenî günahı yapmış gibi kalbinde heyecan ve nedametle karışık zehirli bir sızı duydu. Canını padişah ve devlet uğrunda vermeye ahdetmiş miydi? O halde bu canı kimden, nereye, niçin kaçıracaktı? Artık, birdenbire kuvvetlenmiş iraddesinin hükmüne tâbi demir elleriyle tuttuğu bu kırmızı keseyi kaldırdı. Dudaklarına dokundurdu. Sonra başına götürdü.
 
-🙝🙟
 Güneş bulutlar içinden gizlice doğarken, doludizgin Niş'e girdi. Canlı bir yıldırım gibi, dar ve bozuk sokaklardan geçti. Beyin konağı önünde atından atladı. Kendisini tanıyan kapıcılar, sipâhîler, askerler:
 
 — Tosun Bey! Tosun Bey!
@@ -159,6 +156,5 @@ Yeni uyanmış erkek bir arslan sükunuyla gülümseyen Tosun Bey'in parlak çeh
 — Padişahımın emrini yapmayan âsilerin başını ben keserim!...
 Diye kükreyerek yumuşak kalplı, zayıf ve itaatsız ihtiyarın üzerine yürüdü. Al çuhadan büyük kapı perdesinin arkasında gizli nöbet bekleyen silahlı hademeler koşuştular. Ve onu tuttular.
 
-🙝🙟
 Yarım saat sonra:
 Sırmalı resmî kavuğunu çıkararak başına mütevazi ibadet külahını geçirmiş olan ak sakallı bey, tenha odasında, seccadesine oturmuş, boynu bükük "Yâsin" okurken, dışarda mahzun ve belirsiz bir yağmur serpeliyor; iç avlunun siyah taşlarındaki taze ve sıcak kanlar üstüne, sahipleri görünmeyen samimi gözyaşları gibi damlıyordu.

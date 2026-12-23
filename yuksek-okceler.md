@@ -41,7 +41,6 @@ Hasbihal uzadıkça, kendi göremediği başka rezaletlerin mufassal hikâyeleri
 — Sizi alçak, hırsız, namussuzlar! Defolun şimdi evimden!
 Diye haykırdı. Bu dokuz senelik sadık hizmetçilerini hemen kapı dışarı etti.
 
-🙝🙟
 Aşçı, işçi, artık eve ne kadar adam aldıysa, hepsi arsız, hırsız, yüzsüz, namussuz çıkıyordu. Tam iki sene bir adamakıllısına rastgelmedi. Malı mülkü varken, hiçbir sıkıntısı yokken, bu hizmetçi üzüntüsünden zayıflıyor, sararıp soluyordu. Baktı olmayacak! Yine yüksek ökçeli iskarpinlerini giydi. Hizmetçilerinin hırsızlıklarını, uğursuzluklarını, namussuzluklarını göremez oldu.
 Benzine kan geldi. Vâkıâ yine, başı dönmeye başladı. Fakat sesi işitilmeyen ökçesiz terlik giydireceğini düşünerek doktora kendini göstermiyor:
 

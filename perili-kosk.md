@@ -37,7 +37,6 @@ Dedi. Bekçi bir küfür işitmiş gibi Sermet beyin yüzüne baktı.
 Döndüler. Sık ağaçlar arasından yalnız üst katının çatısı görünen kırmızı aşıboyalı bir eski eve doğru yürüyorlardı.
 İhtiyar bekçi yolda beyaz köşkün tarihini kısaca anlattı. On senedir buraya girenler bir aydan ziyade oturamamışlardı. Evvela peri görünüyor, sonra büyük büyük taşlar atıyor, nihayet gelip camları kırıyor, içeridekilere geceleri hiç rahat vermiyordu. Kiracılardan ikisinin yüreğine inmiş, üçünün evlatlıkları çarpılmış, birisinin karısı korkudan altı aylık çocuğunu düşürmüştü. Gölgelerinde koyunlar otlayan çiçekli badem ağaçlarının altından geçtiler. Kırmızı köşkün yeşil kapısını çaldılar.
 
-🙝🙟
 Hacı Niyâzi Efendi eski bir evkaf memuruydu. Hürriyette tazminat olarak daireden çekilmiş, ev alıp satmakla geçinmeye başlamıştı. Fakat çok doğru bir adamdı. Senede belki yüz ev sattığı halde kendi perili köşkünü hariçten gelip Hanya'dan Konya'dan haberi olmayan enayi bir müşteriye sokmuyor: "Allah'tan korkarım neme lazım!" diyordu. Köşkünün perili olduğunu hiç saklamazdı. Kapıyı kendi açtı. Bekçi,Sermet Bey'in evi gezmek istediğini söyledi:
 
 — Pekâlâ, buyurun! Dedi.
@@ -64,7 +63,6 @@ Hemen o gün kontratı yaptılar. Üç senelik kira olan beş yüz kırk lira pe
 — Paranıza yazık oldu efendi dedi, üç sene değil, üç ay oturamazsınız.
 — Görürsün.
 — Görürüz. Hacı Efendi her girenden böyle üç seneliğini peşin alır, ama hiçbirisi bir yaz kalamaz. Verdikleri para da yanar.
-🙝🙟
 Sermet Bey bir hafta sonra kalabalık ailesiyle köşke taşındı. Halis bir zevk ehliydi. Her gece çalgı çağanak, yemek, içmek, keyif, sefa gırla giderdi. Daima akrabalarından kadın, erkek, dört beş misafiri bulunurdu. Sermet Bey Türkiyeli'ydi. Fakat Avrupalıların "Gündüz cefa, gece sefa" düsturunu kabul etmişti. Çocukları mektebe giderlerdi. Kızlarını büyük ticarethanelere kâtip diye yerleştirmişti. Karısı kız mekteplerinde piyano dersi verirdi. Evde çalışmayan yalnız yetmiş beşlik annesiydi. O da mutfağa, hizmetçilere, filan bakardı. Yemeği gece yarısına yakın yerler, yemekten sonra hiç oturmazlar, hemen yatarlardı. Aradan on beş gün geçmedi. Bir gece aşağı kattan bir çığlık koptu. Hizmetçi Artemisya, avazı çıktığı kadar haykırarak yukarı koştu. Arkada, çamların arasında beyaz bir şeyin gezindiğini haber verdi.
 
 — Gözünüze öyle görünmüştür!

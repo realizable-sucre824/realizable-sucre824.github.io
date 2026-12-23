@@ -74,7 +74,6 @@ Koyu karanlık içinden, uzaktan uzağa, Şalgo burcundaki nöbetçilerin attık
 — Hayır canım, hava bozsun, görürsün.
 Kethüdâ yine bir şey anlamadı.
 
-🙝🙟
 Bir sabah...
 Binlerce bacadan henüz tütmüş soğuk, nemli bir duman kadar koyu bir sis her tarafı kaplamıştı. Ordugâh, sancaklar, tuğlar, çadırlar, dişbudak ağaçları, atlar, hiç, hiçbir şey görünmüyordu. Evvelâ birbirlerini çağıranların sözleri duyuluyor, sonra iki hayal, ses yordamıyla bu beyaz karanlığın içinde buluşuyordu. Arslan Bey, atını hazırlamıştı. Yine yapyalnız, her günkü gittiği yere doğru kaybolacaktı.
 O kadar neşeli idi ki...
@@ -116,7 +115,6 @@ Nihayet, Arslan Bey, terden sırılsıklam olmuş atı ile duman içinde harp s�
 — Yiğitlerim!... Sis açılmaya başladı mı, hemen susun. Hep birden ayağa kalkın, hücum edecek gibi durun. Ama, ileri gitmeyin. Ateş de açmayın. Ben düşmana teslim teklif edeceğim.
 Diyordu. Topçuların, topçulara karışan angaryacıların ``Heya, mola´´ nâraları gittikçe ziyâdeleşiyor, büyüyor, tüyleri ürpertecek heyecanlı akislerle görünmeyen dağları, taşları inletiyordu.
 
-🙝🙟
 Öğleye doğru sis açılmaya başladı. Askerler, sallanan siyahlı beyazlı bayrağı ile Şalgo'yu bir hayal gibi gördüler. Sesler kesildi. Şimalden esen bir rüzgar dumanları dağıtıyor; gerilere, ormanlara doğru sürüyordu.
 Artık herkes birbirini görüyordu.
 Kaleye pek yaklaşılmıştı. Askerler, gözleriyle kumandanlarını aradılar. O, burç kapısına giden yolun gediğinde, atıyla dolaşıyordu. Gediğin önünde büyük bir manda sürüsü vardı. Burcun tepesinde, siperlerin arasında, kalkanlı, tüfekli adamlar geziniyordu.
@@ -135,7 +133,6 @@ Arslan Bey, deminkinden daha sert bir sesle haykırdı:
 — Şartım filan yok. Biz teslim olanın canına kıymayız. Teslim olmazsanız, beş dakika sonra kalenin içinde bir canlı adam kalmaz. Karşınızdaki yolun gediği üzerinde gördüğünüz nedir? Anlamıyor musunuz? Babalarınızdan işitmediniz mi? Elli manda ile buraya getirdiğim bu topun iki güllesiyle binlerce Şalgo kuvvetinde olan İstanbul kaleleri tuzla buz oldu. İşte İstanbul'u alan bu top... Bir kere ateş edeceğim. İkinci atıma hacet yok. Ne kaleniz kalacak, ne de kendiniz. Acıyorum size...
 Genç tercüman, bu sözleri, yine avazı çıktığı kadar tekrarlarken, bütün askerler, gözlerini yolun gediğine çevirdiler. Mandaların yanında, uzun, büyük, gayet büyük, gayet kalın, gayet siyah, gayet müthiş bir topun korkunç bir ejderha gibi uzandığını gördüler. Safların arasında sevinç sadâları yükseldi. Herkes Arslan Bey'in bir haftadır ne beklediğini şimdi anlıyordu. Demek bu top geliyormuş...
 
-🙝🙟
 Biraz sonra...
 Şalgo'nun tepesinde, şan, namus kefeni olan meş'um beyaz bayrak dalgalanıyordu. Demir kapılar açılmıştı. Korkudan sapsarı kesilen tuğlu kumandan, altın kılıçlı asilzâdeler, zırhlı şövalyeler, Arslan Bey'in önünde dize gelmişlerdi. Silahları alınan düşman ikişer ikişer bağlanıyor, takım takım ordugâhın arkasına götürülüyordu. Kalenin içindeki kıymetli şeylerden bir dağ ortada kabarıyor; al yeşil bayraklarla kalenin tepesine dolan askerler bağırışıyorlar, aralarındaki dervişler, bedenlerden sarkarak ezan okuyorlar, tekbir çekiyorlardı.
 Teslim olan kumandanla erkânına Arslan Bey:

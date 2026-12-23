@@ -73,7 +73,6 @@ Dedi.
 Kumandan, sarayın önündeki atlılarına, onların etrafında sıkışık nizamda duran dalkılıç piyadelerine bir göz gezdirdi. Sonra atını oynatarak zâbite döndü:
 
 — Yalnız şu meydanda dört binden fazla askerimiz var! Türkler teşrifatta bir kabalık yaparlarsa hepsini tükürükle boğarız.
-🙝🙟
 Gaydalar sustu. Meydanın gürültüsü birdenbire durdu. Hora zincirleri dağıldı. Ortadan geniş bir yol açıldı. Padişahın gönderdiği Türk, ak bir atın üstünde, yüksek kavuğu ile geliyor, uzun kaftanının etekleri iki tarafında çırpınıyordu. Arkasından tırıs süren sırma takımlı, murassâ kılıçlı maiyeti, yeni gördükleri bu halka gülerek bakıyorlardı. Saraya elli altmış adım kalınca, muhafızların meşhur kumandanı, al atını yine şahlandırarak ileri sürdü. Elçinin tâ önüne geldi. Selamladı. Öyle durdu. Yanına koşan yayan tercümanına söyletti:
 
 — Burada attan ineceksiniz. Prensimizin sarayına yürüyerek gideceksiniz.
@@ -115,5 +114,4 @@ Gayet fasîh bir Ulahçayla:
 Dedi...
 Sebebi bilinmez bir korkunun şaşırtıcı heyecanıyla dilleri tutulmuş kurt kürklü zengin Boyar reisleri, büyük kılıçlı cesur muharipler, çelik zırhlı voyvodalar, iki dakika evvelki hükümdarlarının daha soğumayan naaşını çiğneyerek, bir anda, bir darbeyle bütün Eflâk'ı zaptediveren bu korkunç Türk'ün elini öpüyorlar, yüzüne bakamıyorlardı.
 
-🙝🙟
 Sarayın dışındaki muhafızlar da, içerdekiler gibi şaşırdılar. Korkudan kımıldayamadılar. Silahlarını yerlere atıp teslim oldular. Yalnız iki kişinin... Davul çalana "Teşrifatı bozuyorsunuz!" diye kılıç kaldıran sarhoş kumandanla, dolu dizgin kaçmak isteyen birinci zâbitin kelleleri uçuruldu! İşte bu kadar..

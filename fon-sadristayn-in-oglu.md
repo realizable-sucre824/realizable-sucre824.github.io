@@ -103,7 +103,6 @@ Madam Sadriştayn sordu:
 — Bak...
 İkisi tâ yemek zamanına kadar pencereden güzel İstanbul'un nur içinde parlayışına uzun uzun baktılar. Hiç konuşmadılar.
 
-🙝🙟
 Fon Sadriştayn bu milli bayramın ertesi günü, daha ertesi günü rahat edemedi. Vâkıâ nikris sızıları durmuştu. Lâkin "sabit bir fikir" ruhuna sükûn vermiyor, onu eski kayıtsızlığına döndürmüyordu. Acaba cihana böyle bir dâhi yetiştiren kadın nasıl bir şeydi?
 
 — Ah onu bir görsem...
@@ -190,7 +189,6 @@ Fon Sadriştayn heyecandan boğuluyordu:
 — Onu da affediniz!
 Diye kekeledi. Başka birşey söyleyemedi. Bu karanlıkta duramadı. Düşünemedi. Döndü. Kapıdan çıktı. Ürkmüş bir deli gibi kendisini bahçeye attı. Vaktiyle hakikatini inkâr ettiği bir mâbetten kovulan perişan bir dinsiz nedametiyle bu zümrüt yuvadan, milletin bu mukaddes kâbesinden hızla uzaklaştı.
 
-🙝🙟
 Apartımanın kapısını açan Madam Sadriştayn haykırdı:
 
 — Hani bastonun?

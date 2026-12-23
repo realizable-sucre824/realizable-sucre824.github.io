@@ -59,7 +59,6 @@ Bülbüller keskin keskin ötüyor, uzaktan mandıraların köpekleri havlıyorl
 Dedi. Dükkanında örsü ile çekicinden başka kıymetli bir şeyi yoktu. Bunlar da çalınmaya değmezdi. Kimsenin işine yaramazdı ki, hırsız aşırmak sıkıntısına girsin...
 İçeriden kapıyı sürmeledi. Dizdarların müdahalesi canını sıkmıştı. İşte şehirde yaşamak da bir türlü esirlikti. Halbuki dağ başında, köyde sanatı geçmezdi. Birden ağır bir yorgunluk duydu. Kandilini yakmaya üşendi. Ocağın soluna gelen alçak musandıraya el yordamıyla çıktı. Büyük bir ayı pöstekisinden ibaret olan yatakçığına uzandı.
 
-🙝🙟
 Sıçrayarak uyandı. Kapısı vuruluyordu. Uyku sersemliğiyle:
 
 — Kim o? diye haykırdı.
@@ -122,7 +121,6 @@ Sipâhîler kendilerine pek ucuz kılıç döven bu adamı kurtarmaya sözleşti
 O daha pek gençken, vezir amcasının lütfunu bile çekememiş, minnettar kalmamak için aile ocağından kaçmış, gurbet ellerine atılmıştı. Şimdi kör talihi, onu bak kime köle edecekti?
 Sipâhîler: "Hacı'nın yaşı yetmişi aşmış... Zaten daha ne kadar yaşar ki... O ölünce yine sen hür kalır, bize kılıç yaparsın. Haydi, düşünme usta, düşünme!" diyorlardı.
 
-🙝🙟
 Hacı Kasap, kesilecek kolun diyetini hâkime saydığı gün, Koca Ali'yi arkasına taktı. Dükkâna getirdi. Bu adam gayet titiz, gayet huysuz, gayet berbat bir ihtiyardı. Hiç durmadan dırdır söylenirdi. Hasisliğinden şimdiye kadar bir hizmetçi, bir çırak tutamamıştı. Koca Ali'yi eline geçirince hemen dükkânının köşesinde bir set yerleştirdi. Üstüne bir şilte koydu. Geçti, oraya oturdu. Her şeyi ona yaptırmaya başladı. Ama her şeyi... Sabah namazından beş saat evvel şehirden iki saat ötedeki mandırasından o gün satılacak koyunları ona getirtiyor, ona kestiriyor, ona yüzdürüyor, ona parçalatıyor, ona sattırıyor... Tâ akşam namazına kadar durmadan emirler veriyordu. Zavallıya verdiği yalnız bulgur çorbasıydı. Bazen kendi artıklarını köpeğe verir gibi önüne atardı. Geceleri dükkanı baştan aşağı yıkatıyor, uykuya yatırmadan ertesi sabah için koyun getirmek üzre mandırasına yolluyordu. Odununu bile ormandan ona kestiriyor, suyunu ona taşıtıyor, her işi, her işini ona gördürüyordu. Hatta evinin bahçesindeki lağım kuyusunu bile ona ayıklattı.
 Koca Ali sade suya bulgur çorbasıyla bu kadar zahmetlere yıllarca göğüs gerebilecekti. Fakat Hacı Kasap'ın ikide bir:
 
@@ -140,7 +138,6 @@ Kaçmayı namusuna yediremiyordu.
 İşte o vakit gerçekten hırsızlık etmiş olacaktı.
 Fakat bu herifin ikide bir de bu yaptığını başa kakmasına tahammül... Ölümden pek güç, ölümden pek acı, ölümden pek ağırdı...
 
-🙝🙟
 Hacı Kasap'a köle olduğunun tam haftasıydı. Günlerden Cuma idi. Yine erkenden mandıraya gitmiş, koyunları getirmiş, salhânede yüzmüş, dükkandaki çengellere asmıştı. Tezgahın solundaki büyük, yağlı siyah taşta satırları biliyor, yine "Ne yapacağım, ne yapacağım?" diye düşünüyor, dudaklarını ısırıyordu. Daha efendisi gelmemişti. Satırları bitirince, büyük bıçakları bilemeye başladı. "Ne yapacağım, ne yapacağım?" hülyasına öyle dalmıştı ki... Kasabın geldiğini duymadı. Ansızın uğursuzun boğuk sesi yüreğini ağzına getirdi:
 
 — Ne yapıyorsun be?...

@@ -13,7 +13,6 @@ Askerler, başlarını tepelerinden gelen sese doğru kaldırdılar. Kuru Kadı'
 .......
 Askerler koyunları toplamaya başladılar. Kuru Kadı'nın dirsekleri acıdı. Doğruldu. Tekrar Zigetvar'a baktı. Üst tarafındaki göl, kirli bakır bir levha gibi yeri kaplıyordu. Kargalar, havaya boşaltılmış bir çuval canlı kömür ellemeleri gibi karmakarışık geçiyorlar, sükûtu parçalayan keskin, sivri sesleriyle gaklıyorlardı. Kalbinde ağır bir elem duydu. "Hayırdır inşallah..." dedi. Canı o kadar sıkılıyordu ki... Elleri arkasında, başı önüne eğik, bastığı siyah kaplama taşlarına görmez bir dikkatle bakarak yavaş yavaş yürüdü. Derin bir karanlık kuyusunu andıran merdivenin dar basamaklarında kayboldu.
 
-🙝🙟
 ... Arife sabahı, herkes uyurken, o, her vakitki gibi yine uyanıktı! Mescit odasının önündeki taş yalakta, iki büklüm, abdestini tazeliyordu. Giden gece, daha gölgeden eteklerini toplayamamıştı. Bahçeye çıkan kapı kemerinde asılı kandil, sönük ziyasıyla, duvarları titretiyordu.
 
 — Hey, çavuşbaşı... Hey!...
@@ -84,7 +83,6 @@ Diye bağırmaya başladılar. Kuru Kadı'nın iri patlak gözleri yaşardı. Y�
 ....
 Gazilerin hepsi buna razı oldu. Öğleye kadar durdular. Abdest aldılar, namaz kıldılar, tekbir çektiler, helalleştiler. Kıraçin'in askerleri sardıkları palangadan yükselen derin uğultuyu hep teklif ettikleri "Vire" münakaşasının gürültüsü sanıyorlardı.
 
-🙝🙟
 Ansızın, uzaktaki Türk kulelerinden atılan "işaret topları" işitildi. Bu, "Biz, dörtnala geliyoruz!" demekti. Kuru Kadı, eliyle hisarın kapısını açtı. Grijgal gazileri "Allah, Allah" naralarıyla müthiş bir çöl fırtınası gibi fışkırdılar. İki koldan hücum olunuyordu. Kollardan birisine Deli Hüsrev, birisine Deli Mehmed baş olmuştu.
 Ovada, Grijgal'e gelen yollardan bir toz dumandır kalkıyordu. Nice bin atlı imdada koşuyor sanılırdı. Düşman, bu hâli görünce şaşırdı. İki ateş arasında kaldığını anladı. Halbuki toz duman içinde yaklaşanlar ancak beş on gaziydi.
 ... Bozgun başladı.
@@ -111,7 +109,6 @@ Er meydanının kanlı yüzüne "gece siyah saçlarını" dağıtırken münadi 
 — Gaziler hisara!...
 Sadâsı duyuldu. Dönen gaziler içinde kılıcından kanlar damlayan Kuru Kadı, birkaç sipahi ile dışarıda kaldı. Yaralıları taşıttı. Şehit olanları saydırdı. Bunlar tam on dokuz kahramandı... Düşman altmış dört ceset bırakmış, diğer ölülerinin hepsini kaçırmıştı. Kuru Kadı, sabahtan beri yemek yememiş, su içmemiş, durup dinlenmemişti... Toplattığı şehitleri hisarın önündeki meydana yığdırdı. Şehit Deli Mehmed'in naaşını kendi buldu. Kesik başı koltuğunda, uyur gibi, sakin yatıyordu. Olduğu yerde gömdürdü. Sonra yanındakileri savdı. Bu taze mezarın başına çöktü. Ezberden "Yâsin" okumaya başladı. Dışarlarda kimse yoktu, yalnız uzakta palanga kapısındaki nöbetçi dolaşıyordu. Kuru Kadı okurken, önündeki mezarın birden yeşil nurlarla tutuştuğunu gördü. Sesi kısıldı. Dudaklarını oynatamadı. Çeneleri kitlendi. Bu yeşil nurun içinde Deli Mehmed'in kanlı boynuna sarılmış beyaz kanatlı bir melâike, hem onu nurdan elleriyle okşuyor, hem açık alnını öpüyordu. Bu sıcak, bu yeşil nur büyüdü. Taştı. Bütün âlem bu nurun içinde kaldı. Kuru Kadı'nın gözleri kamaştı. Ruhu yandı. Kendinden geçti.
 
-🙝🙟
 Onu, daha ilk defa böyle derin bir uykuya dalmış gören yoldaşları zorla kaldırdılar. Koltuklarına girdiler:
 
 — Haydi, kapı kapanacak, dediler; içeri gir.
@@ -144,7 +141,6 @@ Kuru Kadı yere diz çöktü, ağlamaya başladı:
 .....
 Kuru Kadı, gittikçe öyle serseri, öyle perişan, öyle berbat oldu ki... Kendisini o kadar seven Vali Ahmed Bey bile, Budin'den gelince, onun hallerine dayanamadı. Nihayet "Bu meczup bir kişidir. Palangada hizmetinden istifade olunamaz." diye geriye göndermeye mecbur oldu. Aradan epey zaman geçti. Serhadde değil, hatta Grijgal hisarında bile herkes Kuru Kadı'yı unuttu. Yalnız yazdığı destan okunuyor, hiç unutulmuyordu.
 
-🙝🙟
 On iki sene sonra...
 Zigetvar'ın zaptı akşamı yaralılar toplanırken meşhur kahraman Deli Hüsrev'in —bir gülleyle parçalanmış— naaşı yanında, uzun boylu, ak saçlı, ak sakallı, yeşil cübbeli bir şehit buldular. Kıbleye karşı yüzükoyun uzanmış yatan bu şehidin büyük, yeşil sarığı henüz bozulmamıştı. Üzerinde hiçbir silah yoktu. Yarası, neresinden olduğu belli değildi. Günlerce süren muhâsara esnasında hiç kimse böyle bir adam görmemişti. İnceden inceye tahkîkat yapıldı. Kim olduğu bir türlü anlaşılamadı.
 O vakit birçok gazilerin "gayp ordusundan imdada gelmiş bir velî" sandıkları bu şehit, acaba, Grijgal hisarının o eski meczup kadısı mıydı?

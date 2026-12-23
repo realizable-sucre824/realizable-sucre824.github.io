@@ -46,7 +46,6 @@ Diye dua etti. Namık Efendi:
 — Amin, amin!
 Dedi. Davaya, doğruluğa dair bir saat kadar konuştular. Vekâlet için anlaştılar. Avukat ümitsizdi. Bu işi hatır için alıyordu. Haksızlık o kadar meydanda idi ki...
 
-🙝🙟
 İki hafta sonra, aynı saatte Ali Hoca, yeşil boyalı dükkanın kapısında göründü. Namık Efendi bir arzuhal yazıyordu. Gözlüğünün üstünden müşterisini görünce güldü:
 
 — Hoşgeldin be! Ne dersin, davayı kazandık!

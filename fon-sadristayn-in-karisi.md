@@ -151,7 +151,6 @@ Dedi. Yemekten sonra küçük bir sepetin içine yatırılmış yavrumu gördüm
 . . . . . . .
 Oh, azizim, ne çabuk... Tarabya'ya geldik. Ben buraya çıkacağım. Veriniz elinizi, sıkayım. Anladınız ya, ben niçin otuz okkadan doksan beş kilo oldum. Alman kadını... Alman hayatı... İntizamla istirahat! İşte saadetin sırrı! Allahaısmarladık. Her pazar yayan Çamlıca tepesine çıkarız. Sen de gelirsen, orada görüşürüz. Allahaısmarladık..!"
 
-🙝🙟
 — Madama benden ihtiramlar!
 Dedim. Elimi sıktı. Kalktı, hızla yürüdü. İskeleden inip diğer yolcuların arasında kayboluncaya kadar arkasından baktım. Vapur kalktı. Göğsümden asabî bir ağırlığın yükseldiğini, nefes aldırmayacak gibi boğazıma tıkandığını duyuyordum.
 Artık, mesut olmak için...
