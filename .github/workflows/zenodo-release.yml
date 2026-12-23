@@ -61,11 +61,8 @@ jobs:
                       zf.write(p, os.path.join(f"ozdemirhabil-ozdemirhabil.github.io-{sha[:7]}", os.path.relpath(p, ".")))
 
           # 3. Eski Zenodo serisi (24657454) uzerine New Version ac
+          import time
           zen_base = "https://" + "zenodo" + ".org/api"
-          zen_headers = {
-              "Authorization": f"Bearer {os.environ['ZENODO_TOKEN']}",
-              "Content-Type": "application/json"
-          }
 
           def zen_req(url, data=None, method="GET", ctype="application/json"):
               h = {"Authorization": f"Bearer {os.environ['ZENODO_TOKEN']}"}
@@ -82,16 +79,23 @@ jobs:
           rec_data = zen_req(f"{zen_base}/records/24657454")
           latest_id = rec_data["id"]
 
-          deps = zen_req(f"{zen_base}/deposit/depositions?sort=mostrecent&size=5")
+          deps = zen_req(f"{zen_base}/deposit/depositions?status=unsubmitted&size=10")
           draft_id = None
           for d in deps:
-              if not d.get("submitted", True) and str(d.get("conceptrecid")) == "24657454":
+              if str(d.get("conceptrecid")) == "24657454":
                   draft_id = d["id"]
                   break
 
           if not draft_id:
-              nv_data = zen_req(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", method="POST")
-              draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
+              for deneme in range(3):
+                  try:
+                      nv_data = zen_req(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", method="POST")
+                      draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
+                      break
+                  except Exception:
+                      if deneme == 2:
+                          raise
+                      time.sleep(6)
 
           draft = zen_req(f"{zen_base}/deposit/depositions/{draft_id}")
           bucket_url = draft["links"]["bucket"]
