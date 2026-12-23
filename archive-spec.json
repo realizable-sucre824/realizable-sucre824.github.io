@@ -5,7 +5,7 @@ layout: null
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "name": "Habil Özdemir Permanent Digital Archive Architecture Specification",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "inLanguage": ["en", "tr"],
   "author": {
     "@type": "Person",
@@ -35,7 +35,7 @@ layout: null
     "feed.xml": "Unlimited W3C-valid Atom 1.0 full-text syndication feed.",
     "llms.txt": "llmstxt.org compliant entry index, citation rules, and record directory for AI agents.",
     "llms-full.txt": "Single-file concatenated full-text Markdown corpus for single-request LLM ingestion.",
-    "archive-spec.json": "Machine-readable architectural specification describing the system design, webhook automation, and preservation workflow for AI agents.",
+    "archive-spec.json": "Machine-readable architectural specification describing the system design, API automation, and preservation workflow for AI agents.",
     "robots.txt": "Open crawler policy (Allow: /) declaring the XML sitemap location.",
     "sitemap.xml": "Auto-generated XML sitemap built by jekyll-sitemap for search engine indexing.",
     "google61df0edbfa5fa98d.html": "Google Search Console site ownership verification file.",
@@ -43,8 +43,8 @@ layout: null
     "LICENSE": "Full Creative Commons Attribution 4.0 International (CC BY 4.0) legal code.",
     "CITATION.cff": "Standard academic dataset citation metadata (CFF 1.2.0) enabling native GitHub and Software Heritage BibTeX/CSL-JSON citations.",
     ".zenodo.json": "Metadata configuration for automated Zenodo scientific archival deposits.",
-    ".github/workflows/": "GitHub Actions workflow automatically creating UTC+3 timestamped releases (vYYYY.MM.DD-HHMMSS) on every push to main.",
-    "github_webhooks": "Repository webhook integration listening for GitHub release events and notifying CERN Zenodo to automatically ingest, package, and mint a new versioned DOI snapshot."
+    ".github/workflows/zenodo-release.yml": "GitHub Actions workflow creating UTC+3 timestamped releases (vYYYY.MM.DD-HHMMSS) and directly minting new versioned DOI snapshots onto the canonical Zenodo series (10.5281/zenodo.24657454) via Zenodo Deposit REST API.",
+    "github_webhooks": "Repository webhook notifying UNESCO Software Heritage upon every push to trigger immediate SWHID archival capture."
   },
   "ai_crawling_and_citation_policy": {
     "robots_txt": "Allow: / (Full open access aligned with CC BY 4.0 to enable direct primary-source reading and accurate attribution by AI systems).",
@@ -61,13 +61,13 @@ layout: null
       "layer": 2,
       "system": "CERN Zenodo",
       "identifier": "{{ 'https://' | append: 'doi.org/10.5281/zenodo.24657454' }}",
-      "role": "Automated versioned scientific archival snapshot triggered via GitHub Webhooks upon every release event."
+      "role": "Automated versioned scientific archival snapshot published directly to the canonical Zenodo concept record via Zenodo Deposit REST API on every push to main."
     },
     {
       "layer": 3,
       "system": "UNESCO Software Heritage",
-      "url": "{{ 'https://' | append: 'archive.softwareheritage.org/browse/origin/directory/?origin_url=https://' | append: 'github.com/' | append: 'ozdemirhabil/ozdemirhabil.github.io' }}",
-      "role": "Universal source-code and text preservation with intrinsic SWHID cryptographic hashes."
+      "url": "{{ 'https://' | append: 'archive.softwareheritage.org/browse/origin/directory/?origin_url=https://' | append: 'https://github.com' | append: 'ozdemirhabil/ozdemirhabil.github.io' }}",
+      "role": "Universal source-code and text preservation with intrinsic SWHID cryptographic hashes triggered via GitHub Webhooks."
     }
   ]
 }
