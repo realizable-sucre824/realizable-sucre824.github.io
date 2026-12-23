@@ -2,9 +2,7 @@
 
 Yunus Emre
 
-Miskin
-
-Âdem oğlanı, nefse zebun olmuşdur
+Miskin Âdem oğlanı, nefse zebun olmuşdur
 
 Hayvan canavar gibi, otlamağa kalmıştır
 
