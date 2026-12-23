@@ -164,7 +164,7 @@ Vilson prensiplerinin cazip vaidlerine kapılarak harbden bıkan veya mağlûbiy
 
  esnasında, (Tebriz) de bulunan kolordu karargâhımın lâğvolunarak Sadrâzam İzzet Paşa tarafından erkân-ı harbiye-i umumiye reisliğine getirilmekliğim arzusiyle İstanbul'a celbolundum. Gelirken (Batum) depolarındaki birçok sahra Japon topları ve mermilerini iki büyük şalopeye yüklettirdim ve Reşitpaşa vapuruna bağlıyarak (Trabzon) a çıkarttım.[7]
 
-{{metin girintisi|1em|28 Teşrinisani 334 de Reşitpaşa vapuriyle Boğaziçine girdiğimiz zaman karşılıklı İngiliz ve Fransız bayraklarının sallandığını görerek heyecana geldim, Büyükdere'de merasimle İngiliz bayrağının çekildiğini gördüğüm dakikada (Tek dağ başı mezar oluncaya kadar) mücadele ederek istiklâlimizi kurtarmağa vicdanıma karşı ahdettim ve (Ya istiklâl, ya ölüm!) diye haykırdım.[8]
+{ {metin girintisi|1em|28 Teşrinisani 334 de Reşitpaşa vapuriyle Boğaziçine girdiğimiz zaman karşılıklı İngiliz ve Fransız bayraklarının sallandığını görerek heyecana geldim, Büyükdere'de merasimle İngiliz bayrağının çekildiğini gördüğüm dakikada (Tek dağ başı mezar oluncaya kadar) mücadele ederek istiklâlimizi kurtarmağa vicdanıma karşı ahdettim ve (Ya istiklâl, ya ölüm!) diye haykırdım.[8]
 
 29 Teşrinisani 334 (1918) Zeyrek'te Kilise Camii karşısındaki ağabeyimin evinin bahçesinde, ziyaretime gelen Harbiye Nezareti Müsteşarı en yakın aziz arkadaşım Miralay İsmet Bey'e[9] milletin istiklâlini kurtarmak için düşüncelerimi şöylece izah ettim:
 
@@ -956,7 +956,7 @@ Mirliva Kâzım Karabekir
 
 Fr. :7
 
- {{metin girintisi|1em|Ali Fuad Paşa hazretlerinin İstanbul hükûmetince azli haberi alınca şunu yazdım:
+ { {metin girintisi|1em|Ali Fuad Paşa hazretlerinin İstanbul hükûmetince azli haberi alınca şunu yazdım:
 
 HARBİYE NEZARETİNE
 
@@ -1247,7 +1247,7 @@ Diğer taraftarı mesleki celili askeriden ihraç edilmiş bulunan Mustafa Kemal
 
 Sadrıâzam Damat Ferit
 
-{{metin girintisi|1em|Harbiye nazırı Süleyman Şefik Paşa da bu tezkereyi şu haşiye ile tamim ederek bana göndermiş : (Mensubini askeriyenin bu gibi teşebbüsatı hattâ tasvipkâr bir vaziyet ile telâkkisinin faide yerine selâmeti memleket namına gayri kabili telâfi azim zararları müstelzim olacağı, istiklâl ve vaziyeti umumiyei memleketi bile nakabili tevekki hatalara ilka eyliyeceği geçirdiğimiz pek elim tecrübelerle sabittir.) Hayrete şayan cihet bu insanlarda milletin istiklâlini kurtaracaklarını zannediyorlar ve harekâtı milliyenin felâket olacağını orduya anlatmağa uğraşıyorlar. Bu günler tarihi ve cidden pek naziktir. Bu hususta fazla mütalâa yazmaktan ise muhaberatı iyi okumak daha hayırlıdır.
+{ {metin girintisi|1em|Harbiye nazırı Süleyman Şefik Paşa da bu tezkereyi şu haşiye ile tamim ederek bana göndermiş : (Mensubini askeriyenin bu gibi teşebbüsatı hattâ tasvipkâr bir vaziyet ile telâkkisinin faide yerine selâmeti memleket namına gayri kabili telâfi azim zararları müstelzim olacağı, istiklâl ve vaziyeti umumiyei memleketi bile nakabili tevekki hatalara ilka eyliyeceği geçirdiğimiz pek elim tecrübelerle sabittir.) Hayrete şayan cihet bu insanlarda milletin istiklâlini kurtaracaklarını zannediyorlar ve harekâtı milliyenin felâket olacağını orduya anlatmağa uğraşıyorlar. Bu günler tarihi ve cidden pek naziktir. Bu hususta fazla mütalâa yazmaktan ise muhaberatı iyi okumak daha hayırlıdır.
 
 Hakikat meydanda olduğundan hükümler kolay verilebilir. Heyeti temsiliyeden cevaba intizarla beraber Harbiye nezaretine atideki şifreyi yazdım ve kolordulara tamim ettim.
 
