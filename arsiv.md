@@ -3,8 +3,6 @@ layout: default
 title: Arşiv
 ---
 
-Bu dijital arşivde **5846 sayılı Fikir ve Sanat Eserleri Kanunu** uyarınca koruma süresi dolmuş, kamu malı statüsünde **133 eser** yer almaktadır. Metinler, asıl nüshaları kaynak gösterilerek birebir aktarılmıştır.
-
 ## Abdülaziz devri Osmanlı belgeleri
 
 * [Abdülaziz tarafından cülûsunu müteakip sadarete gönderilen hat](/abdulaziz-tarafindan-culusunu-muteakip-sadarete-gonderilen-hat.html)
