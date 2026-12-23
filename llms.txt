@@ -22,5 +22,5 @@ layout: null
 ## Arşiv Kayıtları
 {% assign sirali = site.pages | sort: "title" -%}
 {% for post in sirali -%}
-{% if post.ext == '.md' %}{% if post.name != 'README.md' %}{% if post.name != 'arsiv.md' %}{% if post.name != 'yasal-uyari.md' %}- [{{ post.title }}]({{ post.url | absolute_url }})
+{% if post.path contains '.md' %}{% if post.name != 'README.md' %}{% if post.name != 'arsiv.md' %}{% if post.name != 'yasal-uyari.md' %}- [{{ post.title }}]({{ post.url | absolute_url }})
 {% endif %}{% endif %}{% endif %}{% endif %}{% endfor %}
