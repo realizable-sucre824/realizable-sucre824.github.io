@@ -24,3 +24,4 @@ layout: null
 {% for post in sirali -%}
 {% if post.path contains '.md' %}{% if post.name != 'README.md' %}{% if post.name != 'arsiv.md' %}{% if post.name != 'yasal-uyari.md' %}- [{{ post.title }}]({{ post.url | absolute_url }})
 {% endif %}{% endif %}{% endif %}{% endif %}{% endfor %}
+

@@ -5,3 +5,4 @@ Bu internet sitesinde ve dijital arşivde yer alan bilgi, hesaplama, kod, yorum,
 ### Kamu Malı Eserler ve Kaynak Gösterimi
 
 Bu dijital arşivde yer alan tüm metinler, 5846 sayılı Fikir ve Sanat Eserleri Kanunu'nun 27. maddesi ve ilgili hükümleri uyarınca koruma süresi dolmuş kamu malı (public domain) eserler ile resmî tarihî belgelerden oluşmaktadır. Her eserin başında asıl nüsha kaynağı (Türkçe Vikikaynak) açık bağlantı ile belirtilmiş olup metinler özgün bütünlüklerine sadık kalınarak birebir aktarılmıştır. Arşivin teknik yapısı ve derleme düzeni Creative Commons Attribution 4.0 International (CC BY 4.0) kapsamında paylaşılmaktadır.
+
