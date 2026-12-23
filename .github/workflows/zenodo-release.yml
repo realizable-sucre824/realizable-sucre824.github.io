@@ -71,9 +71,13 @@ jobs:
           rec_data = json.loads(rec_req.read().decode("utf-8"))
           latest_id = rec_data["id"]
 
-          nv_req = urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", headers=zen_headers, method="POST"))
-          nv_data = json.loads(nv_req.read().decode("utf-8"))
-          draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
+          dep_check = json.loads(urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{latest_id}", headers=zen_headers)).read().decode("utf-8"))
+          if "latest_draft" in dep_check.get("links", {}):
+              draft_id = dep_check["links"]["latest_draft"].split("/")[-1]
+          else:
+              nv_req = urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", headers=zen_headers, method="POST"))
+              nv_data = json.loads(nv_req.read().decode("utf-8"))
+              draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
 
           draft_req = urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{draft_id}", headers=zen_headers))
           draft = json.loads(draft_req.read().decode("utf-8"))
