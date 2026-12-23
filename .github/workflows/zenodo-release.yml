@@ -67,29 +67,41 @@ jobs:
               "Content-Type": "application/json"
           }
 
-          rec_req = urllib.request.urlopen(urllib.request.Request(f"{zen_base}/records/24657454", headers={"Authorization": f"Bearer {os.environ['ZENODO_TOKEN']}"}))
-          rec_data = json.loads(rec_req.read().decode("utf-8"))
+          def zen_req(url, data=None, method="GET", ctype="application/json"):
+              h = {"Authorization": f"Bearer {os.environ['ZENODO_TOKEN']}"}
+              if ctype:
+                  h["Content-Type"] = ctype
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h, method=method))
+                  raw = r.read().decode("utf-8")
+                  return json.loads(raw) if raw else {}
+              except urllib.error.HTTPError as e:
+                  print(f"ZENODO HTTP {e.code} ({method} {url}):", e.read().decode("utf-8", errors="ignore"))
+                  raise
+
+          rec_data = zen_req(f"{zen_base}/records/24657454")
           latest_id = rec_data["id"]
 
-          dep_check = json.loads(urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{latest_id}", headers=zen_headers)).read().decode("utf-8"))
-          if "latest_draft" in dep_check.get("links", {}):
-              draft_url = dep_check["links"]["latest_draft"]
-          else:
-              nv_req = urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", headers=zen_headers, method="POST"))
-              nv_data = json.loads(nv_req.read().decode("utf-8"))
-              draft_url = nv_data["links"]["latest_draft"]
-          draft_id = draft_url.split("/")[-1]
+          # Acik kalmis taslak varsa depozit listesinden bul
+          deps = zen_req(f"{zen_base}/deposit/depositions?size=10")
+          draft_id = None
+          for d in deps:
+              if not d.get("submitted", True) and str(d.get("conceptrecid")) == "24657454":
+                  draft_id = d["id"]
+                  break
 
-          draft_req = urllib.request.urlopen(urllib.request.Request(draft_url, headers=zen_headers))
-          draft = json.loads(draft_req.read().decode("utf-8"))
+          if not draft_id:
+              nv_data = zen_req(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", method="POST")
+              draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
+
+          draft = zen_req(f"{zen_base}/deposit/depositions/{draft_id}")
           bucket_url = draft["links"]["bucket"]
 
           for old_f in draft.get("files", []):
-              urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{draft_id}/files/{old_f['id']}", headers=zen_headers, method="DELETE"))
+              zen_req(f"{zen_base}/deposit/depositions/{draft_id}/files/{old_f['id']}", method="DELETE", ctype=None)
 
           with open(zip_name, "rb") as f_bin:
-              up_headers = {"Authorization": f"Bearer {os.environ['ZENODO_TOKEN']}", "Content-Type": "application/octet-stream"}
-              urllib.request.urlopen(urllib.request.Request(f"{bucket_url}/{zip_name}", data=f_bin.read(), headers=up_headers, method="PUT"))
+              zen_req(f"{bucket_url}/{zip_name}", data=f_bin.read(), method="PUT", ctype="application/octet-stream")
 
           meta = draft["metadata"]
           meta["publication_date"] = now.strftime("%Y-%m-%d")
@@ -101,9 +113,8 @@ jobs:
               "resource_type": "software",
               "scheme": "url"
           }]
-          urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{draft_id}", data=json.dumps({"metadata": meta}).encode("utf-8"), headers=zen_headers, method="PUT"))
+          zen_req(f"{zen_base}/deposit/depositions/{draft_id}", data=json.dumps({"metadata": meta}).encode("utf-8"), method="PUT")
 
-          pub_req = urllib.request.urlopen(urllib.request.Request(f"{zen_base}/deposit/depositions/{draft_id}/actions/publish", headers=zen_headers, method="POST"))
-          pub_data = json.loads(pub_req.read().decode("utf-8"))
+          pub_data = zen_req(f"{zen_base}/deposit/depositions/{draft_id}/actions/publish", data=b"{}", method="POST")
           print("ESKI SERI UZERINE YENI SURUM YAYINLANDI:", pub_data.get("doi"))
           PY
