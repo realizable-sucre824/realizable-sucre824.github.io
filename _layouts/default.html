@@ -6,30 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
     <link rel="describedby" type="text/markdown" title="{{ site.title }}" href="{{ '/llms.txt' | absolute_url }}">
-    {% if page.name contains '-UTC3.md' %}
-      {% assign p = page.name | remove: '.md' | split: '-' %}
-      <title>{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }} | {{ site.title }}</title>
-      <link rel="canonical" href="{{ page.url | absolute_url }}">
-      <meta property="og:type" content="article">
-      <meta property="og:url" content="{{ page.url | absolute_url }}">
-      <meta property="og:title" content="{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }}">
-      <meta property="og:description" content="{{ site.description }}">
-      <meta name="description" content="{{ site.description }}">
+    {% seo %}
+    {% if page.url != '/' and page.url != '/arsiv.html' and page.url != '/yasal-uyari.html' %}
       <script type="application/ld+json">
       {
         "@context": "{{ 'https://' | append: 'schema.org' }}",
-        "@type": "Article",
-        "headline": "{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }}",
+        "@type": "CreativeWork",
+        "name": {{ page.title | jsonify }},
         "url": "{{ page.url | absolute_url }}",
-        "datePublished": "{{ p[0] }}-{{ p[1] }}-{{ p[2] }}T{{ p[3] }}:{{ p[4] }}:00+03:00",
-        "dateModified": "{{ p[0] }}-{{ p[1] }}-{{ p[2] }}T{{ p[3] }}:{{ p[4] }}:00+03:00",
         "inLanguage": "tr",
-        "license": "{{ 'https://' | append: 'creativecommons.org/licenses/by/4.0/' }}",
-        "author": {
-          "@type": "Person",
-          "name": "{{ site.author }}",
-          "sameAs": "{{ 'https://' | append: 'orcid.org/0009-0000-6293-8385' }}"
-        },
+        "license": "{{ 'https://' | append: 'creativecommons.org/publicdomain/mark/1.0/' }}",
         "isPartOf": {
           "@type": "Collection",
           "name": "{{ site.description }}",
@@ -37,8 +23,6 @@
         }
       }
       </script>
-    {% else %}
-      {% seo %}
     {% endif %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
@@ -46,12 +30,9 @@
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
       <h1><a href="{{ '/' | absolute_url }}">{{ site.title }}</a></h1>
-      {% if page.name contains '-UTC3.md' %}
-        <p style="color: #59636e; font-size: 0.9em;">Yazar: {{ site.author }} · Tarih: {{ page.name | remove: '.md' }}</p>
-      {% endif %}
       {{ content }}
       <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
-        <a href="{{ '/yasal-uyari.html' | relative_url }}">Yasal Uyarı</a> · Lisans: <a href="{{ 'https://' | append: 'creativecommons.org/licenses/by/4.0/' }}">CC BY 4.0</a> · This site is open source. <a href="{{ site.github.repository_url }}/edit/main/{{ page.path }}">Improve this page</a>.
+        <a href="{{ '/arsiv.html' | relative_url }}">Arşiv</a> · <a href="{{ '/yasal-uyari.html' | relative_url }}">Yasal Uyarı</a> · Hukuki Statü: Kamu Malı (5846 s. FSEK) · This site is open source. <a href="{{ site.github.repository_url }}/edit/main/{{ page.path }}">Improve this page</a>.
       </div>
     </div>
   </body>

@@ -5,19 +5,16 @@ layout: null
 
 > {{ site.description }}
 
-- **Yazar:** {{ site.author }}
+- **Derleyen:** {{ site.author }}
 - **ORCID:** 0009-0000-6293-8385
-- **Lisans:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+- **Hukuki Statü:** Kamu Malı Eserler (5846 s. FSEK)
 - **Resmî Web Sitesi:** {{ '/' | absolute_url }}
-- **Yasal Uyarı:** {{ '/yasal-uyari.html' | absolute_url }}
 
 ---
-{% assign archive_pages = site.pages | where_exp: "item", "item.name contains '-UTC3.md'" | sort: "name" | reverse -%}
-{% for post in archive_pages -%}
-{% assign p = post.name | remove: '.md' | split: '-' %}
-## {{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }}
+{% assign eserler = site.pages | where_exp: "item", "item.name != 'README.md' and item.name != 'arsiv.md' and item.name != 'yasal-uyari.md' and item.ext == '.md'" | sort: "title" -%}
+{% for post in eserler -%}
+## {{ post.title }}
 - **Kalıcı Bağlantı:** {{ post.url | absolute_url }}
-- **Arşiv Kaydı:** {{ post.name | remove: '.md' }}
 
 {{ post.content }}
 

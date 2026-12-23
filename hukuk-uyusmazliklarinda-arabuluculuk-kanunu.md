@@ -1,0 +1,39 @@
+# Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu
+
+**Kategori:** Türkiye Cumhuriyeti kanunları · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Hukuk_Uyu%C5%9Fmazl%C4%B1klar%C4%B1nda_Arabuluculuk_Kanunu) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+
+---
+
+22 Haziran 2012 CUMASayı: 28331Resmî Gazete
+
+KANUN
+
+Kanun No. 6325
+
+Kabul Tarihi: 7/6/2012
+
+↑ 12/10/2017 tarihli ve 7036 sayılı Kanunun 17 nci maddesiyle, bu maddenin birinci fıkrasının (b) bendine “gerçekleştiren,” ibaresinden sonra gelmek üzere “tarafların çözüm üretemediklerinin ortaya çıkması hâlinde çözüm önerisi de getirebilen,” ibaresi ve (d) bendinden sonra gelmek üzere (e) bendi eklenmiş ve diğer bentler buna göre teselsül ettirilmiştir.
+
+↑ 12/10/2017 tarihli ve 7036 sayılı Kanunun 18 inci maddesiyle, bu fıkrada yer alan “taraflar da” ibaresi “taraflar ve görüşmelere katılan diğer kişiler de” şeklinde değiştirilmiştir.
+
+↑ 12/10/2017 tarihli ve 7036 sayılı Kanunun 23 üncü maddesiyle, bu fıkrada yer alan “taraflar veya vekillerince” ibareleri “taraflar, kanuni temsilcileri veya avukatlarınca” şeklinde değiştirilmiştir.
+
+↑ 28/3/2023  tarihli ve 7445 sayılı Kanunun 32 nci maddesiyle bu fıkrada yer alan  “yapar.” ibaresi “yapar ve taraflar hazır değilse her türlü iletişim vasıtasını kullanarak hazır bulunmayan tarafları bilgilendirir.” şeklinde değiştirilmiştir.
+
+↑ 12/10/2017 tarihli ve 7036 sayılı Kanunun 24 üncü maddesiyle, bu maddenin ikinci fıkrasında yer alan “asıl uyuşmazlık hakkındaki görev ve yetki kurallarına göre belirlenecek olan mahkemeden” ibaresi “arabulucunun görev yaptığı yer sulh hukuk mahkemesinden” şeklinde ve aynı maddenin üçüncü fıkrasında yer alan “üzerinden de yapılabilir” ibaresi “üzerinden yapılır” şeklinde değiştirilmiştir.
+
+↑ 28/3/2023  tarihli ve 7445 sayılı Kanunun 35 inci maddesiyle bu fıkrada yer alan “Taraflar ve avukatları ile arabulucunun” ibaresi “Kanunlarda icra edilebilirlik şerhi alınmasının zorunlu kılındığı haller hariç, taraflar ve avukatları ile arabulucunun, ticari uyuşmazlıklar bakımından ise avukatlar ile arabulucunun” şeklinde değiştirilmiştir.
+
+↑ 6/12/2018 tarihli ve 7155 sayılı Kanunun 23 üncü maddesiyle Kanuna Dördüncü Bölümden sonra gelmek üzere “Dava Şartı Olarak Arabuluculuk” başlığıyla Beşinci Bölüm eklenmiş, diğer bölümler buna göre teselsül ettirilmiştir.
+
+↑ 7/11/2024 tarihli ve 7531 sayılı Kanunun 25 inci maddesiyle bu fıkranın birinci cümlesinde yer alan “bu taraf davada kısmen veya tamamen haklı çıksa bile yargılama giderinin tamamından sorumlu tutulur.” ibaresi “bu taraf davada kısmen veya tamamen haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur.” şeklinde değiştirilmiştir.
+
+↑ 12/10/2017 tarihli ve 7036 sayılı Kanunun 25 inci maddesiyle, bu bentte yer alan “ve uygulamalı” ibaresi madde metninden çıkarılmıştır.
+
+↑ 7/11/2024 tarihli ve 7531 sayılı Kanunun 27 nci maddesiyle bu bende  “tamamlamak ve” ibaresinden sonra gelmek üzere “mesleğinde yirmi yıl kıdeme sahip olanlar hariç” ibaresi eklenmiştir.
+
+↑ 12/10/2017 tarihli ve 7036 sayılı Kanunun 27 nci maddesiyle, bu maddenin birinci fıkrasının (c) bendinde yer alan “Hâkimler ve Savcılar Yüksek Kurulu” ibaresi “Hâkimler ve Savcılar Kurulu” şeklinde değiştirilmiş, (g) bendinden sonra gelmek üzere (ğ) ve (h) bentleri eklenmiş, diğer bentler buna göre teselsül ettirilmiş ve mevcut (h) bendinde yer alan “Müdürü” ibaresi “Başkanı” şeklinde değiştirilmiştir.
+
+↑ Bu maddede yer alan kadrolarla ilgili olarak 22/6/2012 tarihli ve 28331 sayılı Resmi Gazete’ye bakınız.
+
+↑ 12/10/2017 tarihli ve 7036 sayılı Kanunun 28 inci maddesiyle, bu fıkrada yer alan “ve uygulamalı” ibaresi madde metninden çıkarılmıştır.
