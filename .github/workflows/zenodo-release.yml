@@ -82,8 +82,7 @@ jobs:
           rec_data = zen_req(f"{zen_base}/records/24657454")
           latest_id = rec_data["id"]
 
-          # Acik kalmis taslak varsa depozit listesinden bul
-          deps = zen_req(f"{zen_base}/deposit/depositions?size=10")
+          deps = zen_req(f"{zen_base}/deposit/depositions?sort=mostrecent&size=5")
           draft_id = None
           for d in deps:
               if not d.get("submitted", True) and str(d.get("conceptrecid")) == "24657454":
