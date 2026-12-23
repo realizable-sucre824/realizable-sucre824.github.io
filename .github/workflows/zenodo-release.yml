@@ -27,7 +27,7 @@ jobs:
           COMMIT_SHA: ${{ github.sha }}
         run: |
           python3 - << 'PY'
-          import os, time, json, zipfile, urllib.request
+          import os, json, zipfile, urllib.request
           from datetime import datetime, timezone, timedelta
 
           tz = timezone(timedelta(hours=3))
@@ -68,36 +68,24 @@ jobs:
               h = {"Authorization": f"Bearer {os.environ['ZENODO_TOKEN']}"}
               if ctype:
                   h["Content-Type"] = ctype
-              try:
-                  r = urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h, method=method))
-                  raw = r.read().decode("utf-8")
-                  return json.loads(raw) if raw else {}
-              except urllib.error.HTTPError as e:
-                  print(f"ZENODO HTTP {e.code} ({method} {url}):", e.read().decode("utf-8", errors="ignore"))
-                  raise
+              r = urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h, method=method))
+              raw = r.read().decode("utf-8")
+              return json.loads(raw) if raw else {}
 
-          time.sleep(10)
           rec_data = zen_req(f"{zen_base}/records/24657454")
           latest_id = rec_data["id"]
 
-          # Varsa yarim kalmis eski draft'i sil ki temiz yeni surum acilsin
-          try:
-              zen_req(f"{zen_base}/records/{latest_id}/draft", method="DELETE", ctype=None)
-              time.sleep(3)
-          except Exception:
-              pass
-
-          nv_data = None
-          for deneme in range(4):
-              try:
-                  nv_data = zen_req(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", method="POST")
+          deps = zen_req(f"{zen_base}/deposit/depositions?size=25")
+          draft_id = None
+          for d in deps:
+              if not d.get("submitted", True) and str(d.get("conceptrecid")) == "24657454":
+                  draft_id = d["id"]
                   break
-              except Exception:
-                  if deneme == 3:
-                      raise
-                  time.sleep(12)
 
-          draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
+          if not draft_id:
+              nv_data = zen_req(f"{zen_base}/deposit/depositions/{latest_id}/actions/newversion", data=b"{}", method="POST")
+              draft_id = nv_data["links"]["latest_draft"].split("/")[-1]
+
           draft = zen_req(f"{zen_base}/deposit/depositions/{draft_id}")
           bucket_url = draft["links"]["bucket"]
 
