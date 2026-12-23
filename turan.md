@@ -1,17 +1,20 @@
-# Turan
+## Turan
 
-**Kategori:** Ziya Gökalp Şiirleri · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Turan) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Ziya Gökalp
 
----
-
-Telif durumu: 
-
-Bu eser, kültürel öneminden ötürü Türkiye Cumhuriyeti'nde kamuya maledilmiştir ya da 5846 sayılı Fikir ve Sanat Eserleri Kanunu'na göre eserin koruma süresi dolmuştur. Kanun'un 27. maddesine göre:
-
-Koruma süresi eser sahibinin yaşadığı müddetçe ve ölümünden itibaren 70 yıl devam eder.
-
-Sahibinin ölümünden sonra alenileşen (herkesçe bilinir duruma gelen) eserlerde koruma süresi ölüm tarihinden sonra 70 yıldır.
-
-12. maddenin birinci fıkrasındaki hallerde (sahibinin adı belirtilmeyen eserlerde) koruma süresi, eserin aleniyet tarihinden sonra 70 yıldır; meğer ki eser sahibi bu sürenin bitmesinden önce adını açıklamış bulunsun.
-
-İlk eser sahibi tüzelkişi ise, koruma süresi aleniyet tarihinden itibaren 70 yıldır.
+Nabızlarımda vuran duygular ki tarihin
+Birer derin sesidir, ben sahifelerde değil
+Güzide, şanlı, necip ırkımın uzak ve yakın
+Bütün zaferlerini kalbimin tanininde
+Nabızlarımda okur, anlar, eylerim tebcil.
+Sahifelerde değil, çünkü Atilla, Cengiz
+Zaferle ırkımı tetviç eden bu nasiyeler,
+O tozlu çerçevelerde, o iftira-âmiz
+Muhit içinde görünmekte kirli, şermende;
+Fakat şerefle numayan Sezar ve İskender!
+Nabızlarımda evet, çünkü ilm için müphem
+Kalan Oğuz Han'ı kalbim tanır tamamiyle
+Damarlarımda yaşar şan-ü ihtişamiyle
+Oğuz Han, işte budur gönlümü eden mülhem:
+Vatan ne Türkiye'dir Türkler'e, ne Türkistan;
+Vatan, büyük ve müebbet bir ülkedir: Turan...

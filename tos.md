@@ -1,8 +1,6 @@
-# Tos
+## Tos
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Tos) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 İki saattir eski geyik postu seccadesinin üstünde "Salâtüselam" çeken Fatma Hanım, tüneğinden inecek bir anaç tavuk edasıyla ayağa kalkınca, birdenbire hiddetlendi. Pencereden gözü nasılsa bahçeye kaçmıştı.
 
@@ -93,7 +91,3 @@ Fakat efendinin arkasındaki azgın koç, iyi Türkçe bilmediğinden, Makbule'y
 
 — Tos, tos, haydi tos...
 Anlamıştı. Birdenbire fena halde gazaplandı. Geriledi, geriledi. Dört arşından şaha kalkarak, efendinin kaba etlerine öyle müthiş bir tos indirdi ki... şangur, şungur, kapının allı yeşilli bütün camları kırıldı. Paldır, küldür devrilen içerdeki şerbet, şeker masasının üstüne evvela ödü kopan zavallı Makbule, onun üstüne de ne olduğunu anlamayan, gözleri çerçevesinden fırlamış biçare efendi, cansız bir ceset gibi yığıldı. Mevlidin ruhanî tesiriyle ruhları gayri nasutî yüksekliklere uçmuş bulunan davetliler, bu nagehanî gürültüden, korkunç manzaradan birdenbire abdestleri bozulmuş, şaşkın, perişan, avazları çıktığı kadar haykırışmaya başlamışlardı. Duasının bu kadar dehşetle kabul olunduğunu gören Fatma Hanım, hemen şak diye bayılmıştı. Camekânın, camların kırılmasından, kadınların bağrışmalarından daha beter hiddetlenen kurbanlık koç ise hâlâ hızını alamıyor, yere serdiği efendiyle Makbule'nin üzerine çıkmış, birinin eteklerini bırakıp, ötekinin saçlarını yakalıyor, ikisini de didik didik ediyordu.
-
-## Dipnotlar
-
-## Kaynakça

@@ -1,8 +1,6 @@
-# Hikmet-95
+## Hikmet-95
 
-**Müellif / Kaynak:** Hoca Ahmed Yesevî (1093–1166) · **Kategori:** Tasavvuf ve Divan Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Hikmet-95) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Hoca Ahmed Yesevî
 
 Evvel Hu ahir Hu deb bihud bolgıl
 Hakk cemâlin körsetmese damen bolay

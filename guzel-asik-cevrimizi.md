@@ -1,8 +1,6 @@
-# Güzel Âşık Cevrimizi
+## Güzel Âşık Cevrimizi
 
-**Kategori:** Türkiye'de yayımlanan kamu malı eserler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/G%C3%BCzel_%C3%82%C5%9F%C4%B1k_Cevrimizi) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Pir Sultan Abdal
 
 — 1 —
 

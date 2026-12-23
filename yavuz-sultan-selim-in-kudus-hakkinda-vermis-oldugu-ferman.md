@@ -1,8 +1,6 @@
-# Yavuz Sultan Selim'in Kudüs hakkında vermiş olduğu ferman
+## Yavuz Sultan Selim'in Kudüs hakkında vermiş olduğu ferman
 
-**Müellif / Kaynak:** Sultan I. Selim (1470–1520) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Yavuz_Sultan_Selim%27in_Kud%C3%BCs_hakk%C4%B1nda_vermi%C5%9F_oldu%C4%9Fu_ferman) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Yavuz Sultan Selim (1517)
 
 Emr-i Şerifim mûcebince her kim bir gayrı şekle giderse ve bozarsa, Allah Te`âlânın kılıncına uğrasun. Nişan-ı Şerif-i Alişân-ı Sâmî-i Sultâni Ve Tuğrây-i Garrây­ı Cihan Sitân-i Hâkân-î bil- Avn'ir-Rabbânî ve'l-men'ni's-Sübhânî hükmü oldur ki; avnillâhi Teâlâ ve Resûlihi, Kudüs-i Şerif'e gelüb mâh-i Safer-ül Hayr'ın 25. gününde feth-i bab olunub Ermeni tâifesine patrik olan Serkiz nâm râhib cümle ruhbân ile maa reâyâ ve berâyâ gelüb atâ ve in'âmımdan ricâ ve temen­nâ kılmışlardır. Kadimen meşrûtaları olub uhdelerinde olan ke­nise ve manastır ve sâir ziyâretleri ve içerüde ve taşrada vâki kenise ve ma'bedhâneleri kadimden zabt ve tasarruf edegel­dikleri minval üzre Ermeni tâifesine patrik olanlar zabt ve tasarruf eyleyeler.
 Hazret-i Omer (Radıyallahu Anh) Hazretlerinin olan Ahidnâme-i Hümayun ve merhûm melik Selâhaddin zama­nından beri verilen evâmir-i şerifeler mûcebince zabt ve tasar­ruflarında olan Kamame ve Beytüllahım mağara ve şimal ta­rafındaki kapu ve kenise-i kübrâları, Mar-Ya'kub ve Deyr'üz ­Zeytun ve Habs'ül-Mesih ve Nablüs ve keniselerine tâbi' hem­milletleri olan Habeş ve Kıbtî ve Süryanî milletleri, Mar Ya'kub keniselerinde mütemekkin olan Ermeni patrikleri tarafından zabt ve tasarruf olunup âher milelden min ba'd bir ferd müdâhele etdirilmemek babında bu Nişân-ı Hümâyûn-ı saâdet-makrûnımı verdim.

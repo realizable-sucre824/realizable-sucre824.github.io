@@ -1,14 +1,12 @@
-# İstiklâl Harbimizin Esasları
+## İstiklâl Harbimizin Esasları
 
-**Kategori:** Kitaplar · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/%C4%B0stikl%C3%A2l_Harbimizin_Esaslar%C4%B1) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Kâzım Karabekir
 
 Miralay(İmzaları mahfuzdur)Zahitler
 
 İstiklâl Harbimizin
 Esasları
-I  
+I
 
 Başlangıç
 
@@ -22,13 +20,13 @@ Ve çünki:
 
 Bu ve tarihin hakkı olan hakikati beraber gönmek feci bir cinayettir. Ve çünki hakikatler yani tarihî haklar, bilhassa medeniyet çağının henüz ilk yaşlarında bulunan bizim gibi milletler için can verici birer gıdadır.
 
-Vatandaş !
+Vatandaş !
 
 Yanlış bilgi felâket kaynağıdır, her işin evvelâ hakikatini ara ve öğren: Sonra münakaşasını istediğin gibi yap! Birincisi vicdanına, ikincisi seciye ve irfanına dayanır.
 
 K.K.
 
-İstiklâl Harbimizin Esasları :
+İstiklâl Harbimizin Esasları :
 
 Her hâdisenin esas hatları ve bunları birleştiren bir sürü teferruatı vardır. İstiklâl harbimizin esas hatları şunlardır:
 
@@ -48,7 +46,7 @@ Her hâdisenin esas hatları ve bunları birleştiren bir sürü teferruatı var
 
 Millî İstiklâlimizin tehlikeye gittiğini kimler ne
 
-zaman gördü ve ne gibi teşebbüslerde bulundu ?
+zaman gördü ve ne gibi teşebbüslerde bulundu ?
 
 Mondros mütarekenamesini okuyanlar Türk milletinin içine düştüğü felâketi anladılar. İstanbulun işgâliyle felâketin tasavvurun fevkinde olduğunu da gördüler. Bu felâketle âni karşılaşanlar artık Türklerin mahvolduğunu, kurtuluş imkânı olmadığını tasdik ile galip devletlerin eline kendilerini ve milleti teslim ettiler.
 
@@ -70,7 +68,7 @@ Enver Paşa ile pek tehlikeli işlerde beraber bulunmuş ve en ziyade emniyetini
 
 Birkaç gün içinde İsviçreye de gittim. Vaziyetin beklenilen bir Harbiumumiye yürüdüğünü gördüm. Bunun için (Paris) de 14 Temmuz için hazırlanan muazzam resmigeçidi görmekten sarfınazarla 11 Temmuzda trene bindim. 14 Temmuzda İstanbula geldim ve o günü daireye vazifem başına geçtim. Yollarda aldığım intibaat harbiumuminin muhakkak olduğu idi. Vaziyeti Enver Paşaya ve Hafız Hakkı beye anlattım ve pek tedbirli kalmalarını ve cereyanı halden haberdar edilmekliğim vazifemin iyi ifası için de pek lüzumlu olduğunu söyledim ve boğazları kuvvetli tutmak fakat Harbiumumiye mecbur edilmedikçe girilmemesi fikrinde olduğumu da ilâve ettim.
 
-Umumî seferberlikler ve onu takip eden harbiumumî başladı. Fakat yazık ki, ben hiçbir şeyden haberdar edilmedim. 1 Ağustos 914 Almanlar Ruslara ilânı harp etti, Ertesi günü de (Bizim umumî seferberliğimiz) ilân olundu: (2 Ağustos 914 20 Temmuz 330) ordumuzun Kırkkilise havalisinde tahaşşüdü hakkında, arzular, kararları görünce Enver Paşaya vaktiyle yaptığım maruzatımı  hatırlatarak Almanların bizi harbiumumiye sürükliyeceği ve Kırkklise havalisinde yapılacak bir tahaşşüdün hedefi Bulgarlar ve Romanyalılarla birlikte (Besarabya) üzerine yürüyerek. Avusturya — Macaristan ordusunun sağ canahını takviye ve bu suretle Rus ordusunun bütün kuvvetiyle Avusturya — Macaristan ordusuna yüklenmesine mani olacağını, halbuki Bulgar ve Romanyalıların henüz vaziyetleri meşkük olduğundan böyle bir teşebbüsle Almanlar o devletleri tehdide yeltenmeleri ve bu suretle başımıza bir feIâket çıkması ihtimâlini anlattım. Seferberliğimizin bir harbe müntehi olmamasını, Anadolunun imarı için istifade edilmesini, boğazların kuvvetli tarassudundan başka itilâf devletlerini şüpheye düşürecek tahaşşütlerden ve vaziyetlerden sakınılmasını da söyledim.
+Umumî seferberlikler ve onu takip eden harbiumumî başladı. Fakat yazık ki, ben hiçbir şeyden haberdar edilmedim. 1 Ağustos 914 Almanlar Ruslara ilânı harp etti, Ertesi günü de (Bizim umumî seferberliğimiz) ilân olundu: (2 Ağustos 914 20 Temmuz 330) ordumuzun Kırkkilise havalisinde tahaşşüdü hakkında, arzular, kararları görünce Enver Paşaya vaktiyle yaptığım maruzatımı hatırlatarak Almanların bizi harbiumumiye sürükliyeceği ve Kırkklise havalisinde yapılacak bir tahaşşüdün hedefi Bulgarlar ve Romanyalılarla birlikte (Besarabya) üzerine yürüyerek. Avusturya — Macaristan ordusunun sağ canahını takviye ve bu suretle Rus ordusunun bütün kuvvetiyle Avusturya — Macaristan ordusuna yüklenmesine mani olacağını, halbuki Bulgar ve Romanyalıların henüz vaziyetleri meşkük olduğundan böyle bir teşebbüsle Almanlar o devletleri tehdide yeltenmeleri ve bu suretle başımıza bir feIâket çıkması ihtimâlini anlattım. Seferberliğimizin bir harbe müntehi olmamasını, Anadolunun imarı için istifade edilmesini, boğazların kuvvetli tarassudundan başka itilâf devletlerini şüpheye düşürecek tahaşşütlerden ve vaziyetlerden sakınılmasını da söyledim.
 
 (Almanlarla ittifak muahedesi yapılmış ve seferberliğimiz de bunun üzerine ilân olunmuş! Katiyen bana haber vermediler.) 11 Ağustosta (Goben ve Breslav) Çanakkaleye ve oradan da İstanbula geldi. Goben bize yabancı değil idi. Daha evvel amirali padişaha arz-ı tazimata gelmiş! Ve biz de gemiyi gezmiş idik.
 
@@ -78,9 +76,9 @@ Hergün Harbiumumînin safhalarını haritaya tesbit ile diğer istihbarat ile b
 
 Tehlikenin Çanakkale ve İzmirden yapılacak debarkmanlarla geleceğini ve bunun Yunanistan sahil ve adalarında hazırlanacağını ve Yunan Ordusundan da istifade olunacağını izah ettim ve bu hesâpları da yaparak bir lâyıha ile harbiumumiye girmekle Anadolunun felâkete düşeceğini kendisine gösterdim.
 
-Lüzumsuz ve vakitsiz harbe girerek neticede İzmirden gelecek bir istilâ ordusu ile asıl anavatanımız olan Anadoluyu da harabezara çevirmek ve millî mevcudiyetimizi tehlikeye koymak felâketini hergün rapor verdikten sonra tekrar ettim. Ayrıca (Hindistan) kuvvetlerinin müressem bir haritasını da göstererek evvelâ Irakın ve sonra da bütün Arabistanın başına gelecekleri de izah ettim. Fakat sözlerimin iyi tesir bırakmadığını görüyordum. Teşebhüslerimden haberdar olan Almanlar da bana fena halde kızıyordu. Hindistan haritasını, satın aldığımız yere iade ettirdiler, debarkman hesaplarımı da şube kasasında tarihi bir hatıra olmak üzere hıfza mecbur oldum.  
+Lüzumsuz ve vakitsiz harbe girerek neticede İzmirden gelecek bir istilâ ordusu ile asıl anavatanımız olan Anadoluyu da harabezara çevirmek ve millî mevcudiyetimizi tehlikeye koymak felâketini hergün rapor verdikten sonra tekrar ettim. Ayrıca (Hindistan) kuvvetlerinin müressem bir haritasını da göstererek evvelâ Irakın ve sonra da bütün Arabistanın başına gelecekleri de izah ettim. Fakat sözlerimin iyi tesir bırakmadığını görüyordum. Teşebhüslerimden haberdar olan Almanlar da bana fena halde kızıyordu. Hindistan haritasını, satın aldığımız yere iade ettirdiler, debarkman hesaplarımı da şube kasasında tarihi bir hatıra olmak üzere hıfza mecbur oldum.
 
-10 Teşrinievel 914 de Leyman Paşa beni çağırdı, ellerini birbirine vurarak ve bir çocuk gibi sevinçler içinde; (Haberin var mı Kâzım Bey, Rus donanması bizim donanmaya taarruz etti, muharebe başladı. Tebrik ederim.) dedi. Enver Paşanın da bayram selâmlığında beni istediği haberi verildi. Aynı tebriki ondan da aldık!. (Bu meraklı sahifeler de Türkiyede Almanlar ve Harbiumumi hatıralarımda görülecektir.) Ve yolda bulunan esirlerin isticvapları vazifesini aldım.  
+10 Teşrinievel 914 de Leyman Paşa beni çağırdı, ellerini birbirine vurarak ve bir çocuk gibi sevinçler içinde; (Haberin var mı Kâzım Bey, Rus donanması bizim donanmaya taarruz etti, muharebe başladı. Tebrik ederim.) dedi. Enver Paşanın da bayram selâmlığında beni istediği haberi verildi. Aynı tebriki ondan da aldık!. (Bu meraklı sahifeler de Türkiyede Almanlar ve Harbiumumi hatıralarımda görülecektir.) Ve yolda bulunan esirlerin isticvapları vazifesini aldım.
 
 İşler aldı yürüdü. Enver Paşa da, Leyman Paşa da sevinçlerinden kaplarına sığamıyorlardı. 14 Teşrinisanide Cihat ta ilân olundu. Bunun faydasız bir iş olduğunu da söyledimse de benden mütalâa soran yok idi. Ben milli bir Felâketi önlemek için surat asmalara, istiskallere aldırmıyordum. Enver Paşaya iki teklif yaptım! 1 — (Madem ki cihat ilân ettiniz bari bundan sonra Erkânıharbiyenizî Türk yapın) cevabı: (Seni erkânı harbiye reisi yapayım mı? Ya sen ya İsmet, başka kim var.) (2 — Bu kış büyük hareketler yapmayın, Anadolu yollarının ikmâline çalıştırın!) cevabı: (İyi olur)
 
@@ -90,7 +88,7 @@ Cevap verdim: (Fafkasyada takatımız kadar kuvvet tutuyoruz. Boğazları da kap
 
 Enver Paşaya bu münakaşamızı anlattım ve Besarabya sahillerine yapılacak bir çıkartmanın muvaffak olamıyacağını, hususile Romanya ve Bulgaristan vaziyetleri, belli olmadan böyle bir teşebbüsün boğazları da tehlikeye koyacağını izah ettim. Hafız Hakkı beyin de bir (Kars) hareketi hakkındaki etüdlerini görerek kışın bunun bir felâket olacağını kendisine de, Enver Paşaya da, Leyman Paşaya da söyledim. Fakat bu teşebbüslerim sebebiyle karargâhı umumîden atıldım ve hattâ 28 Teşrinisani 330 (914) de Erzurum yolunda bulunan Enver Paşaya şu şifreyi yazmaklığıma rağmen: (Heyet-i İslâhiye, şubeden bir an evvel ayrılmaklığıma çalışıyor. Malüm-u devletleri olan mahrem vezaifi henüz kimseye devredemedim. Avdet buyruluncaya kadar şubeden ayrılmamaklığımı Erkânıharbiyenin selâmeti namına arza cesaret ediyorum.) Ayni günde gelen emirle: Hudud haricine bir hedefe yola çıkardılar. Tahrana, Efganistana ve belki Hindistana! Enver kış ortası Sarıkamış taarruzunu söz dinlemeden yaparak güzel bir orduyu mahvetti.
 
-Ben Bağdata gidip geldim, Çanakkale muharebesine fırka kumandanı olarak girdim ve birgün Enver Paşa beni çağırarak dedi ki: (Seni Galiçyadaki ordu  Erkânıharbiye Reisliğine intihabını muvafık buldum. Alman orduları arasında bizi en iyi sen temsil edersin.
+Ben Bağdata gidip geldim, Çanakkale muharebesine fırka kumandanı olarak girdim ve birgün Enver Paşa beni çağırarak dedi ki: (Seni Galiçyadaki ordu Erkânıharbiye Reisliğine intihabını muvafık buldum. Alman orduları arasında bizi en iyi sen temsil edersin.
 
 Enver Paşa ile hususiyetim olduğundan mevki ve rütbe farkına bakmıyarak münakaşa ederdim. Bana Harbiumumiye girdikten sonra sorduğu mütalâllara hep menfî cevap vermiştim. Çok tehlikeli fikirlerini görüyordum, bunları bana açması benim de bu işte ön ayak olmaklığım için olduğunu anlıyordum: 1 — Anadoluya bir hayli Alman muhaciri getirmek. Başka türlü yalnız başımıza medenî âleme giremezmişiz. 2 — İslâm ittihadı yapmak. Ben bu iki fikri de şiddetle reddetmiştim. Şimdi hudut haricine de ordu göndermek hevesine de acı mukabele ettim. Dedimki: (Kıyasıya orduları harcıyorsunuz. Harbiumumî bitmeden milleti mahvedersiniz. Halbuki harbiumumiden sonra bize yükleneceklerini ve Anadoluyu kurtarmak için olsun takatsız kalmamaklığımızı düşünmekliğimiz lâzımdır.)
 
@@ -98,13 +96,13 @@ Enver Paşa (Mesele harbi kazanmaktadır. dedi: Ertesi günü bir emir aldım. Y
 
 Vatanımızı, eski verdiğimiz yerleri de ilâveten kurtardık, fakat durmak dinlenmek yoktu. İrana yürüyecektik. Şimdiye kadar vatan hudutları haricinde 7,5 fırkalık yüz bin Türk genci kanlı harplere gönderilmiş ve bunlar mevcutlarının beşte dörtdünü el diyarlarında kurban bırakmışlardı. Bundan başka kış kıyamette Sarıkamış taarruzunda doksan bin kişilik kahraman bir ordudan 12 bin kişi sağ kalmıştır.
 
-İkinci İzzet Paşa ordusunun mühim bir kısmı da aynı suretle dondan, açlıktan mahvolmuştu.. Irak ve Filistin cepheleri faik kuvvetler karşısında pek geniş hatlar  üzerinde zayıf ve tehlikeli vaziyetlerde bilhassa Filistin Leyman Paşa kumandasındaki üç ordu üç fırka kuvvetinde iken birçok karargâhlar üstüste, Üç ord ve bir ordular gurubu kumandanlığı, (İngiliz muvaffakiyetini temin ederek üç ordunun kısa bir zamanda mahvına sebep olanlardan biri de Leyman paşadır. Güyâ bu vaziyetin tehlikeli olduğunu bildirmiş! Bununla tarihi mesuliyetten kurtulamaz, felâkete sebep olacağına istifa etmekte bir vazife olacağını düşünmemiştir.)
+İkinci İzzet Paşa ordusunun mühim bir kısmı da aynı suretle dondan, açlıktan mahvolmuştu.. Irak ve Filistin cepheleri faik kuvvetler karşısında pek geniş hatlar üzerinde zayıf ve tehlikeli vaziyetlerde bilhassa Filistin Leyman Paşa kumandasındaki üç ordu üç fırka kuvvetinde iken birçok karargâhlar üstüste, Üç ord ve bir ordular gurubu kumandanlığı, (İngiliz muvaffakiyetini temin ederek üç ordunun kısa bir zamanda mahvına sebep olanlardan biri de Leyman paşadır. Güyâ bu vaziyetin tehlikeli olduğunu bildirmiş! Bununla tarihi mesuliyetten kurtulamaz, felâkete sebep olacağına istifa etmekte bir vazife olacağını düşünmemiştir.)
 
 Bu zayıf cephe takviye olunacağına Romanyadan on beşinci fırka Gümrüde emrime geldi. Bir taraftan Kafkas Azarbaycanına diğer taraftan İran Azarbaycanına yürüyecektik. Böyle bir vaziyette kolordunun hudut haricine sürülmesini doğru bulmadım ve Gümrüye gelen Dahiliye Müşterşarı Abdülhalik[3] beye 29 Haziran 1918 de vaziyetin tehlikesini anlatarak Sadrazam Talât paşaya izah etmek üzere defterine dört madde halinde kadro haline döndüğünü, inhilâlin yakın olduğunu, cepheler takviye olunacağına halâ zayıf serablar (İslâm ittihadı, Türk ittihadı) arkasından koşulmamasını, bu tarzda hareketle daha Harbiumumî bitmeden cephelerin inhilâl edeceğini) not ettirdim. İstanbul hükûmeti, ve başkumandanlık vaziyeti takdir etmiyordu. Şarkta dahih ordular icat ve bir de üstüne Şark orduları gurubu kumandanı olarak Halil Paşa tâyin olundu.
 
-Bunu Sultan Reşadın vefat ettiği 3 Temmuzda öğrendik, Asıl teessüf edilecek şey Alman ve Avusturya gazetecileri peşimizden ayrılmaksızın bizden ne bir gazeteci, ne bir millet vekili semtimize uğramıyordu. İstanbul gazeteleri (Turan) a diye makaleler şiirler ve (Kızıl Elma) şarkılariyle ölüm halinde, bitkin milleti halâ (kuvvetlisin, kan vereceksin) diye aldatıyorlardı. Büyük 
+Bunu Sultan Reşadın vefat ettiği 3 Temmuzda öğrendik, Asıl teessüf edilecek şey Alman ve Avusturya gazetecileri peşimizden ayrılmaksızın bizden ne bir gazeteci, ne bir millet vekili semtimize uğramıyordu. İstanbul gazeteleri (Turan) a diye makaleler şiirler ve (Kızıl Elma) şarkılariyle ölüm halinde, bitkin milleti halâ (kuvvetlisin, kan vereceksin) diye aldatıyorlardı. Büyük
 
- kumandanların resmî raporları ve başkumandanın hükûmete ve millete beyanatı hepsi yalandı. Felâketi görenler de korku ve riyakârlıktan yalan söylüyorlar ve nihayet susuyorlardı. Hastalığını gizleyen budalalar gibi olmuştuk. Beynimizin üstüne kadar uzanan yalın kılınçları görmemek için yukarıya bakmıyorduk. Ben şahsıma zaferden zafere koşan ordu mensubu sıfatiyle sıkıntıda değildim; fakat daha seferberlik hesaplarını yapıp Enver Paşaya verdiğimi, Çanakkale ve İzmir debarkmanlariyle aramızda büyük bir mesafe kalmadığını, inhilâl edebilecek olan cenup cephelerimizden de gelecek tehlikelerle daha on sene evvel haykırdığım Anadolumuzun, biricik vatanımızın da istilâlar altında kalarak istiklâlimizin tehlikeye düşeceğinden endişeye başladım. 20 Temmuz 918 de karargâhı umumi istihbarat şubesi müdürü Seyfi beye[4] aşağıdaki mektubu yazdım. Bunu arkadaşlarıma, Enver Paşa da okuyacaktı: 
+ kumandanların resmî raporları ve başkumandanın hükûmete ve millete beyanatı hepsi yalandı. Felâketi görenler de korku ve riyakârlıktan yalan söylüyorlar ve nihayet susuyorlardı. Hastalığını gizleyen budalalar gibi olmuştuk. Beynimizin üstüne kadar uzanan yalın kılınçları görmemek için yukarıya bakmıyorduk. Ben şahsıma zaferden zafere koşan ordu mensubu sıfatiyle sıkıntıda değildim; fakat daha seferberlik hesaplarını yapıp Enver Paşaya verdiğimi, Çanakkale ve İzmir debarkmanlariyle aramızda büyük bir mesafe kalmadığını, inhilâl edebilecek olan cenup cephelerimizden de gelecek tehlikelerle daha on sene evvel haykırdığım Anadolumuzun, biricik vatanımızın da istilâlar altında kalarak istiklâlimizin tehlikeye düşeceğinden endişeye başladım. 20 Temmuz 918 de karargâhı umumi istihbarat şubesi müdürü Seyfi beye[4] aşağıdaki mektubu yazdım. Bunu arkadaşlarıma, Enver Paşa da okuyacaktı:
 
 Gümrü 20 Temmuz 340
 
@@ -126,7 +124,7 @@ Mağrur gafillerin bizzat sebep oldukları millî felâketler önlerine kadar ge
 
 Hâlâ herşeyi dahiyane bildiği ve idare ettiği mutabasbıs ve riyakâr bir zümre tarafından lâfla, yazıyla ilân olunuyor. Beyazıt meydanında (Hatıray-ı Celâdet) âbidesi etrafında ölüm dirim saatlerini yaşayan millete hergün yalan uyduruluyordu. Gerçi Rusya inhilâl etmişti. Fakat müttefiklerimizin ve bizim halimiz de buna yakındı.
 
-1 Ağustos 918 de kolorduma (Tebriz) in işgâli emir olundu. Bu hareketin lüzumsuzluğunu, felâketini anlatarak (Aras) ın cenubuna geçmekten ise (Nahcıvan) mıntıkasiyle Türk Azarbaycanı arasındaki Zangezur mıntıkasını açmak ve buradaki kuvvetli Taşnak çetelerini 
+1 Ağustos 918 de kolorduma (Tebriz) in işgâli emir olundu. Bu hareketin lüzumsuzluğunu, felâketini anlatarak (Aras) ın cenubuna geçmekten ise (Nahcıvan) mıntıkasiyle Türk Azarbaycanı arasındaki Zangezur mıntıkasını açmak ve buradaki kuvvetli Taşnak çetelerini
 
  tedip etmeği mükerreren orduya yazdım, (kolordumu maksatsız bir istikamete tahrik etmeyiniz!» dedim. Fakat şiddetli emirlerle (Tibriz) e yürütüldüm ve burayı tehdit eden İngilizleri (Meyane) şarkına kadar tard ettik.
 
@@ -152,7 +150,7 @@ Dinimizin ve vatanımızın teâlisi ve muhafaza-i hukuk ve namusu için yegâne
 
 Birlikte en tehlikeli işler başardığımız ve müteaddit müsademelerde ölüm tehlikesi altında pek samimî hislerle bağlandığım Enver Paşaya da, orduya da, millete de vatana da pek yazık olmuştu.
 
-Daha on sene evvelinden itibaren söylediğim hakikatlere birer şahit olmasına ve bilhassa Harb-i Umumî hakkında vukuundan dört ay evvel nazar-ı dikkatini celbetmekliğime; vukuundan sonra da milletimizin nef'ine olan tekliflerime rağmen beni muhitimden ayırmak isteyen Almanlara uydu. Riyakâr ve hilekâr insanların mütemadiyen dehasını alkışlarla yad ve tebcil neticesi kibir ve gurur hastalığına tutuldu. Bu hastalık en yüksek bir şahsiyeti ne acıklı hale koyacağına ve böyle bir adamın vatan ve milletin başına neler getireceğine şu Harb-i Umumîde yalnız biz değil, Ruslar ve Almanlar da şahit oldular. Bir takım hiçlerin ilimsiz, emeksiz yüksek kazançlara çıkarılması onların riyakârlıkları arasında her kim olursa olsun hakikatle alâkası kalmıyacağına bilhassa Rus çariyle Enver, beliğ misaldir. Her milletin 
+Daha on sene evvelinden itibaren söylediğim hakikatlere birer şahit olmasına ve bilhassa Harb-i Umumî hakkında vukuundan dört ay evvel nazar-ı dikkatini celbetmekliğime; vukuundan sonra da milletimizin nef'ine olan tekliflerime rağmen beni muhitimden ayırmak isteyen Almanlara uydu. Riyakâr ve hilekâr insanların mütemadiyen dehasını alkışlarla yad ve tebcil neticesi kibir ve gurur hastalığına tutuldu. Bu hastalık en yüksek bir şahsiyeti ne acıklı hale koyacağına ve böyle bir adamın vatan ve milletin başına neler getireceğine şu Harb-i Umumîde yalnız biz değil, Ruslar ve Almanlar da şahit oldular. Bir takım hiçlerin ilimsiz, emeksiz yüksek kazançlara çıkarılması onların riyakârlıkları arasında her kim olursa olsun hakikatle alâkası kalmıyacağına bilhassa Rus çariyle Enver, beliğ misaldir. Her milletin
 
  tarihinde böyle gafiller görülmüştür. Bizim tarihimiz ise bununla doludur. Enver Paşa vaktiyle binlerce vatandaşlarının azım-i celâdetiyle kazanılan meşrutiyeti kolayca bir hil'at gibi omuzlarımıza aldıktan ve inkılâpların doğurduğu gayri tabiîlik neticesi emeksiz birkaç rütbe ile en büyük bir makamı işgal ettikten sonra hakikate karşı yalnız kör ve sağır değil, ona karşı hattâ düşman oldu. Çok yakından tanıdığım Enver Paşa veya böyle muhtelif rütbe ve makamların tecrübelerinden geçmemiş insanların birdenbire resikâra atılmasının felâketini icabedenlere daha evvelinden söylemedim değil, fakat türlü tefsirlerle karşılanmıştım. İşte bu Enver, hâlâ ne söyledi; bilemiyor, lüzumsuz yere erittiği ordulardan ne istediğinin farkında değildi. Türk yavrularını mütareke gibi öyle bir facin ile karşılaştırdı ki, artık Anadolumuzu ezeldenberi Türk vatanı olan bu harabeyi müdafaa etmek, Türk'ün istiklâlini burada muhafaza etmekten başka bir vazifemiz kalmamıştı.
 
@@ -170,7 +168,7 @@ Vilson prensiplerinin cazip vaidlerine kapılarak harbden bıkan veya mağlûbiy
 
 (Genç kumandanların İstanbul'a toplatılması ve hususiyle beni Şarktan ayırmak büyük bir gaflet olmuştur. Beni derhal Şark'a iadeye çalış. Ben orada milleti tenvir ve onlara yardım ederek memleketin inhilâline karşı Şark'ta yeni bir millî Türk hükûmeti vücuda getirerek
 
-Şark'ı tehlikeden kurtardıktan sonra Garp tehlikesi bertaraf edilebilir ve bu suretle mütareke hududu dahilinde kalan anavatanımız kurtulabilir. İtilâf devletlerinin harekâtı idame etmeyip bizimle mütarekeyi kabul  etmelerinden itilâfın bu hudut dahilinde yeni bir cidale kalkışacağını tahmin etmiyorum.[10]
+Şark'ı tehlikeden kurtardıktan sonra Garp tehlikesi bertaraf edilebilir ve bu suretle mütareke hududu dahilinde kalan anavatanımız kurtulabilir. İtilâf devletlerinin harekâtı idame etmeyip bizimle mütarekeyi kabul etmelerinden itilâfın bu hudut dahilinde yeni bir cidale kalkışacağını tahmin etmiyorum.[10]
 
 İsmet Bey (şimdiki İsmet Paşa) tehlikeyi büyük ve bu fikrimin imkânsızlığını söyliyerek (askerlikten istifa ile bir köyde çiftlik yapmaklığımız fikrinde bulundu. Tek dağ başı mezar oluncaya kadar bu gayeden ayrılmayacağım, dedim. Bunun üzerine beni Şark'a tâyin için çalışacağını vaadetti.
 
@@ -178,7 +176,7 @@ Vilson prensiplerinin cazip vaidlerine kapılarak harbden bıkan veya mağlûbiy
 
 1 Kânunuevvel 334 de Erkân-ı Harbiye-i Umumiye Reisi Cevat Paşa hazretlerini ziyaretle İstanbulda toplanmaklığımızın gafletini izah ve benim derhal Şark'a iademi ve ordunun zayıflatılmamasını rica ettim.
 
-Sadâretten istifa etmiş bulunan Müşir İzzet Paşa hazretlerini de aynı günde ziyaretle (Milletin istiklâlinin mahvına gidildiğini ve bunu ancak Şark'tan temin imkânımız bulunduğunu takdir ederek beni getirtmemeniz lâzımdı. Sulhun akdinden evvel ordunun kuvvetten düşürülmemesini ve benim iademi ve kendisinin de iş 
+Sadâretten istifa etmiş bulunan Müşir İzzet Paşa hazretlerini de aynı günde ziyaretle (Milletin istiklâlinin mahvına gidildiğini ve bunu ancak Şark'tan temin imkânımız bulunduğunu takdir ederek beni getirtmemeniz lâzımdı. Sulhun akdinden evvel ordunun kuvvetten düşürülmemesini ve benim iademi ve kendisinin de iş
 
  başından uzaklaşmasının doğru olmadığını söyledim. Derhal gözlerinden yaş boşandı ve (Demek seni getirmekle vatana fenalık ettim. Bazı arkadaşlarımla görüşeyim kararımı söylerim) dedi.
 
@@ -198,7 +196,7 @@ Sadâretten istifa etmiş bulunan Müşir İzzet Paşa hazretlerini de aynı gü
 
 23 Mart 335 de Mustafa Kemal Paşa Hazretlerinin Ahmet Rıza Beyle görüşerek müşarünileyhin siyasetinde İstanbulda bir kabine teşkili ve kendilerinin Harbiye Nâzırlığına geçmesini ve benim de kabinede bir mevki almaklığımı arzu ettiklerini öğrendim ve İsmet Bey vasıtasiyle de bu yolda bir teklif aldım. Bunun felâket-i milliyeyi tâcilden başka bir şeye yaramıyacağını, bir an evvel genç kumandanların Anadoluya atılmasından başka çare olmadığı hakkındaki noktai nazarımı tekden İsmet Beye söyledim.
 
-10 Nisan 335 de Erkân-ı Harbiye-i Umumiye Reisi Fevzi Paşayı ziyaretle daha ziyade intizar eylemiyerek hemen Şark'a gideceğimi kendilerine söyledim. Tasfiye muhakkak olduğundan beyhude gitmemekliğimi ve mahcup olarak dönmenin fena olacağını söyledi. Tasfiyede kaymakam olacakmışım. Ben harb-i umumînin bidayetinde kaymakamdım. Çanakkalede miralay ve birinci şark zaferinden dolayı da Ermenistanda mirilivalığa terfi etmiştim. Fevzi Paşa hazretlerine şarkta millî bir nüve 
+10 Nisan 335 de Erkân-ı Harbiye-i Umumiye Reisi Fevzi Paşayı ziyaretle daha ziyade intizar eylemiyerek hemen Şark'a gideceğimi kendilerine söyledim. Tasfiye muhakkak olduğundan beyhude gitmemekliğimi ve mahcup olarak dönmenin fena olacağını söyledi. Tasfiyede kaymakam olacakmışım. Ben harb-i umumînin bidayetinde kaymakamdım. Çanakkalede miralay ve birinci şark zaferinden dolayı da Ermenistanda mirilivalığa terfi etmiştim. Fevzi Paşa hazretlerine şarkta millî bir nüve
 
  kuracağım hakkındaki mütalâamı, tasfiyenin mevzuubahis olamayacağını söyledim.
 
@@ -224,13 +222,13 @@ Halbuki Şarkta millî bir hükûmet esasını hazırlamak ve ordunun kuvvetini 
 
 Terhisler dolayısiyle Şarktaki ordular zayıflamıştır. Avrupa gazetelerindeki münakaşalar da bunu gösteriyor. İngiltere'den şarka gönderilmek istenilen bir kıt'a itaat
 
- etmiyerek dağıldığını, Paris gazetelerinde okudum. Bence mesele (Ermeni ve Rumlar) la boğuşmaktan ibaret kalacaktır. Şarkta Ermeni ordusunu teslim-i silâha mecbur ettikten sonra Garptaki Yunan ordusu teşebbüslerine göğüs gerebiliriz. Ümidim hilâfına itilâf devletlerinin de işe karışmaları cihetine gelince: Bu fikir bizi İstiklâl Harbine girmekten menetmemelidir. Bu vazife milletten daha ziyade biz kumandanlara düşüyor. Çünkü: Henüz Anadoluda müdafaa kudretini havi ordularımız vardır. Silâhımız cephanemiz bitmiş değildir. Son fişeğini atmadan teslim olan bir kale kumandanı nasıl vatan haini addolunursa, biz de ona benziyoruz. Çünkü Anadolu bir kale, biz de onun kumandanlarıyız. Henüz ikmâl-i namus etmiş sayılmayız, işte bu düşüncelerle ben Şarka gitmek için aylarca uğraştım. İngilizlerin Şarktan ordu kumandanı Şevki Paşa'nın kaldırılmasını istemeleri bu fırsatı verdi. 
+ etmiyerek dağıldığını, Paris gazetelerinde okudum. Bence mesele (Ermeni ve Rumlar) la boğuşmaktan ibaret kalacaktır. Şarkta Ermeni ordusunu teslim-i silâha mecbur ettikten sonra Garptaki Yunan ordusu teşebbüslerine göğüs gerebiliriz. Ümidim hilâfına itilâf devletlerinin de işe karışmaları cihetine gelince: Bu fikir bizi İstiklâl Harbine girmekten menetmemelidir. Bu vazife milletten daha ziyade biz kumandanlara düşüyor. Çünkü: Henüz Anadoluda müdafaa kudretini havi ordularımız vardır. Silâhımız cephanemiz bitmiş değildir. Son fişeğini atmadan teslim olan bir kale kumandanı nasıl vatan haini addolunursa, biz de ona benziyoruz. Çünkü Anadolu bir kale, biz de onun kumandanlarıyız. Henüz ikmâl-i namus etmiş sayılmayız, işte bu düşüncelerle ben Şarka gitmek için aylarca uğraştım. İngilizlerin Şarktan ordu kumandanı Şevki Paşa'nın kaldırılmasını istemeleri bu fırsatı verdi.
 
-Kararım şudur: Şarkta muhtelif namlar altında bir takım teşekküller başlamıştır. Medeni âlemin nazar-ı dikkatini celbe çalışan erbâb-ı hamiyetten de fiilen istifade edebiliriz. İstanbuldaki millî blok vesair yerlerdeki bu kabil teşekküllerden de sonraları aynı istifade kabil olur. 
+Kararım şudur: Şarkta muhtelif namlar altında bir takım teşekküller başlamıştır. Medeni âlemin nazar-ı dikkatini celbe çalışan erbâb-ı hamiyetten de fiilen istifade edebiliriz. İstanbuldaki millî blok vesair yerlerdeki bu kabil teşekküllerden de sonraları aynı istifade kabil olur.
 
 Evvelâ Şark teşekküllerini Erzurumda birleştirerek herhangi bir tehlikeye karşı bir milli taarruz hazırlamağı düşünüyorum. Yani bir millî Türk hükûmeti esası. Eğer istiklâlimize dokunulmaz, yalnız Şark vilâyetleri tehlikeye düşerse derhal Erzurum'da bu millî hükûmet faaliyete başlar ve ben de millî hükûmetin emrinde bir ordu kumandanı olarak Şarkın müdafaasını deruhte ederim.
 
-Eğer tahminim veçhile tehlike bütün vatan için görülürse çıkacak hükûmet yeni bir Türk millî devleti olur ve bizler de bütün vatanın müdafaa vazifesini deruhte ederiz. Böyle bir şekilde meselenin halli tabiî daha güçtür ve bütün arkadaşlarımızın Anadoluda kıtaları başında bulunmaları lâzımdır. Derhal ilk fırsatta Şarktaki 
+Eğer tahminim veçhile tehlike bütün vatan için görülürse çıkacak hükûmet yeni bir Türk millî devleti olur ve bizler de bütün vatanın müdafaa vazifesini deruhte ederiz. Böyle bir şekilde meselenin halli tabiî daha güçtür ve bütün arkadaşlarımızın Anadoluda kıtaları başında bulunmaları lâzımdır. Derhal ilk fırsatta Şarktaki
 
  tehlikeyi bertaraf ederiz. Bütün kuvvetler Garba tevcih olunabilir. Ben bu vaziyette Şarktaki rolümü muvaffakıyetle yapabilirim. Garp meselesi açık kalmıyor. Zat-ı sâmilerinden ricam da bir an evvel sizin de Anadoluya geçmekliğinizdir. Her makamın namuslu siması genç kumandanların Anadoluya atılmasına taraftardır. Bunun için derhal sizin de bir vazife ile gelmeniz mümkündür. Eğer mümkün olmazsa hususî bir tarzda da gelebilirsiniz. Evvelâ Erzurum'da toplanalım ve millî hükûmet esasını kuralım.
 
@@ -264,11 +262,11 @@ Trakya cumhuriyeti. Laziztan ademi merkezisi, Kürdistan teali cemiyeti gibi. Vi
 
 2 — Ortada dönen fikirler de şu idi:
 
-A — Bolşevikliğin ilânı :
+A — Bolşevikliğin ilânı :
 
 Bu suretle güya Türkten gayri bütün unsurları da beraber yürüyeceği ve İtilâf kuvvetlerinin de inhilâlini muçip olacağı veya hiç olmazsa memleketimizi derhal terk edecekleri zan olunuyordu. Daha Bolşevik ordularının Moskova etrafında uğraştıkları ve Karadeniz sahilleri ve Kafkasya İtilâf nufuzu altında bulunduğu bir zamanda böyle bir fikri, İtilâf devletlerinin propagandasına hamlettim.[14] Vaziyeti umumîyeyi izah ederek bunun bir propaganda olduğunu ve İstanbul ve Boğazlardaki Türkleri kökünden mahvetmek ve Türkiyeyi haritadan kolayca silmek için böyle bir teşebbüsün mükemmel bir bahane olacağını söyliyerek Bolşeviklik fikrinde bulunanları ikaz ettim. (Bolşeviklik fikrinin tekrar alevlenerek Amasya içtimaında dahi münakaşa ve kabul edildiğini ve fakat ikazımla tekrar Millî hükûmet esasına rücu edildiği görülecektir.)
 
-b — İstanbulda mütesanit ve kuvvetli bir kabine teşkil olunarak İngilizlerle anlaşmak ve mümkün olanı kurtarmak. (Boğazlar etrafında bir kaç vilâyetten mürekkep bir Türkiye devleti tesis edebilmek için Kürdistana 
+b — İstanbulda mütesanit ve kuvvetli bir kabine teşkil olunarak İngilizlerle anlaşmak ve mümkün olanı kurtarmak. (Boğazlar etrafında bir kaç vilâyetten mürekkep bir Türkiye devleti tesis edebilmek için Kürdistana
 
  muhtariyet vermek, Şark vilâyetleri Ermenistan ve Pontosa, cenupta Fransaya, İtalyaya, Trakyadan Yunana hisseler ayrılmasına rıza sösterilecekti. Bunun mukarrer felâketi durduramıyacağını, vakit geçirmeden bizlerin Anadoluya geçerek millî bir varlık vücude getirmekliğimizi ve İstanbul hükûmetini de millî harekâta taraftar ve namuskâr zatlardan teşkile çalışarak bize yardımlarının temini muvafık olacağını söyliyerek bu fikri de reddettim.
 
@@ -302,7 +300,7 @@ Dedim ki: Evvelâ emin olun ki b uişe İngiliz filân karışacak değildir. Si
 
 Heyet müttefikan memnuniyetle benden ayrılmıyacaklarını ve ne lâzımsa canla başla yapacaklarını vadetti.
 
-Ordunun sürgü kolu kama ve cephanelerini almak üzere bir İngiliz zabiti vardı. Erzurumda Miralay Ravlinson varmış, Lord Gürzonun kardeşi imiş. Bu zabit de 
+Ordunun sürgü kolu kama ve cephanelerini almak üzere bir İngiliz zabiti vardı. Erzurumda Miralay Ravlinson varmış, Lord Gürzonun kardeşi imiş. Bu zabit de
 
  oraya tâbi imiş. Bu, zabit beni ziyaretle bir fırkada (1500) silâhtan fazla bulunmıyacağından fazlasını alacağını söyledi. Dedim: Âmirinizle ben görüşeceğim sonra işi hallederiz.
 
@@ -336,7 +334,7 @@ Türküm veya Türk değilim, bunun şuna buna sözle söylenmesi bir şey ifade
 
 3 Mayıs 335 (1919) da (Erzurum) a geldim. Beraberimde getirdiğim yaverlerim Yüzbaşı Ferit ve Selâhattin beyler İstanbuldan beri fikrime vakıf idiler. Bu kerre de maiyet kumandanlarıma (evvelâ nezdimde bulunan Fırka Kumandanlarımdan Rüştü ve Halit beylere, sonra da Osman Nuri ve Cavit beylere) ve erkânı harplerime (evvelâ nezdimde bulunan Mustafa ve Fahri beylere sonrada Veysel ve Kâmil beylere) ve diğer maiyet Kumandanlarına ve zabitlerime (ilk evvel karargâhımı teşkil eden Şahin, Arif, Mehmet Ali, Nuri Cemil, Nazmi, Salim beylere sonra da alâkadar diğerlerine) vaziyetin felâketini ve bundan kurtulmak için düşündüklerimi anlattım. Kemali hürmetle emrimden çıkmıyacaklarını bildirdiler.
 
-Hoca Raif efendi riyasetindeki Erzurum müdafai hukuku ile de ayni izahatla samimi görüştüm ve anlaştık. Benimle daimî temasın bir veya iki zat tarafından yapılmasını ve diğer hususlarda lâzım gelen yardım için fırka Kumandanı Miralay Rüşyü beyle görüşmelerini ve her askerî makamın teşkilâtın taazzuvuna yardımları için emir verdiğimi bildirdim. Reisleri Hoca Raif efendi ile Necati beyi temasa memur ettiler. Trabzonda İngiliz donanmasından korkulduğu gibi burada dahi ordunun tahliye veya terhisinden korkulduğunu Raif efendi söyledi. Ben, buna katiyen meydan vermiyeceğimi söyledim ve Erzurum Şark ölmedikçe tahliye edilemiyeceğine söz 
+Hoca Raif efendi riyasetindeki Erzurum müdafai hukuku ile de ayni izahatla samimi görüştüm ve anlaştık. Benimle daimî temasın bir veya iki zat tarafından yapılmasını ve diğer hususlarda lâzım gelen yardım için fırka Kumandanı Miralay Rüşyü beyle görüşmelerini ve her askerî makamın teşkilâtın taazzuvuna yardımları için emir verdiğimi bildirdim. Reisleri Hoca Raif efendi ile Necati beyi temasa memur ettiler. Trabzonda İngiliz donanmasından korkulduğu gibi burada dahi ordunun tahliye veya terhisinden korkulduğunu Raif efendi söyledi. Ben, buna katiyen meydan vermiyeceğimi söyledim ve Erzurum Şark ölmedikçe tahliye edilemiyeceğine söz
 
  verdim. Ve kendilerinden şu ricada bulundum: Ş a r k î vilâyetlerin teşekküllerinin birleştirilmesi ve silâh teslim etmemek ve maruz kalacağımız tecavüzlere karşı cephe tutmak fikir ve kararının benden sadir olduğunun şuyuu mukaddes işimizin kıymetini azaltacağından ve müşkülâtını çoğaltacağından muvafık görmüyordum her teşebbüs behemehal halkın ruhundan kopacak ve millî gaye millet tarafından bana emredilecektir. Cidalimiz bir Generalin isyanı değil, millî istiklâlimizin kurtarılması için milletin birlik ve azminin muhassalası olduğu cihana gösterilmelidir.
 
@@ -364,7 +362,7 @@ Bunlardan başka İstanbul hükümeti ve İngiliz kontrol heyetinin birlikte uğ
 
 3 — Silâhların sürgü kolu ve kamaları ve cephanenin İngilizler tarafından alınması.
 
-Birinci ve ikinci maddeyi ben temin ediyordum. Üçüncü maddenin temini için dahi bidayette bazı tedbirlerle üç ay zaman kazandım. Vasaiti nakliye ve para olmadığı için Trabzona sevkine imkân olmadığını ileri sürerek işi İstanbul ile muhabereye döktüm. Şimendüferle Ermenistan ve Gürcistan içinden Batuma sevk meselesini dahi geceleri yarları yıktırarak yağmur ve fırtınadan yıkılmış vaziyetinde rapor ettirerek bir hayli vakit kazandım. En son olarak da zabitlerimizi köylü kıyafetine sokarak İngiliz müfrezesi nezaretinde gitmekte olan bir trene hücum ettirerek kendi muhafızlarımızı döğdürttüm. Ve İngiliz muhafızlarını tehdit ettirdim ve treni de Erzuruma çevirttim. Bir müddet daha oyalıyacak birşey buldum: Kale haricindeki hendekleri su ile doldurup silâh ve cephaneyi buraya atarak üzerlerini toprakla örtüp imha etmek. Ravlenson'un ateşlemek teklifini halkın heyecanını mucip olur diye reddettim. Bir müddet de hendekleri doldurmakla geçirdim. Bu da bence İngiliz heyeti ile ipi koparmamak için Müdafaai Hukuktan bir heyet 
+Birinci ve ikinci maddeyi ben temin ediyordum. Üçüncü maddenin temini için dahi bidayette bazı tedbirlerle üç ay zaman kazandım. Vasaiti nakliye ve para olmadığı için Trabzona sevkine imkân olmadığını ileri sürerek işi İstanbul ile muhabereye döktüm. Şimendüferle Ermenistan ve Gürcistan içinden Batuma sevk meselesini dahi geceleri yarları yıktırarak yağmur ve fırtınadan yıkılmış vaziyetinde rapor ettirerek bir hayli vakit kazandım. En son olarak da zabitlerimizi köylü kıyafetine sokarak İngiliz müfrezesi nezaretinde gitmekte olan bir trene hücum ettirerek kendi muhafızlarımızı döğdürttüm. Ve İngiliz muhafızlarını tehdit ettirdim ve treni de Erzuruma çevirttim. Bir müddet daha oyalıyacak birşey buldum: Kale haricindeki hendekleri su ile doldurup silâh ve cephaneyi buraya atarak üzerlerini toprakla örtüp imha etmek. Ravlenson'un ateşlemek teklifini halkın heyecanını mucip olur diye reddettim. Bir müddet de hendekleri doldurmakla geçirdim. Bu da bence İngiliz heyeti ile ipi koparmamak için Müdafaai Hukuktan bir heyet
 
  celbettim. Müftü Sadık, Belediye reisi Zakir ve Müdafaai Hukuktan daha birkaç zat geldiler. Kendilerine şu talimatı verdim. (Siz, beni silâh ve cephaneyi neye teslim ediyorsunuz?) diye tehdide gelmiş olacaksınız,
 
@@ -378,7 +376,7 @@ Paşam, işi berbat ettik! Haberin olsun. Biz Ravlensonun yanına girdiğimiz za
 
 — Biz buraya silâh için gelmedik. Onu siz Kumandanla halledin. Bunun üzerine Ravlenson:
 
-— Ya! Demek bu oyunları şimdiye kadar Karabekir yapıyormuş. Şu halde buyurun. Oturun. Şimdi size bir teklifim var. Erzurumun Ermenistana verilmesi mukarrerdir. Fakat, namusum üzerine söz veriyorum, eğer Kâzım Karabekir paşayı öldürürseniz veyahut buradan 
+— Ya! Demek bu oyunları şimdiye kadar Karabekir yapıyormuş. Şu halde buyurun. Oturun. Şimdi size bir teklifim var. Erzurumun Ermenistana verilmesi mukarrerdir. Fakat, namusum üzerine söz veriyorum, eğer Kâzım Karabekir paşayı öldürürseniz veyahut buradan
 
  atarsanız hududun Erzurumla Hasankale arasından geçmesini ben temin ederim, dedi. Ve hey'ete izzet ve ikram etti:
 
@@ -399,7 +397,7 @@ KÂZIM KARABEKİR PAŞA HAZRETLERİNE
 
 Samsun 21.5.335
 
-Zata mahsustur :
+Zata mahsustur :
 
 Ahvali umumiyemizin almakta olduğu şekl-i vahimden pek müteellim ve müteessirim. Millet ve memlekete medyun olduğumuz en son vazifei vicdaniyeyi yakından mesaii müştereke ile en iyi ifa etmek mümkün olacağı kanaatiyle bu son memuriyeti kabul ettim. Bir an evvel zatı âlinize mülâki olmak arzusundayım. Ancak Samsun ve havalisinin vaziyeti; asayişsizliği yüzünden fena bir akibete düçar olmak mahiyetindedir. Bu sebeple burada bir kaç gün kalmak zarureti vardır. Bendenizi şimdiden tenvire medar olacak hususat var ise iş'arını rica eder ve gözlerinizden öperim, kardeşim.
 
@@ -421,11 +419,11 @@ Havza 29.5.335
 
 1 — İtilâf devletlerinin milletimize itisafkâr bir siyaset tatbik ve istiklâli millimizi ve devletimizi idama mahkûm etmekte oldukları tahakkuk etmiştir. İzmir. Manisayı Yunanlılara işgal ettirmeğe başlayan son icraatı zalimaneleri, İtalyanların Antalya ve Konya tarafını da işgalî askeriyelerini tevsi etmeleri ile bir kat daha vahim bir şekil alacak. Samsun ve Trabzon gibi Bahrisiyah mahreçlerimizin de ayni akibete uğratılması tedarikine başladıkları anlaşılıyor. Ermenistan hülyası sahayi hakikate iktiran ettirilerek hakkı hayatı milliyemize bir darbei idamın indirilmesi bait değildir. Kâvi bir surette tahtı işgalde bulunan Makamı hilâfet ve Merkez-i hükûmette itilâf mümessillerinden âdeta esir muamelesi gören hükûmeti merkeziyenin ima eylemek suretiyle taşraya ahiren işittirdiği ses bizlere bulunduğumuz elîm vaziyeti siyasiyeyi pek âlâ ihsas eyledi. Milletin esaretten tahlîsi, hâkim ve müstakil olarak topraklarımızda yaşayabilmesi ancak azimkâr ve namuslu ellerin milleti kısa ve doğru yoldan müdafaayi hukuk ve İstiklâle sevkiyle kabil olacaktır. Memurini mülkiyenin şayanı itimat zevatiyle elele vererek istiklâlimizin müdafaası emrinde teşkilâtı lâzimeye (bittabi mahrem) ve harice karşı gayri mahsus bir surette tevessül kılınmasını zarurî addediyorum. Bu husus ihtirası dolayısiyle biz askerlerin uhdei vatanperveranesine terettüp etmektedir.
 
-2 — Vilâyeti şarkiyede ecnebi işgalini iki şekilde tasavvur etmekteyim. Ya Karadeniz sahilindeki Rum ahalisi isyan ederek Cumhuriyet ilân ve bir taraftan da 
+2 — Vilâyeti şarkiyede ecnebi işgalini iki şekilde tasavvur etmekteyim. Ya Karadeniz sahilindeki Rum ahalisi isyan ederek Cumhuriyet ilân ve bir taraftan da
 
  kuvvetli dahilî ve bilhassa haricî çeteleri vilâyetimizi taraç edecektir. Buna karşı mukabele jandarma ve asker müfrezeleriyle ve kemali şiddetle takibat yapacağız ve İslâm köylüleri de ellerindeki silâhlariyle köylerini bizzat müdafaa edecektir veyahut böyle bir isyanla gerek müteradif olsun ve gerek olmasın sahile ufak veya büyük ecnebi kuvvetleri çıkarken sahilde yerleşecek ve belki dahile de sarkacaktır. Çıkan yalnız Yunan kuvveti olursa ahâli ve kuvayi askeriyemizle tardı çaresine tevessül olunabilir. Diğer itilâf devletlerinin kıtaatı olursa sahilde yerleşmelerini takviye ve dahilde mukabelenin de zirdeki suretle ve mitingler ve tezahüratı günagûn ile millî protestolar yapılabilir. Fakat bu kuvvetlerin dahile sarkmasına yani memleketimizi bilfiil istilâ eylemelerine karşı bittabi halk ve asker yekvücut olarak fiilen silâhla müdafaayi istiklâle uğraşacaktır.
 
-Bu ihtilâllerde beraber şarktan Ermenistan ve Gürcistan cihetlerinden vuku bulacak tecavüzatın nazarı dikkate alınarak başlıca istikametleri Gerilla[17] tarzında müdafaası hususunun şimdiden ihzarı, sahile yakın olup ecnebi kontrollarından hariç kalmış mahallerdeki esliha, cephane ve teçhizat ve malzemei sıhhıyei askeriyenin sureti münasebede sezdirilmeden dahile nakillerinin temini hattâ kontrola tâbi olanlarının da vaziyeti kat'iye halinde kaçırılmasının şimdiden ihzarı. Köylerin vaziyetine göre halkın kendi köyünü müdafaa veyahut civar kıtaatı askeriyeyi de takviye etmelerine göre ihzaratı lâzimeye tevessül ve bunun için esliha ve cephanenin ve tarzı iaşenin vaktiyle kararlaştırılması ve kıtaat mevcutlarının tezyidi ve kıtaat yedinde mevcut eslihanın mümkün mertebe tevhidi, tevazünü müddeti iaşe esbabının emniyet ve cephanenin tarzı ikmali, mühim güzergâhlardaki 
+Bu ihtilâllerde beraber şarktan Ermenistan ve Gürcistan cihetlerinden vuku bulacak tecavüzatın nazarı dikkate alınarak başlıca istikametleri Gerilla[17] tarzında müdafaası hususunun şimdiden ihzarı, sahile yakın olup ecnebi kontrollarından hariç kalmış mahallerdeki esliha, cephane ve teçhizat ve malzemei sıhhıyei askeriyenin sureti münasebede sezdirilmeden dahile nakillerinin temini hattâ kontrola tâbi olanlarının da vaziyeti kat'iye halinde kaçırılmasının şimdiden ihzarı. Köylerin vaziyetine göre halkın kendi köyünü müdafaa veyahut civar kıtaatı askeriyeyi de takviye etmelerine göre ihzaratı lâzimeye tevessül ve bunun için esliha ve cephanenin ve tarzı iaşenin vaktiyle kararlaştırılması ve kıtaat mevcutlarının tezyidi ve kıtaat yedinde mevcut eslihanın mümkün mertebe tevhidi, tevazünü müddeti iaşe esbabının emniyet ve cephanenin tarzı ikmali, mühim güzergâhlardaki
 
  inşaatı cesimenin icabında tahrip edilmek üzere ihzarı gibi hususatın şimdiden teemmüliyle son derece mahrem bir tarzda ikmali lâzımdır. Yirminci kolordunun garptan şarka ve on ikinci kolordunun Adana havalisinde şarka gelen istikametleri temin eylemesine ihtiyaç olacağı mütaleasındayım. Hususatı maruzeye dair mütalâatı âliyelerinin iş'ar buyurulmasını rica ederim.
 
@@ -441,7 +439,7 @@ Teferruat esasen yapılmıştı. Debarkmana gelince; ben İtilâf devletlerinin 
 
 31 Mayıs 335 de Havzada Ordu müfettişi M. Kemâl Paşa Hz. tarafından gelen 3 maddelik şifrede: Erzurum vilâyetinin iş'arına atfen Ermenilerin Kars ve Sarıkamışa on bin asker tahşit ettiklerini ve Antraniğin de otuzbin kadar kuvvetle Van cihetine inmekte olduğu ve Ermenilere garpte olduğu gibi İngilizlerin küçük bir müfreze ile gelmeleri ve bu yüzden ahâlinin muhaceretine sebep olarak bu suretle ekalliyetin ekseriyete hâkim nazariyesini tatbik edecekleri bildirildi.
 
-Ne siyasî ve ne de askerî vaziyet hiç de böyle olmadığı bir vaziyette müfettişliğin bu malûmata nasıl inandığına ve bana tebliğ ettiğine hayret ettim. Ermenilerin 
+Ne siyasî ve ne de askerî vaziyet hiç de böyle olmadığı bir vaziyette müfettişliğin bu malûmata nasıl inandığına ve bana tebliğ ettiğine hayret ettim. Ermenilerin
 
  harekâtından telâş edilmemesi için verdiğim cevapta;
 
@@ -468,7 +466,7 @@ ON BEŞİNCİ KOLORDU KUMANDANI KÂZIM
 KARABEKİR PAŞA HAZRETLERİNE
 Gayet müsteceldir.
 Zata mahsusturAmasyadan
-16.6.335 
+16.6.335
 
 1 — Konyada ordu müfettişi Cemal Paşa hazretlerine vukubulan iş'arıma cevaben Yunan işgaline ve İtalyan ve Fransız ve İngiliz kuvvetlerinin tecavüzatına karşı mukavemete karar verdiğini ve ihzaratın bura göre yapılmakta olduğunu kâfi derecede esliha, mühimmat ve sair iaşenin mevcut bulunduğunu ve kıtaat mevcutlarının tezyidine
 
@@ -489,7 +487,7 @@ Zatidir.
 
 Gayet müstacel ve zata mahsustur
 
-Vaktinden evvel yapılacak bir hareket birinci ordu müfettişliği kıtaat ve devairini ve İstanbul müessesatını ve kıymetli şahsiyetleri mahvedebilir. Bunun için her hangi bir hareket kendiliğimizden değil haricin tazyikiyle olması daha muvafık olur. Ve cihan efkârı  umumiyesinde dahi yeniden fena bir mevki tutmuş olmayız. Halen mühim olan hususî ihzaratla beraber kıymetli vücutların İstanbuldan çıkarılmaması ve bir takım kıtaatın lâğvı cihetine gidilmemesidir.
+Vaktinden evvel yapılacak bir hareket birinci ordu müfettişliği kıtaat ve devairini ve İstanbul müessesatını ve kıymetli şahsiyetleri mahvedebilir. Bunun için her hangi bir hareket kendiliğimizden değil haricin tazyikiyle olması daha muvafık olur. Ve cihan efkârı umumiyesinde dahi yeniden fena bir mevki tutmuş olmayız. Halen mühim olan hususî ihzaratla beraber kıymetli vücutların İstanbuldan çıkarılmaması ve bir takım kıtaatın lâğvı cihetine gidilmemesidir.
 
 Bolşeviklerle yakından temas hasıl olunca maksat ve hedefleri anlaşılacak ve memleketimizi bilcümle itilâf kuvvetlerinin tahhliye etmesi yani ne İtilâf ve ne de Bolşevikler tarafından bitaraflığımızın ihlââline sebebiyet verdirilmemesi talebine bize hak verdirecek ve bu suretle bitaraflığımızı ihlâl ve hakkımızı tanımıyanlara karşı silâha sarılmak meşru olacaktır.
 
@@ -499,7 +497,7 @@ Mütalâat ve tasavvurat-ı acizi berveçhi bâlâ olduğunu arzeylerim.
 
 Kâzım Karabekir
 
-Amasyada bir içtima yapıldığı ve vaziyeti umumiyemiz hakkında görüşüldüğünü bildiren şifreyi ve cevabımı aynen yazıyorum :
+Amasyada bir içtima yapıldığı ve vaziyeti umumiyemiz hakkında görüşüldüğünü bildiren şifreyi ve cevabımı aynen yazıyorum :
 
 15 K. KUMANDANLIĞINA
 
@@ -525,19 +523,19 @@ Arkadaşlarımızın vaziyeti umumiye hakkında görüştüklerine yazdığım m
 
 Bunu yapmıya itilâf hükûmetleri bugün neden kadir değillerdir. Mani olan kuvvetleri midir. Yoksa cihan efkârı umumiyesi midir. İstanbula zaten hâkimdirler. Bizi oradan çıkarmıya mani olan şeyin kuvvet olmadığı görülüyor. Şu halde bekledikleri şey cihan efkârı umumiyesinde hakkımızdaki hüsnüniyetin iflâs etmesidir. Bu da Anadoluda selâhiyet sahibi gibi görülen bir simanın bolşeviklik ilâniyle mümkün olur. Ben daha Istanbulda iken İtilâf propagandacıları mütemadiyen Bolşevik orduları Karadeniz sahiline indi. Bolşevik tayyareleri Boğaziçine beyannameler attı diye şayialar yapmakta ve Bolşeviklik ilân olunursa Türk, Rum, Ermeni farkı kalmıyacağım ve itilâf kıfaatının da korkudan kaçacağını propaganda edip duruyorlardı.
 
-Bu hususta hassatan Rauf beyin nazarı dikkatini celbetmiş ve böyle bir akılsızca hareketin İstanbuldan   kovulmaklığımızı ve mahvımıza sebep olacağını anlatmıştım. İsmet beyin mektubundaki neticenin böyle bir kararla husule gelebileceğini endişe ederek Amasyada içtima eden arkadaşlarımız üzerinde yazdığım mütalâamın müessir olmasını canıgönülden diliyordum. Gerçi orada verilecek her hangi bir delice karar memleket halkında müsbet bir tesir yapmazsa da itilâf siyasetçilerini: (Türkler Bolşeviklik ilân ettiler) diyerek milletlerinin hislerini aleyhimize kaldırarak İsmet beyin bildirdiği akibete sevketmeleri pek korkulacak bir felâketti.
+Bu hususta hassatan Rauf beyin nazarı dikkatini celbetmiş ve böyle bir akılsızca hareketin İstanbuldan kovulmaklığımızı ve mahvımıza sebep olacağını anlatmıştım. İsmet beyin mektubundaki neticenin böyle bir kararla husule gelebileceğini endişe ederek Amasyada içtima eden arkadaşlarımız üzerinde yazdığım mütalâamın müessir olmasını canıgönülden diliyordum. Gerçi orada verilecek her hangi bir delice karar memleket halkında müsbet bir tesir yapmazsa da itilâf siyasetçilerini: (Türkler Bolşeviklik ilân ettiler) diyerek milletlerinin hislerini aleyhimize kaldırarak İsmet beyin bildirdiği akibete sevketmeleri pek korkulacak bir felâketti.
 
 21 — 22 de Mustafa Kemal Paşa (Sivas Kongresi) ne karar veriyor. Burada seri bir karara gidilerek millî varlığımızı tehlikeye düşürebilecek bir karara gidebilir mi? İşte bu endişeler içinde iken aldığım 23 Haziran 335 tarihli şifrenin üçüncü maddesi, dâvayı millimizi hezimetten kurtarmış olduğumu gösterdi. Hayatımın en mes'ut gününü yaşadım.
 
 Tevekkeli değil bu tarihlerde Bolşevikler Kafkaslara geldi. Musul bile tahliye olunuyor, birçok İngiliz yaralıları Batuma geliyor, Ermeniler de hudutlardan çekiliyor diye müthiş yalan haberler işae ediyorlardı.
 
-Madde 3 — (Bolşevizmin sureti telâkki ve tecellisi dahi müzakere edilerek esasen Kazan, Orenburg, Kırım ve saire gibi ahaliyi islâmiye bunu kabul ederek diyanet, an'ana gibi işlerle zaten alâkadar olmadığından bunun memleket için bir mahzuru olmıyacağı düşünüldü. Yalnız 17 Haziran 335 ve bilâ numaralı şifreli mütalâayı aliyeleri etrafında düşünülerek hakikaten Bolşeviklerin daha müessir bir vaziyete girmeleri halinde bitaraf görünmek azmiyle itilâf kuvvetlerini memleketimizden uzaklaştırmaya icbar ve aksi takdirde vatanımızın Bolşevik payı istilâsında kalmak tehlikesine sebebiyet 
+Madde 3 — (Bolşevizmin sureti telâkki ve tecellisi dahi müzakere edilerek esasen Kazan, Orenburg, Kırım ve saire gibi ahaliyi islâmiye bunu kabul ederek diyanet, an'ana gibi işlerle zaten alâkadar olmadığından bunun memleket için bir mahzuru olmıyacağı düşünüldü. Yalnız 17 Haziran 335 ve bilâ numaralı şifreli mütalâayı aliyeleri etrafında düşünülerek hakikaten Bolşeviklerin daha müessir bir vaziyete girmeleri halinde bitaraf görünmek azmiyle itilâf kuvvetlerini memleketimizden uzaklaştırmaya icbar ve aksi takdirde vatanımızın Bolşevik payı istilâsında kalmak tehlikesine sebebiyet
 
-  iddia etmek ve ona göre icabatı filiyesine kalkışmak muvafık olacaktır.)
+ iddia etmek ve ona göre icabatı filiyesine kalkışmak muvafık olacaktır.)
 
 Mustafa Kemâl
 
-Mustafa Kemâl Paşanın siyasî ve istihbarat şube âmiri erkânıharp binbaşı Hüsrev beyden aldığım mektubu da bahsa taallük ettiği için aynen naklediyorum :
+Mustafa Kemâl Paşanın siyasî ve istihbarat şube âmiri erkânıharp binbaşı Hüsrev beyden aldığım mektubu da bahsa taallük ettiği için aynen naklediyorum :
 
 Havza
 7.6.35
@@ -551,7 +549,7 @@ Işlerin istihbarata ve siyasiyata ait kısmını deruhte ettim. Birkaç güne k
 
 İstanbulda günden güne elîm şekle giren vaziyeti siyasiye azabı, izzeti nefsi millî hakareti içinde inlerken Kemal Paşanın mühim, müstakil bir memuriyetle Anadoluya gideceğini ve beni de erkânıharbiyesine muvakatim olursa almak istediğini ve görüşmek arzusunda bulunduğunu söylediler. Görüştüm. Resmî vazifemiz «Anadolu müfettişi» şeklinde asayişi mahallinin istikrarına matuf olduğunu askerlikle alâkadar olmadığımızı gördüğümden, millî sahada belki hizmet ederim ümidiyle kemali minnet ve şükranla kabul eyledim. Bugüne kadar geçen günler pek isabet ettiğimi gösterdi.
 
-İlk temas eylediğim ve ahvali sıhhiyesinden naşı 
+İlk temas eylediğim ve ahvali sıhhiyesinden naşı
 
  alkol istimal edemeyen Kemal Paşada yüksek bir cesareti medeniye, memlekete merbutiyet, zeki bir ihata gördüğümden bu ân'ı mühlikte şu millete inşaallah hüsnü hizmete bir vasıta olacağı hissini bende uyandırdı.
 
@@ -571,7 +569,7 @@ olmazsa şûrâyı millinin merkezi ana vatanın içerileri oluverir. Bence mill
 
 Çünkü: Biz yalnız Bolşevik esasatını kabul eyledik. Makamı hilâfet sırf bir makamı mukaddes ve muallâ olarak oturacak, hükûmet avam eline geçecek demekle Ingiliz, Rum, İtalyan kurşunlarına siper olamayız. Yalnız, Rus, Bolşevik prensiplerine şu kadar milyon Türk daha iltihak etmiş diye sevinir. Halbuki Rusların Kafkasya'yı tamamen istilâları bizimle elele vermeleri ancak bizim için prensibin kabulünü mümkün kılabilecektir.
 
-Şahsiyeti mümtazeniz, mevkii hazırınız bu bapta millete en büyük hizmeti ifaya inşaallah sizi muvaffak 
+Şahsiyeti mümtazeniz, mevkii hazırınız bu bapta millete en büyük hizmeti ifaya inşaallah sizi muvaffak
 
  eyleyecektir. İstanbul'dan ayrılırken bizim Beybabayı gördüm (Avni) arzı hürmet ediyor. Fırkası Kumandanı Kemal de pek çok selâm ve hürmetler takdim ediyor. Trabzona Kemal'i de istemiştik. Fakat o meyanda (Kopdageli) intihap etmişler.
 
@@ -591,7 +589,7 @@ Amasya münakaşalarının mahrem kalamıyarak şüyuu bir taraftan İstanbulun 
 
 Sivas
 
-Mustafa Kemal Paşa Hazretlerine ;
+Mustafa Kemal Paşa Hazretlerine ;
 
 1/7/335
 
@@ -604,25 +602,25 @@ Mustafa Kemal Paşa Hazretlerine ;
 4 — Fimabaat daima ve münhasıran bu şifre ile muhabere edeceğiz.
 
 3. K. Kumandanı
- REFET 
+ REFET
 
 3 Temmuzda Mustafa Kemal Paşa hazretleri Rauf bey ve müfettiş erkânıharbiyesi birinci kademesile Erzuruma geldiler. Bu şifreden ziyadesiyle müteessir oldular. Gelenlerden anladım ki (Sivas) da aleyhlerinde galeyan ve hatta bazı suiniyet: varmış. Orada kalmadan geçmişler.
 
-10 Temmuzda Erzurum Kongresi başlıyacak idi. 
+10 Temmuzda Erzurum Kongresi başlıyacak idi.
 
  Fakat âza kâmilen, toplanmadığından (23) e tehir olundu. Kongreye Mustafa Kemal Paşanın idaresi ve Rauf beyin de dahil olması hakkındaki kararımız müşkülâta tesadüf etti ise de tavassutumla zail oldu.
 
 Bu müşkülât şudur:
 
-10 Temmuz 335 Perşembe: M. Kemal Paşa hazretlerinin Erzurum Kongresine girmek arzusuna karşı Erzurumda müctemi olan murahhaslar itiraz etmişler. Ve benimle irtibat vazifesini yapan hoca Raif efendiyle Necati beyi bana göndermişlerdir. Bu zatlar bana şunu söylediler :
+10 Temmuz 335 Perşembe: M. Kemal Paşa hazretlerinin Erzurum Kongresine girmek arzusuna karşı Erzurumda müctemi olan murahhaslar itiraz etmişler. Ve benimle irtibat vazifesini yapan hoca Raif efendiyle Necati beyi bana göndermişlerdir. Bu zatlar bana şunu söylediler :
 
 1 — M. Kemal Paşa hazretleri kongreye girmeleri arzusunu heyetimiz kabul etmiyor. Sebebi; sineyi millete iltica ettiğini söylemesine rağmen henüz arkasından ve padişah yaveri kordonunu çıkarmıyor. Kongre üniforma ile idare edilecekse o makamda sizi görmek isteriz.
 
 2 — Henüz İstanbul hükûmetine karşı cephe almıyor onu tanıyor. M. Kemal Paşayı İstanbul hükûmeti tardettiğini ilân ediyor bu vaziyet nasıl kabili te'lif olur.
 
-Kendilerine şu cevabı verdim :
+Kendilerine şu cevabı verdim :
 
-1 — Daha ilk günden söylediğim veçhile millî hareketimizin milletimizin ruhundan çıktığını medenî cihana göstermek lâzımdır. Uhdesinde sıfatı askeriye bulunan bir zatın kongreyi idaresi bir generalin kıyamı mahiyetinde görülür ve bir Generalin kıyamı ile medenî milletler huzurunda kıymet ve ehemmiyet verilecek bir hâdise telâkki olunmaz, henüz İstanbul hükûmetine karşı cephe almamak noktai nazarında 
+1 — Daha ilk günden söylediğim veçhile millî hareketimizin milletimizin ruhundan çıktığını medenî cihana göstermek lâzımdır. Uhdesinde sıfatı askeriye bulunan bir zatın kongreyi idaresi bir generalin kıyamı mahiyetinde görülür ve bir Generalin kıyamı ile medenî milletler huzurunda kıymet ve ehemmiyet verilecek bir hâdise telâkki olunmaz, henüz İstanbul hükûmetine karşı cephe almamak noktai nazarında
 da bu şekil doğru olmaz. Bunun için Kumandan olarak emrinizde uhteme düşen vazifeyi yapmak millî harekâtın bir prestiji ve muvaffakiyetim bakışından da çok mühimdir. M. Kemal Paşa hazretlerine gelince askerlikten istifa etmiş bulunduğundan aramızda vazife alması bu mahzuru badi değildir. Üniforma mes'elesi kendilerine nazikâne söylenebilir.
 
 2 — İstanbulun telâkkisine gelince aleyhimize bir netice tevlit etmez.
@@ -633,9 +631,9 @@ Bu muhavere Erzurum mevkii müstahkem karargâhında misafir bulunan M. Kemal Pa
 
 (Dün askerî vazifemden ayrıldım. Bugün de millî bir vazifeye alınmıyorum. Şu halde alelâde bir fert kaldım.) Müteessir olmamalarını ve kendileri gibi bir enerji sahibini millî cidalimizde ihmal edemiyeceğimizi söyledim.
 
-Murahhaslar avdet ettiler ve şu cevabı verdiler : Heyet reyini size vermiştir. Kararınız bizim için mutâ olacaktır.
+Murahhaslar avdet ettiler ve şu cevabı verdiler : Heyet reyini size vermiştir. Kararınız bizim için mutâ olacaktır.
 
-Şu cevabı verdim :
+Şu cevabı verdim :
 
 Heyetinizin teveccühüne teşekkür ederim. M Kemal Paşa hazretleri gibi bir enerji sahibini millî cidalimizde ihmal etmek doğru olamaz. Aranızda halledilebilir. Paşayı ve Rauf beyi murahhaslara takdim ve kongreye gireceklerini tebşir ettim.
 
@@ -653,13 +651,13 @@ Paşa: (Evvelâ üniforma ve kordonunu sırtından çıkar ondan sonra kürsüye
 
 Kongrenin benim riyasetimde akti hususunda bazı arzular gösterildi.
 
-Hem Kumandan hem de kongreyi idarenin bir Generalin ihtilâli gibi millî sedayı dahilde ve hariçte boğacağından evvelâ askerlikten istifa etmekliğim lüzumunu söyledim. Bunu bittabi hiç bir vatandaş münasip görmedi. Benim o günlerde telâkkim ve hâlâ bugün de iddia ettiğim mes'ele işi millet yapıyor ve kumandanlar milletin emri altında bulunuyor. Erzurum Kongresi toplanmış millî mevcudiyet ve kudreti görülmüş olduğu bir anda üzerinde kumandanlık selâhiyeti bulunan bir zatın kongreyi idare etmesinin sakatlığını anlattığım zaman halk saflarında bulunanlar bu hakikati derhal teslim ettiler. Fakat bu gibi fevkalâde bir zamanda memuriyet zihniyetinin fevkine çıkamıyan açıkta bulunan Vali Mazhar Müfit bey bu ruhu bir türlü anlayamıyordu ve başta muhakkak bir tahakküm istiyordu. Milletimizin bu zihniyet yüzünden çektiği fenalıklar pek büyüktü. Mazhar Müfit bey kongrenin küşadına mani olmamak ve taarruza uğramamak için bir kuvvei askeriye gönderilmesini de benden rica etmiş idi. Halbuki Ravlensonun maiyetinde dört İngiliz neferi vardı. Kendisine şu cevabı verdim: Dört İngiliz neferinin değil dört bin İngiliz neferinin dahi ellerinden silâhını alacak kadar Erzurum halkı silâhlı ve kudretlidir. Kongreye dahil olan vilâyeti şarkiye 
+Hem Kumandan hem de kongreyi idarenin bir Generalin ihtilâli gibi millî sedayı dahilde ve hariçte boğacağından evvelâ askerlikten istifa etmekliğim lüzumunu söyledim. Bunu bittabi hiç bir vatandaş münasip görmedi. Benim o günlerde telâkkim ve hâlâ bugün de iddia ettiğim mes'ele işi millet yapıyor ve kumandanlar milletin emri altında bulunuyor. Erzurum Kongresi toplanmış millî mevcudiyet ve kudreti görülmüş olduğu bir anda üzerinde kumandanlık selâhiyeti bulunan bir zatın kongreyi idare etmesinin sakatlığını anlattığım zaman halk saflarında bulunanlar bu hakikati derhal teslim ettiler. Fakat bu gibi fevkalâde bir zamanda memuriyet zihniyetinin fevkine çıkamıyan açıkta bulunan Vali Mazhar Müfit bey bu ruhu bir türlü anlayamıyordu ve başta muhakkak bir tahakküm istiyordu. Milletimizin bu zihniyet yüzünden çektiği fenalıklar pek büyüktü. Mazhar Müfit bey kongrenin küşadına mani olmamak ve taarruza uğramamak için bir kuvvei askeriye gönderilmesini de benden rica etmiş idi. Halbuki Ravlensonun maiyetinde dört İngiliz neferi vardı. Kendisine şu cevabı verdim: Dört İngiliz neferinin değil dört bin İngiliz neferinin dahi ellerinden silâhını alacak kadar Erzurum halkı silâhlı ve kudretlidir. Kongreye dahil olan vilâyeti şarkiye
 
  murahasları bile yine yalnız dört İngiliz neferinin değil dört yüz İngiliz neferinin silâhlarını alabilecek fitret ve kabiliyettedir.)
 
 Bazı iradesini kaybetmiş ruhlar mutlak olarak her hususta makama emir ve kumanda ve himaye beklerler herhangi makama suut eyleseler yine kumandanların amiriyet ve himayesine sığınmak gibi meş'um bir seciyeye maliktirler: Bu zihniyetin milletimizin tarihinde devam edegelen maddî ve manevî tahribatı ciltler doludur.[20]
 
-23 Temmuz 335 de başlayıp ondört gün devam eden kongrenin nasıl bir hava içinde açılıp devam ettiğini anlamak için o tarihteki ahvali atideki muhaberattan anladıktan sonra kongre mukarreratı hakkında mütalâa yazacağım :
+23 Temmuz 335 de başlayıp ondört gün devam eden kongrenin nasıl bir hava içinde açılıp devam ettiğini anlamak için o tarihteki ahvali atideki muhaberattan anladıktan sonra kongre mukarreratı hakkında mütalâa yazacağım :
 
 Sadrazam Paris sulh konferansına gideceğini öğrenince harbiye nezaretine atideki şifreyi yazdım ve kolordulara tamim ve ordu müfettişliklerine de bildirdim.
 
@@ -668,13 +666,13 @@ TAMİM
 Erzurum
 6/6/335
 
-Sadrazam paşa riyasetinde bir heyetin hukuku Osmaniyeyi konferans huzurunda müdafaa için Parise azimet edecekleri tebligatı resmiyeden ve ajans neşriyatından anlaşılmıştır. İzmir vak'ası üzerine milletimizin gösterdiği asabiyeti milliye ve muhafazai istiklâliyet 
+Sadrazam paşa riyasetinde bir heyetin hukuku Osmaniyeyi konferans huzurunda müdafaa için Parise azimet edecekleri tebligatı resmiyeden ve ajans neşriyatından anlaşılmıştır. İzmir vak'ası üzerine milletimizin gösterdiği asabiyeti milliye ve muhafazai istiklâliyet
 
  hususunda tezahür eden azmi kat'isi neticesi olan bu mazhariyet şayanı şükrandır.
 
 Her halde milletin hukukunu müdrik ve onu çiğnetmemek için yekvücut olarak fedakârane harekâta müheyya olduğunu düveli itilâfiyeye karşı izhar ve ispata devam edildikçe düveli müşarünileyhimin milleti Osmaniyeye hürmetkâr ve hukukuna riayetkâr olacağına şüphe yoktur. Konferansta kat'iyen müdafaası matlup olan hukuktan başlıca iki nokta pek mühimdir. Birincisi alelitlâk devlet ve milletin istiklâliyeti tammesi, ikincisi de eczai asliyei vatanda ekseriyetin akalliyetlere feda edilmemesidir. Bu hususta Parise müntehi hareket hey'etin içtihadile vicdanı milletin talebi kat'isi arasında mutabakatitamme şarttır. Aksi takdirde millet müşkül vaziyette ve gayri kabili telâfi emri vakiler karşısında kalabilir.
 
-Sadrazam paşa hazretleri mesmu olan beyanatında Ermeni muhtariyetinin tevsii esasını kabul ettiğini bildirmiş ve şûrâyı saltanatta itilâf ve hürriyet fırkası namına reis Sadık beyin tahrirî ifadesinde de İngilterenin himayesini teklif etmiştir. Bir Ermenistan muhtariyeti vasıası ve devletin bir ecnebî himayesini kabul mesailinde erzuyu millî ile hükûmeti hazıranın ictihadında mutabakat olmadığını gösteriyor. Binaenaleyh Sadrazam paşa hazretlerile beraberinde hareket edecek hey'etin müdafaai hukuku millîde takip eyleyeceği esasat ve programın milletçe malûm olması lâzımdır. Bunun için Erzurumdaki (Müdafaayi hukuku milliye cemiyeti) sadrazam paşa hazretlerine ve zatı hazreti padişahiye telgrafnamelerle müracaat ederek istiklâli tamını millînin mesuliyetini ve hukuku ekseriyeti millînin mahfuziyeti şartı esas olduğunu beyan ve buna nazaran gidecek heyetin müdafaa esasatını millete resmen ve alenen iblâğ eylemesini talep eylemiştir. Milletin bu tarzı hareketinin hükûmet ve 
+Sadrazam paşa hazretleri mesmu olan beyanatında Ermeni muhtariyetinin tevsii esasını kabul ettiğini bildirmiş ve şûrâyı saltanatta itilâf ve hürriyet fırkası namına reis Sadık beyin tahrirî ifadesinde de İngilterenin himayesini teklif etmiştir. Bir Ermenistan muhtariyeti vasıası ve devletin bir ecnebî himayesini kabul mesailinde erzuyu millî ile hükûmeti hazıranın ictihadında mutabakat olmadığını gösteriyor. Binaenaleyh Sadrazam paşa hazretlerile beraberinde hareket edecek hey'etin müdafaai hukuku millîde takip eyleyeceği esasat ve programın milletçe malûm olması lâzımdır. Bunun için Erzurumdaki (Müdafaayi hukuku milliye cemiyeti) sadrazam paşa hazretlerine ve zatı hazreti padişahiye telgrafnamelerle müracaat ederek istiklâli tamını millînin mesuliyetini ve hukuku ekseriyeti millînin mahfuziyeti şartı esas olduğunu beyan ve buna nazaran gidecek heyetin müdafaa esasatını millete resmen ve alenen iblâğ eylemesini talep eylemiştir. Milletin bu tarzı hareketinin hükûmet ve
 
  düveli itilâfiyece nazarı dikkate alınacağı ve binnetice vatanımızın mukadderatının arzuyu millî ve umumiye göre tâyinine tesirler yapacağı şüphesizdir.
 
@@ -709,7 +707,7 @@ Ne fırkaların zayıflatılmasına ve ne de lâğvlara ve hattâ jandarmaya kal
 
 22 Haziran 335 de harbiye nazırı Şevket Turgut Paşaya ve erkânı harbiyei umumiye reisi Cevat Paşaya (Bir an evvel İstanbuldan kıymetli kumandan ve erkânıharpleri Anadoluya çıkarmalarını rica ettim.)
 
-İstanbul hükûmeti bilerek bilmeyerek lüzumundan fazla fenalık yapıyordu. Damat Ferit Paşanın 24 Temmuz 385 tarihli ajanstaki beyanatı hayretti. (6 hafta gaybubetim esnasında Anadoluda iğtişaş başlamış olduğunu hayretle gördüm) diyor. Derhal Sadrâzama ve harbiye nâzırına bu beyenatanı derhal tekzibini ve bu gibi beyanatın mütarekename mucibince işgale vesile olacağını 
+İstanbul hükûmeti bilerek bilmeyerek lüzumundan fazla fenalık yapıyordu. Damat Ferit Paşanın 24 Temmuz 385 tarihli ajanstaki beyanatı hayretti. (6 hafta gaybubetim esnasında Anadoluda iğtişaş başlamış olduğunu hayretle gördüm) diyor. Derhal Sadrâzama ve harbiye nâzırına bu beyenatanı derhal tekzibini ve bu gibi beyanatın mütarekename mucibince işgale vesile olacağını
 
 Fr. 6
 
@@ -749,7 +747,7 @@ Ermeniler Kafkasya dahilindeki İslâmlara her türlü mezalim ve fecayii yapmak
 
 KÂZIM KARABEKİR
 
-(İngiliz hey'eti Ermenilerin Sivasa kadar yürümelerini temin için elimizden silâhları almaya çalışıyordu. Bu onların vazife ve menfaatı olduğundan birşey denemez, tabii benim de vazifem ve millî menfaatim ordumuzu inhilâle uğratmamak ve silâhlarımızı azaltmamak idi 
+(İngiliz hey'eti Ermenilerin Sivasa kadar yürümelerini temin için elimizden silâhları almaya çalışıyordu. Bu onların vazife ve menfaatı olduğundan birşey denemez, tabii benim de vazifem ve millî menfaatim ordumuzu inhilâle uğratmamak ve silâhlarımızı azaltmamak idi
 
  bende bunu yapıyordum; fakat ortada bir İstanbul hükûmeti ve onun harbiye nezareti makamı vardı ki, bu şifremde (Elimizde kalan eslihaya malik olduğumuz müddetçe) diyerek bildirdiğime rağmen sonuna kadar, hattâ İstanbulun işgali olan 16 Mart 336'dan sonra dahi (Mütareke mucibince silâhları veriniz) emrini vermiş.
 
@@ -758,7 +756,7 @@ HARBİYE NEZARETİNE
 Erzurum
 28/8/335
 
-Erzurum İngiliz mümessili kaymakam muhaverede manda hakkında şu beyanatta bulundu[21] : «Paris kongresinde Amerika Türkiye ile Ermeni, Azarbeycan ve Gürcü mandasını kabul etmişti. Fakat son hâvadise nazaran galiba Amerika Ayanı bunu kabul etmemiş. Şu halde İngiliz mandası olacak demektir. Esasen Amerika, islâmları sevk ve idare edemez. Halbuki İngilizlerin bu baptaki tecrübesi büyük olduğu gibi tahtı idaresinde milyonla islâm var... dedi. Mandadan maksadın ne olduğunu sordum. Cevaben meselâ Kafkasyada büyük bir kumandanlığımız bulunur ayrıca da Azerbeycanda, Gürci, Ermeni cumhuriyetleri nezdinde birer kumandan ve erkânı harbiyesi bulunur. Tabii asayişin temini ve arzu edilen mevadın tatbiki için de bir miktar kuvvetimiz olur dedi ve misal olmak üzere Mısır, Irak, Hindistanda İngilterenin sırf insaniyet için çalıştığını ve asayişin idamesiyle oradaki akvamın refahına uğraştığını söyledi. Mandaya ait muhavere bu kadardır. Bendenize şimdiye kadar vaziyeti siyasiyemiz hakkında hiç malûmat verilmediğinden berveçhi ati bazı maruzatta bulunmayı vazifei namus ve hamiyet
+Erzurum İngiliz mümessili kaymakam muhaverede manda hakkında şu beyanatta bulundu[21] : «Paris kongresinde Amerika Türkiye ile Ermeni, Azarbeycan ve Gürcü mandasını kabul etmişti. Fakat son hâvadise nazaran galiba Amerika Ayanı bunu kabul etmemiş. Şu halde İngiliz mandası olacak demektir. Esasen Amerika, islâmları sevk ve idare edemez. Halbuki İngilizlerin bu baptaki tecrübesi büyük olduğu gibi tahtı idaresinde milyonla islâm var... dedi. Mandadan maksadın ne olduğunu sordum. Cevaben meselâ Kafkasyada büyük bir kumandanlığımız bulunur ayrıca da Azerbeycanda, Gürci, Ermeni cumhuriyetleri nezdinde birer kumandan ve erkânı harbiyesi bulunur. Tabii asayişin temini ve arzu edilen mevadın tatbiki için de bir miktar kuvvetimiz olur dedi ve misal olmak üzere Mısır, Irak, Hindistanda İngilterenin sırf insaniyet için çalıştığını ve asayişin idamesiyle oradaki akvamın refahına uğraştığını söyledi. Mandaya ait muhavere bu kadardır. Bendenize şimdiye kadar vaziyeti siyasiyemiz hakkında hiç malûmat verilmediğinden berveçhi ati bazı maruzatta bulunmayı vazifei namus ve hamiyet
 
  hamiyet bildim; Hükûmetimizin bahsedilen mandaların mahiyetinden heberi var mıdır, yoksa imhayı tedrici ile günün birinde her varlığımızın, namusu millî dahi dahil olduğu, ikmali infasi karşısında bisut çırpınarak veya zelilâne bir Mısır idaresi mi kabul olunacaktır. Her halde Mısırlıların, Hintlilerin asırlardanberi uyuşmuş ve sefahat ve mezelletle meşbu hunu urukunda bile hamiyetmendane ve bir gayreti dindarane görülürken muazzam bir tarihe ve esaret kabul etmez bir seciye ve ahlâka malik olan koca bir milleti bir tevekkül ve teslimiyet ile kendi elimizle zincirbent esaret etmemek için ahvalın pek basiretkâr ve azim ve metanetle karşılanması mütalâasında bulunduğumu arzeylerim.
 
@@ -776,9 +774,9 @@ Harbiye 30 Termuz 335
 
 Bizzat açılacaktır.
 
-Mustafa Kemal Paşa ile Rauf beyin mukarreratı hükûmete muhalif ef'al ve harekâtlarından dolayı hemen derdestleriyle Dersaadete izamları Babıâlice bittensip 
+Mustafa Kemal Paşa ile Rauf beyin mukarreratı hükûmete muhalif ef'al ve harekâtlarından dolayı hemen derdestleriyle Dersaadete izamları Babıâlice bittensip
 
-  memurine evamiri lâzıma verildiğinden kolorduca da ciddî muavenette bulunulması ve neticesinde malûmat itası rica olunur.
+ memurine evamiri lâzıma verildiğinden kolorduca da ciddî muavenette bulunulması ve neticesinde malûmat itası rica olunur.
 
 Harbiye Nazırı
 
@@ -791,17 +789,17 @@ HARBİYE NEZARETİNE
 Erzurum
 1 Ağustos 335
 
-C. 30 — 7 — 335 Merkez dairesi 2733 şifreye :
+C. 30 — 7 — 335 Merkez dairesi 2733 şifreye :
 
 Mustafa Kemal Paşa ile Rauf beyin mukarreratı hükûmete muhalif ef'al ve harekâtlarından dolayı derdestleriyle dersaadete izamları hakkında mahalli memurinine emir verildiği cihetle kolorduca ciddi muavenette bulunulması emir veriliyor. Hükûmetin mukarrerat ve siyaseti ne olduğunu bilmiyorsam da Erzurumda bulunan Mustafa Kemal Paşa ve Rauf beyin ef'al ve harekâtında vatan ve milletin maksat ve menafiine ve kavanini mevcudeye muhalif telâkki edilecek hiç bir hal ve harekâtı olmadığını görüyorum.
 
-Müşarünileyhler mülk ve milletin saadet ve selâmeti ile alâkadar her ferdi vatanperver gibi yaşamaktadırlar. Pontos hükümeti teşkili hülyasiyle Trabzon ve havalisine muhacir sıfatiyle akın akın müsellâh Rum çeteleri çıktığı ve Ermenilerin büyük Ermenistan hayalini besledikleri ve hudutlarımıza kadar her türlü fecaat ve şenaatı yapmakta ve Sıvasa diye feryatta devam eyledikleri ve ililâf mensubinin de bunlara hafi ve celi her türlü muavenet ve müzaherette bulundukları herkesçe malüm ve bu hal İstanbul gazetelerinin bile neşriyatiyle sabit olduğu halde hükûmetin mevcudiyetimiz aleyhine 
+Müşarünileyhler mülk ve milletin saadet ve selâmeti ile alâkadar her ferdi vatanperver gibi yaşamaktadırlar. Pontos hükümeti teşkili hülyasiyle Trabzon ve havalisine muhacir sıfatiyle akın akın müsellâh Rum çeteleri çıktığı ve Ermenilerin büyük Ermenistan hayalini besledikleri ve hudutlarımıza kadar her türlü fecaat ve şenaatı yapmakta ve Sıvasa diye feryatta devam eyledikleri ve ililâf mensubinin de bunlara hafi ve celi her türlü muavenet ve müzaherette bulundukları herkesçe malüm ve bu hal İstanbul gazetelerinin bile neşriyatiyle sabit olduğu halde hükûmetin mevcudiyetimiz aleyhine
 
  hazırlanan bu müthiş tehlikeden bihaber vaziyette kalarak millete hiç bir nefhayi ümit ve tahmin vermemesi ve bilâkis en münevver ve kıymettar zat ve kumandanların birer suret ve bahane ile millet arasından tecrit ve hapis ve tevkif edilmesi ve bir taraftan da esliha ve sairenin alınması bilhassa tehlikeyi pek yakın gören ve muhafazai namus ve hayat endişesiyle çırpınan bu mıntıka halkının da pek haklı olarak Ermeni ve Rumların İzmir gibi nagihani olarak buraları da işgal edeceği ve bütün müslümanların ayaklar altında çiğneneceği kanaatını hasıl ettirmiştir. Ve bundan dolayı millet kendi kuvvetine istinat ederek bu ihtisasatını Hükûmeti celileye ismaa ve bunun için her fedakârlığı yapmıya ve her ümitten mahrum bir halde namussuzca Ermeni ve Rumların süngüsü ve baltaları altında ölmekten ise namuskârane müdafaaya karar vermiş olduklarını evvelce arzetmiştim: Geçenlerde vukua gelen sürgü kolu ve kamaların sevkine mani olan ahval de böyle bir azim ve kararın neticesi olduğuna şüphe yoktur.[22]
 
-Üçüncü fırka kumandanıt Kaymakam Halit beyin mahfuzan sevkinin efkârı umumiye üzerinde pek fena tesirler yapacağını ve belki de fırkasının mümanaat göstermesini ve isyanını intaç edeceğini arzetmiş idim, Mustafa Kemal Paşa gibi memlekette namusiyle ve hidematı güzidei askeriye ve vatan pervanesiyle tanınmış ve bütün askerlerin de pek ziyade hürmeti mahsusasını kazanmış ve bahusus henüz yirmi gün evvel memleketin nısfına kumanda etmiş olan ve hal ve harekâtında menafii vatanıye ve milliyeye mugayir bir şey mahsus ve meşhut olmayan bir zatın tevkifine bir sebebi kanuni olamıyacağını (*) ve balâda arzettiğim ahval dolayısiyle halk ve ordu nazarında da iyi bir hareket olarak telâkki 
+Üçüncü fırka kumandanıt Kaymakam Halit beyin mahfuzan sevkinin efkârı umumiye üzerinde pek fena tesirler yapacağını ve belki de fırkasının mümanaat göstermesini ve isyanını intaç edeceğini arzetmiş idim, Mustafa Kemal Paşa gibi memlekette namusiyle ve hidematı güzidei askeriye ve vatan pervanesiyle tanınmış ve bütün askerlerin de pek ziyade hürmeti mahsusasını kazanmış ve bahusus henüz yirmi gün evvel memleketin nısfına kumanda etmiş olan ve hal ve harekâtında menafii vatanıye ve milliyeye mugayir bir şey mahsus ve meşhut olmayan bir zatın tevkifine bir sebebi kanuni olamıyacağını (*) ve balâda arzettiğim ahval dolayısiyle halk ve ordu nazarında da iyi bir hareket olarak telâkki
 
-  cihetle müşarünileyhin tevkifine ve kolorduca da bunun için muvenette bulunulmasına hal ve vaziyetin katiyen müsait olmadığını arzeylerim. Bahusus ki memleketi helâk ve inkiraz tehlikesinden kurtaracak yegâne çarenin tevekkül değil, ancak milletin hak ve ruhunu âleme arşı izhar ve teyit kanaatinde olan vilâyatı şarkiyede ve henüz Ermeni süngü ve baltalarının âlamı namus şikenanesini unutmuş bir tek insan ve bir tek hanüman bulunmayan bu muhitte böyle bir teşebbüsün icrası değil hattâ ihsası bile büyük fenalıklar intaç eder.
+ cihetle müşarünileyhin tevkifine ve kolorduca da bunun için muvenette bulunulmasına hal ve vaziyetin katiyen müsait olmadığını arzeylerim. Bahusus ki memleketi helâk ve inkiraz tehlikesinden kurtaracak yegâne çarenin tevekkül değil, ancak milletin hak ve ruhunu âleme arşı izhar ve teyit kanaatinde olan vilâyatı şarkiyede ve henüz Ermeni süngü ve baltalarının âlamı namus şikenanesini unutmuş bir tek insan ve bir tek hanüman bulunmayan bu muhitte böyle bir teşebbüsün icrası değil hattâ ihsası bile büyük fenalıklar intaç eder.
 
 Esasen günden güne daha bariz ve pek vâsi bir şekil almakta olan endişei millîyi tatmin edecek tedabiri sahiha ve vakifanenin ittihazı ve buna bilhassa zatı samileri gibi dindar ve pek namuskâr tanınmış bir recülü kıymettarın imâli nüfus ve irşat buyurması pek ulvî ve tarihî olur. Herhalde bura ahvalinin İstanbulda makûs telâkki edildiğini zannediyorum. Hükûmetin en sadık ve hürmetkâr bir cüz'i olduğuna katiyen şüphe caiz olmayan âcizleri Anadoluya Dersaadetten bu kadar yanlış ve hatalı nazarlarla bakılmamasını ve çünkü bu nazar netayicinin pek elîm ve nedametaver olacağı kamaatini namus addeder ve bugün âcizleri dahi şek ve meçhuliyet içerisinde bulunduğumdan siyaseti umumiyemizden ve hükümetin takip ettiği makasıt ve mukarrerattan haberdar edilmekliğimi istirham eylerim.
 
@@ -809,9 +807,9 @@ Esasen günden güne daha bariz ve pek vâsi bir şekil almakta olan endişei mi
 
 Kâzım Karabekir
 
-Erzurum kongresini Mustafa Kemal Paşa ve Rauf beyin topladığı zanniyle kongrenin dağıtılması ve 
+Erzurum kongresini Mustafa Kemal Paşa ve Rauf beyin topladığı zanniyle kongrenin dağıtılması ve
 
- Mustafa Kemal Paşa ve Rauf beyin tevkifinde israrla mahalli hükûmetlere emir veren hükümete şunu yazdım :
+ Mustafa Kemal Paşa ve Rauf beyin tevkifinde israrla mahalli hükûmetlere emir veren hükümete şunu yazdım :
 
 MAKAMI CELİLİ SADARETPENAHİYE
 
@@ -832,7 +830,7 @@ Burada hakikati hali tasvirle beraber meclisi meb'usan yerine meclisi millî ve 
 
  fevkalâde takdir ettiler. (Mazi hal ve istikbal bir çerçeve içinde) dediler.
 
-Benim bu yazdığıma karşılık İstanbuldan Ajans tebliği :
+Benim bu yazdığıma karşılık İstanbuldan Ajans tebliği :
 
 (Dahiliye Nezareti teşkilâtı milliye ve sair bu kabil harekâta nihayet verilmesi ve buna riayet etmeyenlerin derdestleri için ikinci defa vilâyata tebligatta bulunmuştur!)
 
@@ -844,9 +842,9 @@ Sivasta üçüncü kolordu kumandanı Salâhattin bey şunu yazıyordu: (Abdulla
 
 Damadı Sedat beye de paşanın gelmesinin hayırlı olmıyacağını yazdım.
 
-Trabzon mevkii kumandanlığına ve üçüncü fırka kumandanlığına da 11 Ağustos 335 de şu emri verdim :
+Trabzon mevkii kumandanlığına ve üçüncü fırka kumandanlığına da 11 Ağustos 335 de şu emri verdim :
 
-Abdullah Paşanın üçüncü ordu kumandanlığına tâyin olunduğu şayi oldu. Henüz emri resmisi gelmemekle beraber İzmire Ali Nadir paşanın tâyiniyle başlayan devret şeametten umum mütevahhiş olduğundan müşarünileyhin bu memuriyetini halk ve ordu bu havali için de aynı felâket telâkki ediyorlar ve hali galeyandadırlar. Bu galeyan Erzurumda açıktan açığa görülmektedir. Mütereddit ellerde ikinci bir İzmir olmağa istidadı olan 
+Abdullah Paşanın üçüncü ordu kumandanlığına tâyin olunduğu şayi oldu. Henüz emri resmisi gelmemekle beraber İzmire Ali Nadir paşanın tâyiniyle başlayan devret şeametten umum mütevahhiş olduğundan müşarünileyhin bu memuriyetini halk ve ordu bu havali için de aynı felâket telâkki ediyorlar ve hali galeyandadırlar. Bu galeyan Erzurumda açıktan açığa görülmektedir. Mütereddit ellerde ikinci bir İzmir olmağa istidadı olan
 
  Trabzonda da aynı efkâr ve cereyanın doğmuş olduğu şüphesizdir. Bunun için nezarete lâzımı gibi arzuhal ile müşarünileyhin ve bu kabil zevatın gönderilmemesini rica ettim. Maruzatımın vusulünden evvel Apdullah paşanın yola çıkması veya herhangi bir hisle gelmek teşebbüsünde bulunması da melhuzdur. Böyle bir halde ahaliden intihap olunacak bir heyet marifetiyle veya suveri münasebe ile vapurdan çıkmayarak avdet buyurmasının tebliği ve bu tebligat ve ikaza rağmen müşarünileyh gelmek isterse şahsına karşı hörmetkâr davranılmak ve hayatı tahtı emniyette olmak şartiyle Trabzon haricinde münasip bir mahalde ikamet ettirilmesi ve (Ardasa) yı bu tarafa geçmemesinin temini ve yapılan bu muamelenin bir hürmetsizlik telâkki edilmiyerek ordunun kıymettar ve pek emektar bir kumandanı olmak sıfatiyle kendilerinin siyaneti için olduğunun ifhamı ve iş'arı.
 
@@ -858,7 +856,7 @@ HARBİYE NEZARETİNE
 
 8.11.335
 
-Üçüncü ordu kumandanlığına Abdullah paşa hazretlerinin tâyin buyurulduğu hakkında henüz nezareti celilelerinden bir emir ve tebliğ vaki olmamışsa da pek ziyade şayanı dikkattir ki müşarünileyhin işbu memuriyete tâyin olunduğu şayiası efkârı umumiye üzerinde pek fena tesir yapmış ve bu âsar günden güne artmakta bulunmuştur. İzmir hâdisei meşumesinden evvel Ali Nadir Paşanın İzmir ve havalisi kumandanlığına tâyini ve o feci safhada paşanın uğradığı avakibi pek hassas bir surette takip eyliyen ordu mensubini ile ahali ayni zümrei ricalden madut ve evvelce de dördüncü ordu kumandanlığında iyi bir şöhret bırakmamış olan Abdullah paşa 
+Üçüncü ordu kumandanlığına Abdullah paşa hazretlerinin tâyin buyurulduğu hakkında henüz nezareti celilelerinden bir emir ve tebliğ vaki olmamışsa da pek ziyade şayanı dikkattir ki müşarünileyhin işbu memuriyete tâyin olunduğu şayiası efkârı umumiye üzerinde pek fena tesir yapmış ve bu âsar günden güne artmakta bulunmuştur. İzmir hâdisei meşumesinden evvel Ali Nadir Paşanın İzmir ve havalisi kumandanlığına tâyini ve o feci safhada paşanın uğradığı avakibi pek hassas bir surette takip eyliyen ordu mensubini ile ahali ayni zümrei ricalden madut ve evvelce de dördüncü ordu kumandanlığında iyi bir şöhret bırakmamış olan Abdullah paşa
 
  hazretlerini de bu havalinin Ermenistana kaptırılmasında bir mukaddimei zaaf ve şeamet ad ve telâkki etmektedir.
 
@@ -868,7 +866,7 @@ Binaenaleyh artık tamamiyle tehlikei hayat ve namus karşısında pek hat bir d
 
 Kâzım Karabekir
 
-Şifreli muhaberatın men'i hakkında 17 Ağustos 335 de aldığım Harbiye Nezaretinin açık telgrafla tamimi ve mukabil açık telgrafla emirlerim :
+Şifreli muhaberatın men'i hakkında 17 Ağustos 335 de aldığım Harbiye Nezaretinin açık telgrafla tamimi ve mukabil açık telgrafla emirlerim :
 
 (Yazdıklarımdan mütalâatım anlaşılacağından fazla tafsilâta lüzum yok.)
 
@@ -899,16 +897,16 @@ Vekili Miriliva
 
 Kâzım Karabekir
 
-Sivasta üçüncü, Ankarada yirminci, Diyarbekirde on üçüncü, Konyada on ikinci kolordu kumandanlarına ve Konyada ikinci ordu müfettişliğine ;
+Sivasta üçüncü, Ankarada yirminci, Diyarbekirde on üçüncü, Konyada on ikinci kolordu kumandanlarına ve Konyada ikinci ordu müfettişliğine ;
 
 Erzurum
 17.8.335
 
 Aceledir,
 
-Harbiye Nazırı Süleyman Şefik Paşa hazretlerinden bugünkü 17 Ağustos 335 de alınan 15 Ağustos 335 tarihli açık bir telgrafname üzerine müşarünileyhe takdim edilen cevabı aynen arzediyorum. Bu bapta itimat ve emniyeti tammeyi mucip bir neticei kat'iye alınacağında şüphe yoktur. Binaenaleyh devletin ve milletin harisi şan ve haysiyeti olan ordunun muhaberatı hiç bir vakit 
+Harbiye Nazırı Süleyman Şefik Paşa hazretlerinden bugünkü 17 Ağustos 335 de alınan 15 Ağustos 335 tarihli açık bir telgrafname üzerine müşarünileyhe takdim edilen cevabı aynen arzediyorum. Bu bapta itimat ve emniyeti tammeyi mucip bir neticei kat'iye alınacağında şüphe yoktur. Binaenaleyh devletin ve milletin harisi şan ve haysiyeti olan ordunun muhaberatı hiç bir vakit
 
-  hesap ve menfaatına olarak sittarei vekar ve mahremiyetten çıkamıyacağı cihetle kolordu ve fırka merakizindeki telgrafhanelere bir zabit ikamesiyle büyük küçük makamatı askeriye muhaberatın ve bilhassa Ermenistan hudutlarında ve ecanibin temasında olan mahrem muhaberatın kemakân emniyeti cereyanı matluptur. Telgraf sirkati veyahut şifre açılması gibi ahvale karşı gayet hassas ve müteyakkız ve telgraf müdürleriyle bu bapta sıkı temasta bulunulması lâzımdır. Bu gibi haller namuskâr ve vatanperver olan telgraf memurlarımızdan esasen gayrı muntazır olmamakla beraber bu noktai nazarda herhangi bir emirle yapılacak en küçük bir suiistimal ihaneti vataniye telâkki olunacağından mütecasirlerinin derhal divanı harplere tevdiini rica ederiz.
+ hesap ve menfaatına olarak sittarei vekar ve mahremiyetten çıkamıyacağı cihetle kolordu ve fırka merakizindeki telgrafhanelere bir zabit ikamesiyle büyük küçük makamatı askeriye muhaberatın ve bilhassa Ermenistan hudutlarında ve ecanibin temasında olan mahrem muhaberatın kemakân emniyeti cereyanı matluptur. Telgraf sirkati veyahut şifre açılması gibi ahvale karşı gayet hassas ve müteyakkız ve telgraf müdürleriyle bu bapta sıkı temasta bulunulması lâzımdır. Bu gibi haller namuskâr ve vatanperver olan telgraf memurlarımızdan esasen gayrı muntazır olmamakla beraber bu noktai nazarda herhangi bir emirle yapılacak en küçük bir suiistimal ihaneti vataniye telâkki olunacağından mütecasirlerinin derhal divanı harplere tevdiini rica ederiz.
 
 Bu telgrafın saati vusulü ve hükmünün icra edildiğ iş'ar buyurulacaktır. Keyfiyet kolordulara ve berayı malûmat mücavir müfettişlik ve mücavir kolordulara arzedilmiştir.
 
@@ -934,9 +932,9 @@ Aceledir,
 2 — Hudutlarımıza kadar her gün Ermeni baltalariyle feci suretlerde kanları akan Kafkas ahali-i islâmiyesinin alâmından ve müstahzar Ermeni istilâsından her gün bir suretle raşedar olan şarkî Anadolu vilâyatını ve vatanı umuminin babı selâmetini tutan bir ordunun mafevk ve madun bilcümle kumanda makamlarının tâ hudutlara varıncaya kadar şifre muhaberatından menedilmesi ancak Ermenistan ve mevcudiyetimize düşman olanların menfaatına kaydedilebilir ve ancak meşrutiyetini, istiklâl ve haysiyetini kaybeden ve ecnebi milletlerin ayakları altında sürünen bir milletin teşkilâtından sır ve mahremiyet denen akıde-i namus ve selâmet nezedilebilir. Binaenaleyh zatı samileri nezarete henüz üç gün evvel teşrif ettikleri cihetle erkânı harbiyei umumiyede günü gününe mahfuz olan kanlı Ermeni vakayiinin icraat ve istihzarat dosyalarına muttali olmaksızın yazılmış olan bu emrin derhal tamim suretiyle geri alınarak ordunun ve milletin tarihi ve muktezayı necabeti olan haysiyetinin idamesi ve orduyu lisan ve harekete getirmemek hususunda mazbut olan adabı riayetin muhafazası.
 
 3 — Seferber düşman karşısında esrarı askeriyeyi faşetmek kanun nazarında idam cezasını müstelzem iken zatı samileri esrarı askeriyeyi faş emrini veriyorsunuz. Bina
-enaleyh cihanın bütün namuskâr milletleriyle ordularında akidei sır ve namus olan mahrem muhaberat kemakârı bizde dahi mecrayı tabiisinde tutulacağı cihetle ona göre kolordulara ve alâkadarana tebliğ ve bunun hüsnü 
+enaleyh cihanın bütün namuskâr milletleriyle ordularında akidei sır ve namus olan mahrem muhaberat kemakârı bizde dahi mecrayı tabiisinde tutulacağı cihetle ona göre kolordulara ve alâkadarana tebliğ ve bunun hüsnü
 
-  temini kat'iyen emir ve talep edilmiştir. Bunun haricinde hareket edecek büyük ve küçük memurlar hakkında esrarı devlet ve milleti faş ve ihlâl edercesine takibat yapılacaktır.
+ temini kat'iyen emir ve talep edilmiştir. Bunun haricinde hareket edecek büyük ve küçük memurlar hakkında esrarı devlet ve milleti faş ve ihlâl edercesine takibat yapılacaktır.
 
 4 — Makamı nezareti celileye dokuz ayda onbir nazır geldiği halde hiçbirisi siyaset ve mülâhazatı hükümet hakkında büyük kumanda makamlarına olsun itminan bahş bir tek kelime bile söylemiyerek daima meçhul ve müphem ve endişenâk vaziyetleri ihdas ve idame etmelerine karşı büyük bir emniyetsizlik tevlit etmiş olan bu hale de sureti kat'iyede nihayet verilmesi ve tedabiri gayri meşruaya tevessül etmekten ise vatan ve milletin halâs ve selâmeti hakkında bugün neler düşünülmekte olduğunun izah buyurulmasını arzeylerim.
 
@@ -962,7 +960,7 @@ HARBİYE NEZARETİNE
 
 Erzurum, 17.8.335
 
-Yirminci kolordu kumandanı Ali Fuat Paşanın azlile vekâletine Ankaradaki Ahmet Hulusi Paşanın tâyini hakkındaki 28 Ağustos 335 tarihli telgrafnamei samilerini aldım. Daima hakikate istinat etmek mucibi selâmet olduğundan bu baptaki kanaati acizanemi arzı müsaraat eylerim :
+Yirminci kolordu kumandanı Ali Fuat Paşanın azlile vekâletine Ankaradaki Ahmet Hulusi Paşanın tâyini hakkındaki 28 Ağustos 335 tarihli telgrafnamei samilerini aldım. Daima hakikate istinat etmek mucibi selâmet olduğundan bu baptaki kanaati acizanemi arzı müsaraat eylerim :
 
 1 — Mütarekedenberi sık sık tebeddül eden hükûmet ve nazırlarımız hiçbir vakit de bu yolda kumanda makamlarını devletin dahili ve harici siyasetinden ve takibi lâzım gelen hattı hareketten haberdar etmemiş ve binaenaleyh alâmı mütevaliye içinde kumandanları daima meçhul ve bittabi re'sen temasta bulunduğunu milletin içtihat ve kanaatlerine merbut bırakmıştır.
 
@@ -976,7 +974,7 @@ Yirminci kolordu kumandanı Ali Fuat Paşanın azlile vekâletine Ankaradaki Ahm
 
 5 — Bir müddettenberi hafiyyen başlıyan memleketin inkısamı ve İngiliz Amerika mandaterlikleri bu son zamanlarda artık aleni propaganda derecesine ve matbuatın münakaşa sütunlarına geçmiştir. Bütün bunların hülâsaten tetkikatı güya Hükûmet İngiliz mandasını terviç ediyor. İngiliz mandoterliği Saltanat ve Hilâfeti bir Hidiv derecesine indirmek ve bugün zaten tamamiyle işal altına alınmış bazı aksamı vatan ecnebi devletlerin ayrı ayrı mandaterliğe terketmek imiş, millet ise hiçbir vakit istilâ ve tahakküm politikası takip etmiyen ve vahdet ve istiklâli milliye riayetkâr olacağını ima eyleyen Amerika mandasını istiyormuş! İşte pek şayanı teessür ve dikkattir ki bütün mes'ul makamlardaki zevat bu âna kadar hiçbir veçhile hükümetin noktai nazarını işitmemiş ve asla tenvir edilmemiştir.
 
-6 — Balâdaki bütün maruzatımın hülâsası hükûmet ile milletin ayrı ayrı yolardan gittiği ve şimdiye kadar daima meçhul ve muzlim bırakılan ordu için de âmâli milliye cereyanlarına muzahir kalmak mecburiyeti hasıl olduğu ve bundan mâda ordu ile hükûmet ve millet ile hükûmet arasında gittikçe artan bir suitefehhüm ile bürudet husule gelmekte olduğu anlaşılıyor. Binaenaleyh kemali hürmet ve mütevaatla arz ve teklifi âcizanem şunlardır :
+6 — Balâdaki bütün maruzatımın hülâsası hükûmet ile milletin ayrı ayrı yolardan gittiği ve şimdiye kadar daima meçhul ve muzlim bırakılan ordu için de âmâli milliye cereyanlarına muzahir kalmak mecburiyeti hasıl olduğu ve bundan mâda ordu ile hükûmet ve millet ile hükûmet arasında gittikçe artan bir suitefehhüm ile bürudet husule gelmekte olduğu anlaşılıyor. Binaenaleyh kemali hürmet ve mütevaatla arz ve teklifi âcizanem şunlardır :
 
 A — Hükûmeti merkeziyemizi teşkil eden zevatı kiram dinî, vatanî ve millî bir azmi ruh ile bu mütehalif ve neticesi pek tehlikeli olacak vicdanî bir surette tahlil ile hatalı ve yanlış yolları tefrik etmek ve büyük makamlardaki kumandanları ayni amali salime tahtında ikaz ve vatan ve milletin noktai selâmeti etrafında celp ve tevhit etmek.
 
@@ -998,7 +996,7 @@ ERZURUM KONGRESİNİN MESAİSİ
 
  bilâkis serveti ve insanları hariç diyarlarda kıyasıya harcanmış olduğundan elimizde fakir ve harabezar bir Anadolu kalmıştı. Şimdi uğraşacağımız kalan bu bedbaht yurdumuzun istiklâl ve hürriyetinin bizi saran demir pençelerden kurtarılması idi.
 
-Benim Erzurum kongresi için düşündüğüm esaslar şunlardı :
+Benim Erzurum kongresi için düşündüğüm esaslar şunlardı :
 
 1 — Düveli itilâfiyece mütarekenin imza olunduğu 30 Teşrinievvel 334 tarihindeki hududumuz dahilinde kalan ve harsî ve medenî ve ırkî ve hattâ dinî milletimizin yurdu olan topraklardaki istiklâlimizin bilâ kaydü şart tanınması.
 
@@ -1008,13 +1006,13 @@ Benim Erzurum kongresi için düşündüğüm esaslar şunlardı :
 
 4 — İşgal altında bulunduklarından veyahut kendilerince kabili hazım sulh esaslarına göre şark vilâyetlerinden kâmilen veya kısmen feragat acılığına tahammül ederek garp vilâyatı halkının sulhu kabulleri halinde şark vilâyetleri halkiyle misakı millî hududunu temin edinceye kadar gene mücadeleye devam etmek.
 
-Kongre esasatına konulması istenilen diğer iki mühim fikir de vardı :
+Kongre esasatına konulması istenilen diğer iki mühim fikir de vardı :
 
 1 — Vatanımız istiklâlini temin etse dahi iktisaden pek vahim bir vaziyette bulunduğundan memleketimize karşı istilâ emeli beslemeyen bir devletin fennî, sınaî, iktisadi muavetenini memnuniyetle karşılayacağımızın ilânı.
 
-2 — Misakımilli hududunu doğrudan doğruya telâffuzdan çekinilerek Osmanlı vatanının temamiyeti suretiyle Hilâfet ve Saltanatın da masuniyetinden dahi bahsetmek. Ve bu seretle padişahlık kuvvetini daha 
+2 — Misakımilli hududunu doğrudan doğruya telâffuzdan çekinilerek Osmanlı vatanının temamiyeti suretiyle Hilâfet ve Saltanatın da masuniyetinden dahi bahsetmek. Ve bu seretle padişahlık kuvvetini daha
 
-  ürkütmemek ve siyaseten doğrudan doğruya aksam-ı vatanı terketmiş gibi görünmemek.
+ ürkütmemek ve siyaseten doğrudan doğruya aksam-ı vatanı terketmiş gibi görünmemek.
 
 23 Temmuz 335 de başlayıp 14 gün devam eden kongre mesaisi her akşam kongrede dahil bulunan Mustafa Kemal Paşa ve Rauf Bey tarafından izah olunarak aramızda münakaşa tesbit olunmakta idi.
 
@@ -1022,7 +1020,7 @@ Kongre esasatına konulması istenilen diğer iki mühim fikir de vardı :
 
 Fikrimce millet servetini son derece tasarruf ederek ve her türlü israftan kaçınarak ve her mevcudu hüsnü muhafaza ile iyi çalıştırarak yani muktesit ve fili bir millet haline girerek refaha kavuşabilir ve zamanla zengin dahi olabilirdi. Fakat her ne suretle olursa olsun istiklâlini kaybeden bir milletin benliğini ve mevcudiyetini de kaybedeceği muhakkak idi. Almanlar gibi muazzam bir millet ve hattâ bizden ayrılan müteaddit ufak milletler bile vaktiyle bizim kadar fakir iken bugün servet ve refah içinde yaşamaktadırlar.
 
-Ben bu fikrimi ileri sürerek Amerika mandası muhaberesinin artık neticelendirilmesini bildirdim. Bunun üzerine ;
+Ben bu fikrimi ileri sürerek Amerika mandası muhaberesinin artık neticelendirilmesini bildirdim. Bunun üzerine ;
 
 23.8.335 de M. Kemal Paşa hazretleri 20 inci kolordu
 
@@ -1032,15 +1030,15 @@ Erzurum kongresi beyannamesi berveçhi âtidir.
 
 (Ayrıca teşkilâtı dahiliyesi için de bir nizamnamesi mevcuttur ki, bu maddelerin nasıl temin olunacağı hakkında izahatı havidir.)
 
-  Şarkî Anadolu M. H. Cemiyeti 
+ Şarkî Anadolu M. H. Cemiyeti
 
 ERZURUM KONGRESİ BEYANNAMESİDİR
 
 Erzurum 7 Ağustos 335
 
-Mütarekenin akdini müteakip gittikçe artan ahdi şikenane muamelât ve İzmir, Antalya, Adana ve havalisi gibi aksamı mühimmei memalikimizin filen işgali ve Aydın vilâyetinde ika edilen tahammülsüz Yunan fecayii ve Ermenilerin Kafkasya dahilinde hudutlarımıza kadar dayanan katliâm ve imhayı islâm siyasetiyle istilâ hazırlıkları ve Karadeniz sahilinde Pontos hayalini tahakkuk ettirmek gayesiyle hazırlıklar yapılması ve sırf bu maksatla Rusya sahillerinden akın akın muhacir namı 
+Mütarekenin akdini müteakip gittikçe artan ahdi şikenane muamelât ve İzmir, Antalya, Adana ve havalisi gibi aksamı mühimmei memalikimizin filen işgali ve Aydın vilâyetinde ika edilen tahammülsüz Yunan fecayii ve Ermenilerin Kafkasya dahilinde hudutlarımıza kadar dayanan katliâm ve imhayı islâm siyasetiyle istilâ hazırlıkları ve Karadeniz sahilinde Pontos hayalini tahakkuk ettirmek gayesiyle hazırlıklar yapılması ve sırf bu maksatla Rusya sahillerinden akın akın muhacir namı
 
- altında gelen yabancı Rumların bu meyanda da müsellâh eşkiya çetelerinin sevk ve celp edilmesi gibi hadisat karşısında mukaddes vatanın inkisam ve inhilâl tehlikesini gören miletimiz, hiç bir iradei milliyeye istinat etmeyen hükûmeti merkeziyemizin bu âlâm ve fecayia çareaz olamıyacağına emsali meş'umesiyle kani ve birçok müessirat tahtında ihtimal ki daha elîm ve gayri kabili hazım ve kabul mukarrerata da serfüru edeceğinden tamamiyle endişenâk bulunuyor. Binaenaleyh kendini en yakın ve en hunin tehlikeler karşısında gören şarki Anadolu vilâyatının mukaddesatını bizzat muhafaza gayesiyle her taraftan vicdanı milliden doğmuş cemiyetlerin iştirakiyle ahiren mun'akit olan Erzurum kongresi 7 Ağustos sene 335 tarihinde mesaisine hitam vererek bilutfihi tealâ berveçhiati mukarreratı ittihaz etti :
+ altında gelen yabancı Rumların bu meyanda da müsellâh eşkiya çetelerinin sevk ve celp edilmesi gibi hadisat karşısında mukaddes vatanın inkisam ve inhilâl tehlikesini gören miletimiz, hiç bir iradei milliyeye istinat etmeyen hükûmeti merkeziyemizin bu âlâm ve fecayia çareaz olamıyacağına emsali meş'umesiyle kani ve birçok müessirat tahtında ihtimal ki daha elîm ve gayri kabili hazım ve kabul mukarrerata da serfüru edeceğinden tamamiyle endişenâk bulunuyor. Binaenaleyh kendini en yakın ve en hunin tehlikeler karşısında gören şarki Anadolu vilâyatının mukaddesatını bizzat muhafaza gayesiyle her taraftan vicdanı milliden doğmuş cemiyetlerin iştirakiyle ahiren mun'akit olan Erzurum kongresi 7 Ağustos sene 335 tarihinde mesaisine hitam vererek bilutfihi tealâ berveçhiati mukarreratı ittihaz etti :
 
 1 — Trabzon vilâyeti ve Canik sancağiyle vilâyatı şarkiye namını taşıyan Erzurum, Sivas, Diyarıbekir, Mamuretülâziz, Van, Bitlis vilâyatı ve bu saha dahilindeki ekseriyei müstakille hiçbir sebep ve bahane ile yekdiğerinden ve camiai Osmaniyeden ayrılmak imkânı tasavvur edilmeyen bir küldür.
 
@@ -1058,7 +1056,7 @@ Saadet ve felâkette iştiraki tamını kabul ve mukadderatı hakkında aynı ma
 
 7 — Milletimizin insanî, asrî gayeleri tebcil ve fennî, sınaî ve iktisadî hal ve ihtiyacımızı takdir eder. Binaenaleyh devlet ve milletimizin dahili ve harici istiklâli ve vatanımızın tamamisi mahfuz kalmak şartiyle altıncı maddede musarrah hudut dahilinde milliyet esaslarına riayetkâr ve memleketimize karşı istilâ emeli beslemiyen her hangi devletin fennî sınaî iktisadî muavenetini memnuniyetle karşılarız ve bu şeraiti âdile ve insaniyeyi muhtevi bir sulhun da acilen takarrürü selâmeti beşer ve sükûnu âlem namına ahassı âmali milliyemizdir.
 
-8 — Milletlerin kendi mukadderatını bizzat tâyin ettiği bu tarihi devirde hükûmeti merkeziyemizin de iradei milliyeye tâbi olması zaruridir. Çünkü : İradei milliyeye gayri müstenit herhangi bir heyeti hükûmetin indi ve şahsî mukarreratı milletçe muta olmadıktan başka haricen de muteber olmadığı ve olamıyacağı şimdiye kadar
+8 — Milletlerin kendi mukadderatını bizzat tâyin ettiği bu tarihi devirde hükûmeti merkeziyemizin de iradei milliyeye tâbi olması zaruridir. Çünkü : İradei milliyeye gayri müstenit herhangi bir heyeti hükûmetin indi ve şahsî mukarreratı milletçe muta olmadıktan başka haricen de muteber olmadığı ve olamıyacağı şimdiye kadar
 
  mesbuk ef'al ve netayıç ile sabit olmuştur. Binaenaleyh milletin içinde bulunduğu hali zacret ve endişeden kurtulmak çarelerine bizzat tevessülüne hacet kalmadan hükûmeti merkeziyemizin meclisi milliyi hemen ve bilâ ifadei an toplaması ve bu suretle mukadderatı millet ve memleket hakkında ittihaz eyleyeceği bilcümle mukarreratı Meclisi millinin mürakabesine arzetmesi mecburîdir.
 
@@ -1070,9 +1068,9 @@ Kongre Heyeti
 
 Erzurum kongresi bir heyeti temsiliye yaptı ki âzaları meyanında ben de bulunuyordum. İcabında ilk (Millî hükûmet erkânı olacaktık.)
 
-Heyeti temsiliye âzları şunlardır : M. Kemal Paşa, Kâzım Karabekir Paşa, Rauf Bey, Bekir Sami Bey, Hoca Raif Efendi, İzzet Bey, Servet Bey, Şeyh Fevzi Efendi, Sadullah Efendi, Hacı Musa Bey.
+Heyeti temsiliye âzları şunlardır : M. Kemal Paşa, Kâzım Karabekir Paşa, Rauf Bey, Bekir Sami Bey, Hoca Raif Efendi, İzzet Bey, Servet Bey, Şeyh Fevzi Efendi, Sadullah Efendi, Hacı Musa Bey.
 
-Benim Heyeti temsiliye âzası olduğuma ait bana yapılan tebligat aynen âtidedir :
+Benim Heyeti temsiliye âzası olduğuma ait bana yapılan tebligat aynen âtidedir :
 
 ERZURUM ÜÇÜNCÜ ORDU MÜFETTİŞ VEKİLİ
 
@@ -1086,9 +1084,9 @@ Zatı sâmileri Şarki Anadolu Müdafaai Hukuk Cemiyetinin derdesti tabı ve tak
 
 9 Ağustos 1335
 
-Heyeti temsiliye âzasından AzadanAzadan 
+Heyeti temsiliye âzasından AzadanAzadan
 
-M. KemalRaif 
+M. KemalRaif
 
 âzadanâzadanâzadan
 
@@ -1118,9 +1116,9 @@ SİVAS KONGRESİ MUKARRERATI
 
 Bütün milletçe malûm olan mehaliki hariciye ve dahiliyenin tevlit etmiş olduğu intibahı milliden doğan kongremiz mukarreratı atiyeyi ittihaz etmiştir.
 
-1 — Devleti Aliyei Osmaniye ile Düveli itlâfiye arasında mün'akit mütarekenamenin imza olunduğu 30 Teşrinievvel 334 tarihindeki hududumuz dahilinde kalan ve her noktayı islâm ekseriyeti kahiresiyle meskün olan memaliki mezkurede yaşıyan bülcümle anasırı islâmiye yekdiğerine karşı hürmeti mütekabile ve fedakârlık 
+1 — Devleti Aliyei Osmaniye ile Düveli itlâfiye arasında mün'akit mütarekenamenin imza olunduğu 30 Teşrinievvel 334 tarihindeki hududumuz dahilinde kalan ve her noktayı islâm ekseriyeti kahiresiyle meskün olan memaliki mezkurede yaşıyan bülcümle anasırı islâmiye yekdiğerine karşı hürmeti mütekabile ve fedakârlık
 
-  meşhun ve hukuku iırkiye ve içtimaiyeleriyle muhitlerine tamamiyle riayetkâr öz kardeştirler.
+ meşhun ve hukuku iırkiye ve içtimaiyeleriyle muhitlerine tamamiyle riayetkâr öz kardeştirler.
 
 2 — Camiai Osmaniyenin necabeti ve istiklâli millimizin temini ve makamı muallayı hilâfet ve saltanatın masuniyeti için kuvayı milliyeyi amil ve iradei milliyeyi hâkim kılmak esası kat'îdir.
 
@@ -1132,9 +1130,9 @@ Bütün milletçe malûm olan mehaliki hariciye ve dahiliyenin tevlit etmiş old
 
 6 — Düveli İtilâfiye mütakerenamenin imza olunduğu 30 Teşrinievvel 334 tarihindeki hududumuz dahilinde kalıp âzim ekseriyeti İslâmiye ile meskün olan ve harsi ve medeni faikiyeti Müslümanlara ait bulunan vahdeti mülkiyemizin taksimi nazariyesinden bilkülliye feragatla bu topraklar üzerindeki hukuku tarihiye, ırkıye, diniye ve coğrafiyemize riayet edilmesine ve buna mugayir teşebbüsatın iptaline ve bu suretle hak ve adle müstenit olmayan bir karar ittihaz olunmasına itiraz ederiz.
 
-7 — Milletimiz insanî, asrî gayeleri tebcil ve sınaî ve iktisadî hal ve ihtiyacımızı takdir eder. Binaenaleyh devlet ve milletimizin dahili ve harici istiklâlini ve 
+7 — Milletimiz insanî, asrî gayeleri tebcil ve sınaî ve iktisadî hal ve ihtiyacımızı takdir eder. Binaenaleyh devlet ve milletimizin dahili ve harici istiklâlini ve
 
-  tamamiyeti mahfuz kalmak şartile altıncı maddede musarrah hudut dahilinde milliyet esaslarına riayetkâr ve memleketimize karşı istilâ emeli beslemiyen herhangi devletin fennî sınaî iktisadî muaveneti memnuniyetle karşılarız ve bu şeraiti adile ve insaniyeyi muhtevi bir sulhun de acilen tekarrürü selâmeti beşer ve sükünü âlem namına ahassi âmali milliyemizdir.
+ tamamiyeti mahfuz kalmak şartile altıncı maddede musarrah hudut dahilinde milliyet esaslarına riayetkâr ve memleketimize karşı istilâ emeli beslemiyen herhangi devletin fennî sınaî iktisadî muaveneti memnuniyetle karşılarız ve bu şeraiti adile ve insaniyeyi muhtevi bir sulhun de acilen tekarrürü selâmeti beşer ve sükünü âlem namına ahassi âmali milliyemizdir.
 
 8 — Milletlerin kendi mukadderatına bizzat tâyin ettiği bu tarihî devirde hükûmeti merkeziyemizin de iradei milliyeye tabi olması zarurîdir. Çünkü iradei milliyeye gayrı müstenit herhangi bir heyeti hükûmetin tahdidatı ve şahsi mukadderatı milletçe muta olmadıktan başka hariçte muteber olmadığı ve olamıyacağı şimdiye kadar mesbuk ef'al ve netayic ile sabit olmuştur. Binaenaleyh milletin içinde bulunduğu hali zacret ve endişeden kurtulmak çarelerine bizzat tevessüle hacet kalmadan hükûmeti merkeziyemizin meclisi milliyi hemen ve bilâ ifadan inşaallah toplanması ve bu suretle mukadderatı millet ve memleket hakkında ittihaz eyliyeceği bilcümle mukarreratı meclisi milliyenin mürakabesine arzetmesi mecburidir.
 
@@ -1142,7 +1140,7 @@ Bütün milletçe malûm olan mehaliki hariciye ve dahiliyenin tevlit etmiş old
 
 10 — Anadolu ve Rumeli müdafaai hukuk cemiyetinin 4 Eylül 335 tarihinde Sivas şehrinde in'ikat eden umumi kongresi tarafından maksadı mukaddesi takip ile teşkilâtı umumiyeyi idare için heyeti temsiliye intihap edilmiş ve köylerden vilâyet merkezlerine kadar bilcümle
 
- teşkilâtı milliye takviye ve tevhit olunmuştur. 
+ teşkilâtı milliye takviye ve tevhit olunmuştur.
 
 Umumî kongre heyeti
 
@@ -1154,7 +1152,7 @@ Bu fikirlerin gün geçtikçe inkişaf ettiği ve bir çok taraftar kazandıklar
 
 Gerçi bu kongrede altıncı maddeye aynen derç etmiş
 
- ise de birinci madde ile açık bir tezat göstermiştir. Bundan başka Erzurum kongreleri âzalarının da itirazın mucip olan diğer nokta vardı ki, o da şudur :
+ ise de birinci madde ile açık bir tezat göstermiştir. Bundan başka Erzurum kongreleri âzalarının da itirazın mucip olan diğer nokta vardı ki, o da şudur :
 
 Acaba Şark vilâyetlerinin veya herhangi bir kısmı ortada dönen şayialar veçhile düşmanlara terkolunur, fakat sair vatan kısımlarının istiklâlini müeyyet bir sulh muahedenamesi ortaya çıkarsa acaba taahhüt altına giren Sivas kongresi uzun harplerden yorulmuş olan halk ve orduya müstakil bir Türk devleti şekli ile teklif edilen bir sulhu reddettirebilecekler mi idi? Daha Erzurum kongresi esnalarında bazı kumandanlar bile bu gibi bir felâketi hazmedeceklerini söylemişlerdi. Bu gibi bir vaziyette ancak Erzurum kongresi mukarreratı veçhile icrai harekât mümkün olacaktı.
 
@@ -1174,7 +1172,7 @@ Zaten Sıvas Kongresine Amasya içtimaında karar verilmiş olduğundan, bizzaru
 
 Sivas kongresinde açıkça tesbite muvaffak olunamıyan (Misakı millî) yi halen vâkıf olan İstanbul meclisi meb'usanı teşhit etti. Mustafa Kemal Paşa hazretleri Misakı Millî hududunu Millet Meclisi açıldıktan sonra Ankarada kabul etmişlerdir.
 
-(Gazinin kitabı : Sahife 67: Malûmunuzdur ki Misakı Milliyi en nihayet Ankarada tesbit etmiştim.)
+(Gazinin kitabı : Sahife 67: Malûmunuzdur ki Misakı Milliyi en nihayet Ankarada tesbit etmiştim.)
 
 MİSAKI MİLLÎ
 
@@ -1200,11 +1198,11 @@ Tahakkuk edecek düyunatımızın şeraiti tesviyesi de bu esasata mugayir olmı
 
 28 Kânunusani 335
 
-Daha mukarreratı almadan evel 10 Eylûl sabahı erkenden makine başında M. Kemal Paşa hazretlerinin refakatlerindeki Yüzbaşı Osman Nuri efendi, yaverim Ferit beye şunu bildiriyor :
+Daha mukarreratı almadan evel 10 Eylûl sabahı erkenden makine başında M. Kemal Paşa hazretlerinin refakatlerindeki Yüzbaşı Osman Nuri efendi, yaverim Ferit beye şunu bildiriyor :
 
 (Kongre tarafından müntahap bir heyet mabeyinle muhabere etmek istiyor. İstanbul mabeyni vermedi. Mabeyin verilinceye kadar umum muhaberatın tatil edileceği kendilerine bildirildi ve buraca tatil edildi. İstanbul hâlâ ısrar ediyor. Oraca da İstanbul ile muhaberatın tatilini Paşa ve kolordu kumandanı münasip görüyorlar.)
 
-Yaverim bu tebliği garip bularak bu vaziyet hakkında malûmat istiyor. Şifre ile kolordulara yazıldığı cevabile beraber bazı malûmat da alıyor. Gelen şifre: 
+Yaverim bu tebliği garip bularak bu vaziyet hakkında malûmat istiyor. Şifre ile kolordulara yazıldığı cevabile beraber bazı malûmat da alıyor. Gelen şifre:
 
 5. K. KUMANDANLIĞINA
 
@@ -1220,13 +1218,13 @@ Kongrenin atebei mülükâneye olan maruzatına Dersaadet telgraf başmüdüriye
 
 Sivasta umum kongre heyeti,
 
-10 Eylûlde gelen bu şifreden hayretlere düştüm. Gerçi İstanbul hükûmeti mücrim idi ve ben yirmi adet cürmünü tesbit ile 6 Eylülde kongreye de bildirmiştim. Fakat muhabereyi kesmek gibi yanlış bir yoldan yürüneceği hiç hatırıma gelmemişti. Kongre ne yapıyor, hiçbir şey bildirmiyorlardı. Hususile «Amerika muzahereti hakkında Sivasta icabına tevessül olunacaktır,» cevabını Mustafa Kemal Paşayı mecbur edecek kadar vaktile Sivastan Amerika mandası hakkında mütalâalar da gelmişti. Bu hususta birçok tesirlerin yapıldığı da şüphesizdi. Bunun için şunu yazdım :
+10 Eylûlde gelen bu şifreden hayretlere düştüm. Gerçi İstanbul hükûmeti mücrim idi ve ben yirmi adet cürmünü tesbit ile 6 Eylülde kongreye de bildirmiştim. Fakat muhabereyi kesmek gibi yanlış bir yoldan yürüneceği hiç hatırıma gelmemişti. Kongre ne yapıyor, hiçbir şey bildirmiyorlardı. Hususile «Amerika muzahereti hakkında Sivasta icabına tevessül olunacaktır,» cevabını Mustafa Kemal Paşayı mecbur edecek kadar vaktile Sivastan Amerika mandası hakkında mütalâalar da gelmişti. Bu hususta birçok tesirlerin yapıldığı da şüphesizdi. Bunun için şunu yazdım :
 
 SİVAS 3. K. KUMANDANLIĞINA
 
 Erzurum 10 Eylûl 335
 
-Heyeti temsiliyeye :
+Heyeti temsiliyeye :
 
 Kongre heyeti muhteremesinin 9 Eylül 385 şifreli telgrafnamelerini bugün öğleden bir saat evvel aldım. Esbabı mucibe hakkında haberdar olmadığım cihetle dün gece nîsfilleylden sonra makine başında Osman Nuri efendinin kolordu yaverine olan beyanatı üzerine ihtiyaten birşey yapılmamış ve anı takip eyleyecek izahatına muntazır kalınmış idi. Bugün buraca da icabı ifa ve Trabzona lâzım gelen tebligat icra edildi. Bu münasebetle arzeylerim ki, Erzurum kongresinin her günkü müzakerat ve mukarreratını âdeta günü gününe takip etmek ve her
 
@@ -1235,19 +1233,19 @@ Kongre heyeti muhteremesinin 9 Eylül 385 şifreli telgrafnamelerini bugün öğ
 15. K. Kumandanı
 KÂZIM KARABEKİR
 
-Bugün İstanbulun 5 Eylûl ajansiyle Harbiye Nazırı Süleyman Şefik Paşanın 19 Ağustos tarihiyle bir tamimi geldi. Bunda benim vaziyeti umumiyemiz hakkında Harbiye Nezaretine yazdığım şifre esası tutularak bir takım mütalâalar var. Bunu Sadrıâzam Harbiye Nezaretine yazıyor, o da tamim ediyor. Bunu aynen yazıyorum, bunu ve bundan evvelki iki şifreyi ve bundan sonra gelecek benimle heyeti temsiliyedeki arkadaşlarımız arasındaki münakaşaların tekrar ve dikkatle okunması lâzımdır. Millet istiklâlini kurtarmak ve hürriyetini kaybetmemek için Şarkta ve merkezde ve İstanbulda ne gibi düşüncelerle vaziyeti kavrıyor ve çare buluyor, görülecektir. Bu kadar istifadeli mevzuu hiçbir milletin tarihi henüz kaydetmemiştir. Sadrıâzamın 3 Ağustosta Harbiye Nezaretine yazdığı tezkere :
+Bugün İstanbulun 5 Eylûl ajansiyle Harbiye Nazırı Süleyman Şefik Paşanın 19 Ağustos tarihiyle bir tamimi geldi. Bunda benim vaziyeti umumiyemiz hakkında Harbiye Nezaretine yazdığım şifre esası tutularak bir takım mütalâalar var. Bunu Sadrıâzam Harbiye Nezaretine yazıyor, o da tamim ediyor. Bunu aynen yazıyorum, bunu ve bundan evvelki iki şifreyi ve bundan sonra gelecek benimle heyeti temsiliyedeki arkadaşlarımız arasındaki münakaşaların tekrar ve dikkatle okunması lâzımdır. Millet istiklâlini kurtarmak ve hürriyetini kaybetmemek için Şarkta ve merkezde ve İstanbulda ne gibi düşüncelerle vaziyeti kavrıyor ve çare buluyor, görülecektir. Bu kadar istifadeli mevzuu hiçbir milletin tarihi henüz kaydetmemiştir. Sadrıâzamın 3 Ağustosta Harbiye Nezaretine yazdığı tezkere :
 
  Sadareti uzm mektûbi kalem bilâ No.
 
 Paris konferansından avdetimi müteakip makamı senaveriden vilâyata tamim yolunda vuku bulan vesayaya cevaben Üçüncü ordu müfettişliğinden mevrut telgrafname mütalâagüzarı senaveri oldu. Her tarafta asayiş berkemal olup yalnız (Aydın) vilâyetinde Yunan işgalinden mütevellit teşevvüşat berdevam bulunduğu ve vilâyatı sairede dahi mahiyetleri yankesicilikten ibaret İslâm çetelerinden başka intizamı ihlâl eden hiçbir vak'ai fevkalâde mevcut olmadığı kumandanı müşarünileyh tarafından iş'ar ediliyor. Teşkilâtı milliye namiyle çeteler tertip ve Aydın vilâyetinde Demirci efe ve Kuvayı milliye kumandanı Hacı Şükrü namı müstaariyle her tarafta ahaliyi silâh altına davet ve icabet etmiyen gençleri ve evlâtlarını göndermiyen ihtiyarları idam ve haneleri ihrak edileceğini ilân eden her tarafta müsellâh maiyeti ile halkın nukudunu gasbeyliyen eşhas ef'alinin üçüncü ordu müfettişliği tarafından yalnız şehirlerde vukua gelebilen yankesicilik mahiyetinde gösterilmesi idraki müşkül bir tevildir.
 
-Diğer taraftarı mesleki celili askeriden ihraç edilmiş bulunan Mustafa Kemal ve birkoç gün Bahriye Nezaretini işgal eden Rauf beyleri nAnadoluda vasi muhaberat ve mütemadi seyahati hafiye neticesinde ve cevamii şerifede tethişi ezhanı mucip tefevvuhattan sonra akibet liva bedesti isyan olarak ehalii Osmaniyeyi kongre namiyle cabeca içtimaa teşvik ve maali varestei tekrar olan beyannameler neşreylemesi ve «Şarki Anadolu vilâyetlerinin mevakii umumiyesinde bütün kaza ve liva ve vilâyet mümessillerinden mürekkep» içtima akdini meşru bir hal farzetmek için devlet lâfzının delâlet ettiği mefhumdan tegafül etmek lâzım gelir. Çete tertibi suretiyle Trablusgarp muharebesinin idamesi Balkan muharebesini tevlit ve dünkü tebamız olan akvamı sagirenin İstanbul kapılarına kakar vürudunu intaç etti ve bu suretle 
+Diğer taraftarı mesleki celili askeriden ihraç edilmiş bulunan Mustafa Kemal ve birkoç gün Bahriye Nezaretini işgal eden Rauf beyleri nAnadoluda vasi muhaberat ve mütemadi seyahati hafiye neticesinde ve cevamii şerifede tethişi ezhanı mucip tefevvuhattan sonra akibet liva bedesti isyan olarak ehalii Osmaniyeyi kongre namiyle cabeca içtimaa teşvik ve maali varestei tekrar olan beyannameler neşreylemesi ve «Şarki Anadolu vilâyetlerinin mevakii umumiyesinde bütün kaza ve liva ve vilâyet mümessillerinden mürekkep» içtima akdini meşru bir hal farzetmek için devlet lâfzının delâlet ettiği mefhumdan tegafül etmek lâzım gelir. Çete tertibi suretiyle Trablusgarp muharebesinin idamesi Balkan muharebesini tevlit ve dünkü tebamız olan akvamı sagirenin İstanbul kapılarına kakar vürudunu intaç etti ve bu suretle
 
-  esbabı tahassül ederek nihayet bütün âlemi beşeriyeti ve devleti Osmaniyeyi hali felâkete duçar eyledi. Devleti Osmaniyeyi on senedenberi maruz kıldıkları felâketlerden hâlâ kâmbin olamıyanlar şimdi Anadolu kıt'asına musallat olmağa başladılar. Ayni esbap ayni netayiç tevlit edeceğinden taşrada bulunan bilcümle memurin geçirdiğimiz şu zamanı nazik ve müşkülde hükûmeti seniyenin icraatını tes'ip ve bu sebeple menafii azimei vataniye ve hukuku mühimmei milliyeyi ihlâl edebilen ahvalden ittika eylemeleri lüzumu nezdi dekikane-i atufilerinde varestei izah olmakla muktezayı hale tevfikı hareket ve her tarafta hükmü kanuna riayet edilmesinin iktiza edenlere tebliği siyakında terkimi tezkerei senaveriye iptidar kılındı.3 Ağustos 3355 Zilkade 1337
+ esbabı tahassül ederek nihayet bütün âlemi beşeriyeti ve devleti Osmaniyeyi hali felâkete duçar eyledi. Devleti Osmaniyeyi on senedenberi maruz kıldıkları felâketlerden hâlâ kâmbin olamıyanlar şimdi Anadolu kıt'asına musallat olmağa başladılar. Ayni esbap ayni netayiç tevlit edeceğinden taşrada bulunan bilcümle memurin geçirdiğimiz şu zamanı nazik ve müşkülde hükûmeti seniyenin icraatını tes'ip ve bu sebeple menafii azimei vataniye ve hukuku mühimmei milliyeyi ihlâl edebilen ahvalden ittika eylemeleri lüzumu nezdi dekikane-i atufilerinde varestei izah olmakla muktezayı hale tevfikı hareket ve her tarafta hükmü kanuna riayet edilmesinin iktiza edenlere tebliği siyakında terkimi tezkerei senaveriye iptidar kılındı.3 Ağustos 3355 Zilkade 1337
 
 Sadrıâzam Damat Ferit
 
-{ {metin girintisi|1em|Harbiye nazırı Süleyman Şefik Paşa da bu tezkereyi şu haşiye ile tamim ederek bana göndermiş : (Mensubini askeriyenin bu gibi teşebbüsatı hattâ tasvipkâr bir vaziyet ile telâkkisinin faide yerine selâmeti memleket namına gayri kabili telâfi azim zararları müstelzim olacağı, istiklâl ve vaziyeti umumiyei memleketi bile nakabili tevekki hatalara ilka eyliyeceği geçirdiğimiz pek elim tecrübelerle sabittir.) Hayrete şayan cihet bu insanlarda milletin istiklâlini kurtaracaklarını zannediyorlar ve harekâtı milliyenin felâket olacağını orduya anlatmağa uğraşıyorlar. Bu günler tarihi ve cidden pek naziktir. Bu hususta fazla mütalâa yazmaktan ise muhaberatı iyi okumak daha hayırlıdır.
+{ {metin girintisi|1em|Harbiye nazırı Süleyman Şefik Paşa da bu tezkereyi şu haşiye ile tamim ederek bana göndermiş : (Mensubini askeriyenin bu gibi teşebbüsatı hattâ tasvipkâr bir vaziyet ile telâkkisinin faide yerine selâmeti memleket namına gayri kabili telâfi azim zararları müstelzim olacağı, istiklâl ve vaziyeti umumiyei memleketi bile nakabili tevekki hatalara ilka eyliyeceği geçirdiğimiz pek elim tecrübelerle sabittir.) Hayrete şayan cihet bu insanlarda milletin istiklâlini kurtaracaklarını zannediyorlar ve harekâtı milliyenin felâket olacağını orduya anlatmağa uğraşıyorlar. Bu günler tarihi ve cidden pek naziktir. Bu hususta fazla mütalâa yazmaktan ise muhaberatı iyi okumak daha hayırlıdır.
 
 Hakikat meydanda olduğundan hükümler kolay verilebilir. Heyeti temsiliyeden cevaba intizarla beraber Harbiye nezaretine atideki şifreyi yazdım ve kolordulara tamim ettim.
 
@@ -1257,7 +1255,7 @@ Erzurum, 19 Eylûl 335
 
 5 Eylûl 335 tarihli ajansta Sadrıâzam Paşa Hz. lerine
 
- atfedilen beyanat yine mucibi teessür münakaşata badi olduğu gibi vatan ve milletin el'an iç yüzünü bilmemek ve bu yüzden mütahassıl hatalı neşrü telâkkilerle hükûmeti merkeziye ile milletin arasını açık tutmak muhataralarını görüyorum. Bu ajans münasebetiyle tekrar arzeylerim ki Anadolu da Mustafa Kemal Paşa hareketi yoktur. Umum Anadoluda tamamiyle milletin vahdet ve müşarakâtından mütehassıl bir cereyanı millî vardır. Mustafa Kemal Paşa da o miletin sinesinde ancak bir ferttir. Mevcudiyetini hayat ve memat dalgasından kurtarmak istiyen bütün miletin bu harekâtını İttihat ve Terakki manevrası veyahut birkaç şahsın tecellüdü mahiyetinde göstermek kadar zalimane bir hareket olamaz. Böyle telâkki ve kanaatler tamamiyle devlet ve milletin hayatına bir suikasttir. Tamamiyle açık ve vicdani olarak söylemek lâzım gelir ki hükûmeti merkeziye milletin itimat ve emniyetini gittikçe daha ziyade kaybetmektedir. Umumî olan millî harekâtın mahiyeti askeriyesine gelince : Bunu dafaatla arzettiğim veçhile tekrar arz ve teyit eylerim ki en büyük kumandanlarından son neferine kadar zatı akdesi hazreti padişahiye kemali tazim ile merbut ve mütehassis olan orduyu hümayun millî cereyana pek ziyade kıymet ve ehemmiyet atfetmekte ve Âmili Meşruayi Millîyeden büyük bir ümidi necat beklemektedir. Binaenaleyh hükûmeti merkeziyenin tarih ve millet nazarında fevkalâde muhataralı olan vaziyeti her türlü caali ve sun'i tesirlerden âzâde bir hal ile ve serian millete itminanbahş bir surette tashih edilmelidir. Bugün Sivas umumî kongresinin zatı padişahiye olan maruzatına Dersaadette telgraf müdüriyeti umumiyesinin sureti katiyede mâni olduğu ve zatı akdesi hazreti padişahi ile milleti necibeleri arasında hail olmak gibi tarihin hiçbir vakit affedemiyeceği bir cürete karşı kongrenin bilâmani maruzatları için yol gelinceye kadar Anadolunun payitahtla olan muhaberatı da kararı millî ile inkıtaa uğramıştır. Âcizleri   müdüri umumisinin hükûmeti merkeziyemizin karar ve malümatı haricinde böyle bir harekete cür'etini kabul ve tasavvur ettiğim cihetle alâkadaranın derhal tecziyesiyle beraber vaziyetin lisanı hükûmetten takbihini ve milletin bilhassa milletin zatı akdesi hazreti padişahiye olan revabit ve tazimatı fevkalâdesine ve arzuyu meşruunu sevgili padişahımıza bilâvasıta arz ve iblâğa mümaneat olunmıyarak hükûmeti celilemizce millet ve ordu revabatının bilfiil kazanılmasını sureti mahsusada ve kemali hulüsu vatanperveri ile arzına müşareat eylerim. 
+ atfedilen beyanat yine mucibi teessür münakaşata badi olduğu gibi vatan ve milletin el'an iç yüzünü bilmemek ve bu yüzden mütahassıl hatalı neşrü telâkkilerle hükûmeti merkeziye ile milletin arasını açık tutmak muhataralarını görüyorum. Bu ajans münasebetiyle tekrar arzeylerim ki Anadolu da Mustafa Kemal Paşa hareketi yoktur. Umum Anadoluda tamamiyle milletin vahdet ve müşarakâtından mütehassıl bir cereyanı millî vardır. Mustafa Kemal Paşa da o miletin sinesinde ancak bir ferttir. Mevcudiyetini hayat ve memat dalgasından kurtarmak istiyen bütün miletin bu harekâtını İttihat ve Terakki manevrası veyahut birkaç şahsın tecellüdü mahiyetinde göstermek kadar zalimane bir hareket olamaz. Böyle telâkki ve kanaatler tamamiyle devlet ve milletin hayatına bir suikasttir. Tamamiyle açık ve vicdani olarak söylemek lâzım gelir ki hükûmeti merkeziye milletin itimat ve emniyetini gittikçe daha ziyade kaybetmektedir. Umumî olan millî harekâtın mahiyeti askeriyesine gelince : Bunu dafaatla arzettiğim veçhile tekrar arz ve teyit eylerim ki en büyük kumandanlarından son neferine kadar zatı akdesi hazreti padişahiye kemali tazim ile merbut ve mütehassis olan orduyu hümayun millî cereyana pek ziyade kıymet ve ehemmiyet atfetmekte ve Âmili Meşruayi Millîyeden büyük bir ümidi necat beklemektedir. Binaenaleyh hükûmeti merkeziyenin tarih ve millet nazarında fevkalâde muhataralı olan vaziyeti her türlü caali ve sun'i tesirlerden âzâde bir hal ile ve serian millete itminanbahş bir surette tashih edilmelidir. Bugün Sivas umumî kongresinin zatı padişahiye olan maruzatına Dersaadette telgraf müdüriyeti umumiyesinin sureti katiyede mâni olduğu ve zatı akdesi hazreti padişahi ile milleti necibeleri arasında hail olmak gibi tarihin hiçbir vakit affedemiyeceği bir cürete karşı kongrenin bilâmani maruzatları için yol gelinceye kadar Anadolunun payitahtla olan muhaberatı da kararı millî ile inkıtaa uğramıştır. Âcizleri müdüri umumisinin hükûmeti merkeziyemizin karar ve malümatı haricinde böyle bir harekete cür'etini kabul ve tasavvur ettiğim cihetle alâkadaranın derhal tecziyesiyle beraber vaziyetin lisanı hükûmetten takbihini ve milletin bilhassa milletin zatı akdesi hazreti padişahiye olan revabit ve tazimatı fevkalâdesine ve arzuyu meşruunu sevgili padişahımıza bilâvasıta arz ve iblâğa mümaneat olunmıyarak hükûmeti celilemizce millet ve ordu revabatının bilfiil kazanılmasını sureti mahsusada ve kemali hulüsu vatanperveri ile arzına müşareat eylerim.
 
 On beşinci Kolordu Kumandanı Miriliva
 
@@ -1283,11 +1281,11 @@ Müstakil Kürdistan teşkili propagandası yapmakta olan İngiliz binbaşısı 
 
 Derhal telgrafhaneye bir zabit koşturarak Harput ve Sivas telgraf memurlarında bu hususta mevcut malûmatı toplattığım gibi erkânıharbiye ve maiyet kumandanlarımla kendim de telgrafhaneye geldim. Vaziyet iki noktada mühimdi. (1) Bir kürtlük kıyamı (2) Heyeti temsiliyenin kimseye fikir sormadan -İstanbul ile muhaberayi kesmekte istical etmesi neticesi muhtelif merkezlerde fena bir akis yapmasıydı.
 
-İkinci meseleyi daha tehlikeli buluyordum; çünkü birinciye karşı tedbirler daha evvelden alınmış ve lüzumunu almak da kolaydı. Fakat kongrenin daha mukarreratını ittihaz etmeden evvel bilhassa İstanbul hükûmetine karşı alınması lâzım gelen herhangi bir tedbiri civar kolordularla ve bilhassa benimle ve Erzurum ve Trabzon gibi ilk millî teşkilâtı vücude getirmiş merkezlerle 
+İkinci meseleyi daha tehlikeli buluyordum; çünkü birinciye karşı tedbirler daha evvelden alınmış ve lüzumunu almak da kolaydı. Fakat kongrenin daha mukarreratını ittihaz etmeden evvel bilhassa İstanbul hükûmetine karşı alınması lâzım gelen herhangi bir tedbiri civar kolordularla ve bilhassa benimle ve Erzurum ve Trabzon gibi ilk millî teşkilâtı vücude getirmiş merkezlerle
 
-  etmeden ilân edivermesi ve bunun da irtibatı kesmek gibi en nazik bir iş olması Sivas kongresini altüst edebilirdi. Malatyadaki içtima daha ilk günündenberi Diyarbekirdeki kolordu şüpheli gördüğünden bana da bildirmiş ve ben de Vali Ali Galip beyi sıkıştırmakla beraber Mustafa Kemâl Paşanın nazarı dikkatini celbetmiştim. Bunun üzerine vilâyetin şifresiyle A. Galibe verilen emirler halledilerek cinayet meydana çıkarılmıştı. Buna karşı mücavir kolordularla mahallinde tenkil yapılmakla beraber İstanbula karşı alınması lâzım gelen tedbir alınmalıydı. Esasen gerek ve gerekse Diyarıbekir kolordusu Kürtlük meselesinde pek hassastık. Hattâ birkaç ay evvel Erkânıharbiye reisi Halit beyin teklifiyle kolordusunca (Siirt, Harput ve Diyaribekir) de açılan Kürt klüpleri kapattırılmıştı. Mister Novil namındaki kürtçülük cereyanını körükliyen İngiliz de kovalanmıştı. Bu adamı bu sefer Dahiliye Nezareti müsteşarı Keşfi imzasiyle resmi bir vesika alarak şark vilâyetlerinde mütareke ahkâmını tetkike gelmişti. Beraberinde kürtçülerden Cemil Paşa zade Ekrem, Bedirhanilerden Kâmuran, Ali ve Celâdet Ali namındaki adamların bulunması ve bunların amcası olan Malatya mutasarrıfı Bedirhanî Halil Rifatın yanında içtimaları ve Harput valisi Ali Galibin de geldiği günden beri Dersimde şurada burada dolaşması ve Malatyadaki süvari alayını eşkiya takibi hevesiyle dağıtması ve nihayet Malatya içtimaına gitmesi on üçüncü kolordu Erkânıharbiyesince gözden kaçırılmıyarak zamanında haber de veriliyor üzerlerine kuvvet sevki talebini de yine kolordu Erkânıharbiye reisi Halit bey infaz ediyor, fakat Mustafa Kemal Paşa hazretleri artık şahsi imzasiyle Istanbul ile ağır bir münakaşaya girişiyor ve iş sarpa sarıyor. Mustafa Kemal Paşa Hz. lerinin Dahiliye Nazırı Âdil beye atideki ağır bir telgrafı yazdığını ve İstanbul ile ağır münakaşalar olduğunu Sivas telgrafhanesi bildirdi :
+ etmeden ilân edivermesi ve bunun da irtibatı kesmek gibi en nazik bir iş olması Sivas kongresini altüst edebilirdi. Malatyadaki içtima daha ilk günündenberi Diyarbekirdeki kolordu şüpheli gördüğünden bana da bildirmiş ve ben de Vali Ali Galip beyi sıkıştırmakla beraber Mustafa Kemâl Paşanın nazarı dikkatini celbetmiştim. Bunun üzerine vilâyetin şifresiyle A. Galibe verilen emirler halledilerek cinayet meydana çıkarılmıştı. Buna karşı mücavir kolordularla mahallinde tenkil yapılmakla beraber İstanbula karşı alınması lâzım gelen tedbir alınmalıydı. Esasen gerek ve gerekse Diyarıbekir kolordusu Kürtlük meselesinde pek hassastık. Hattâ birkaç ay evvel Erkânıharbiye reisi Halit beyin teklifiyle kolordusunca (Siirt, Harput ve Diyaribekir) de açılan Kürt klüpleri kapattırılmıştı. Mister Novil namındaki kürtçülük cereyanını körükliyen İngiliz de kovalanmıştı. Bu adamı bu sefer Dahiliye Nezareti müsteşarı Keşfi imzasiyle resmi bir vesika alarak şark vilâyetlerinde mütareke ahkâmını tetkike gelmişti. Beraberinde kürtçülerden Cemil Paşa zade Ekrem, Bedirhanilerden Kâmuran, Ali ve Celâdet Ali namındaki adamların bulunması ve bunların amcası olan Malatya mutasarrıfı Bedirhanî Halil Rifatın yanında içtimaları ve Harput valisi Ali Galibin de geldiği günden beri Dersimde şurada burada dolaşması ve Malatyadaki süvari alayını eşkiya takibi hevesiyle dağıtması ve nihayet Malatya içtimaına gitmesi on üçüncü kolordu Erkânıharbiyesince gözden kaçırılmıyarak zamanında haber de veriliyor üzerlerine kuvvet sevki talebini de yine kolordu Erkânıharbiye reisi Halit bey infaz ediyor, fakat Mustafa Kemal Paşa hazretleri artık şahsi imzasiyle Istanbul ile ağır bir münakaşaya girişiyor ve iş sarpa sarıyor. Mustafa Kemal Paşa Hz. lerinin Dahiliye Nazırı Âdil beye atideki ağır bir telgrafı yazdığını ve İstanbul ile ağır münakaşalar olduğunu Sivas telgrafhanesi bildirdi :
 
-Milleti padişahına maruzatta bulunmaktan 
+Milleti padişahına maruzatta bulunmaktan
 
  menediyorsunuz. Alçaklar, caniler, hainler! Düşmanlarla millet aleyhinde tertibat-ı hainanede bulunuyorsunuz. Milletin kudret ve ordusunu takdirden âciz olduğunuza şüphe etmiyorum. Fakat vatan ve millete karşı hainâne ve mezbuhane harekette bulunacağınıza inanmak istemiyorum. Aklınızı başınıza toplayın! Galip bey ve hempaları gibi cühelânın ahmakça olan mevhum vaitlerine kapılarak ve Mister Novil gibi milletimiz ve vatanımız için muzır olan ecnebilere vicdanınızı satarak irtikâp ettiğiniz denaetlerin milletçe tetbik olunacak mesuliyetini nazarı dikkatte tutunuz! Gönderdiğiniz eşhas ile merkumun akibeti öğrendiğiniz zaman kendi âkıbetinizle mukayeseyi de unutmayınız! Mustafa Kemal
 
@@ -1303,13 +1301,13 @@ Millî riyaseti idare edecek olan Paşa Hz. lerinin imzalarını bu kabil sözle
 
 4 — Erzurum halkına da Elâziz ve Malatya halkına ve Padişaha müessir telgraflar yazdırttım.
 
-5 — Harput ahzıasker reisi Miralay Vehbi beyle görüştüm. Ali Galibin Kâhta istikametinde Erguvan nahiyesinde bulunduklarını ve orada kuvvet cemetmekte oldukları istihbar edildiğini Malatya ile Harput arasındaki her üç muhabere hattının kırıldığından fazla malûmat alamadıklarını, Elâzizde sükünet bulunduğunu öğrendim kendilerine şunu yazdım :
+5 — Harput ahzıasker reisi Miralay Vehbi beyle görüştüm. Ali Galibin Kâhta istikametinde Erguvan nahiyesinde bulunduklarını ve orada kuvvet cemetmekte oldukları istihbar edildiğini Malatya ile Harput arasındaki her üç muhabere hattının kırıldığından fazla malûmat alamadıklarını, Elâzizde sükünet bulunduğunu öğrendim kendilerine şunu yazdım :
 
 (Kolordumdan, ben de miktarı kâfi kuvet göndereceğim. Herhalde zatı âlii biraderlerinin ve rüfekanızın bu vaziyet karşısında fevkalâde basiretkâr bulunması ve ahali ile eşraf ve mütehayyizan ile sıkı bir temas vücude getirerek pek selâbetli bir kudreti milliye husule getirmeleri temenni olunur.)
 
 6 — Diyarbekirde kolordu erkânıharbiye reisi Halit
 
- beyle görüştüm. Vaziyeti bildirdim ve şunu da yazdım : (Üçüncü kolordu ile sıkı ve devamlı irtibatınız var mı? Erzincandan da bir kuvvei eskeriye hareket ettireyim mi? Malatyadan firar eden casusların hiçbir yerde ruyi kabul görmemesi için bunların ihaneti ve devlet ve miletin kalbgâhına karşı suikastta bulunmaları ve beynelislâm sefkidimağa tesaddi gibi şer-i kanunun en yüksek derecede cinayet addettiği bu eseri ihanetin tekmil mülhakata serian ve telgraflarla neşri ve İslâm olanların bu casus zümreyi ret ve imha etmesi için tedabiri seria ittihaz buyurulduğundan eminim. Tedbirlerinizin derecesi nedir?) diye sorarak Padişaha kabinenin azli teklifi müsveddesini bildirdim. Buna muvafakat cevabiyle beraber vaziyet hakkında mufassal malûmat aldım. Yalnız Dersimlilerin vaziyeti meşkük olduğunu ve buna karşı da benim kolordumla tedbir alınmasını, Malatyaya karşı üçüncü kolordunun en ziyade tedbir ittihazı lüzumunu izah ettiler. Hainlerin derdesti için lâzımı gibi her tarafa emirler verildiğini ve belediye reislerine de tamim olunduğunu, Malatya teli bugün kırıldığından Sivasla muhabere için tavassutuma lüzum görüldüğü ve üçüncü kolorduya Malatyaya bölüklerin tesri için haber vermekliğim rica olundu.
+ beyle görüştüm. Vaziyeti bildirdim ve şunu da yazdım : (Üçüncü kolordu ile sıkı ve devamlı irtibatınız var mı? Erzincandan da bir kuvvei eskeriye hareket ettireyim mi? Malatyadan firar eden casusların hiçbir yerde ruyi kabul görmemesi için bunların ihaneti ve devlet ve miletin kalbgâhına karşı suikastta bulunmaları ve beynelislâm sefkidimağa tesaddi gibi şer-i kanunun en yüksek derecede cinayet addettiği bu eseri ihanetin tekmil mülhakata serian ve telgraflarla neşri ve İslâm olanların bu casus zümreyi ret ve imha etmesi için tedabiri seria ittihaz buyurulduğundan eminim. Tedbirlerinizin derecesi nedir?) diye sorarak Padişaha kabinenin azli teklifi müsveddesini bildirdim. Buna muvafakat cevabiyle beraber vaziyet hakkında mufassal malûmat aldım. Yalnız Dersimlilerin vaziyeti meşkük olduğunu ve buna karşı da benim kolordumla tedbir alınmasını, Malatyaya karşı üçüncü kolordunun en ziyade tedbir ittihazı lüzumunu izah ettiler. Hainlerin derdesti için lâzımı gibi her tarafa emirler verildiğini ve belediye reislerine de tamim olunduğunu, Malatya teli bugün kırıldığından Sivasla muhabere için tavassutuma lüzum görüldüğü ve üçüncü kolorduya Malatyaya bölüklerin tesri için haber vermekliğim rica olundu.
 
 7 — Üçüncü kolordu kumandaniyle de ayni şeyleri görüştüm ve Malatyaya tertip olunan müfrezelerin tesrini bildirdim.
 
@@ -1317,7 +1315,7 @@ Millî riyaseti idare edecek olan Paşa Hz. lerinin imzalarını bu kabil sözle
 
  ve gerekse padişaha yazılacak metin hakkında mütabık kaldılar.
 
-9 — İngilizlerin kuvvet sevketmesi halinde bir Kürt kıyamının vukuunu muhtemel görüyordum. Bu benim mıntıkada değil on üçüncü kolordu mıntıkasında olabilirdi. Bunun için erkânıharbiye reisi Halit beye makine başında şunları yazdım :
+9 — İngilizlerin kuvvet sevketmesi halinde bir Kürt kıyamının vukuunu muhtemel görüyordum. Bu benim mıntıkada değil on üçüncü kolordu mıntıkasında olabilirdi. Bunun için erkânıharbiye reisi Halit beye makine başında şunları yazdım :
 
 (Vaziyetin âtiyen daha nazik ve had bir şekil alması halinde kolordumuzun doğrudan doğruya bana merbut olması düşünülmüştür. Böyle bir hal vukuunda kumandan vekili Cevdet beyin vaziyeti ve avakibini iktıham edip edemiyeceğini bilmek isterim. Edemezse yarın maddi ve vicdani ağır mesuliyetler altında kalmaması için mumaileyhin kendiliğinden çekilerek hemen kumandayı vekâleten Kenan beyin deruhte etmesini münasip buluyorum Fikrinizi şimdi yazınız efendim.)
 
@@ -1325,35 +1323,35 @@ Millî riyaseti idare edecek olan Paşa Hz. lerinin imzalarını bu kabil sözle
 
 Mıntıkamda ve Kürtlük mıntıkasındaki şüpheli valileri derhal uzaklaştırmayı lâzım gelen tedbirlerden Araplarda icraata başlamıştım. Erzincanda bunu bizzurur yapmış, Harputa Van Valisi Haydar beyi göndermiştim. Diyarıbekir valisi için de Halit beye yazmıştım.
 
-Halit bey şu cevabı verdi :
+Halit bey şu cevabı verdi :
 
-(Harbiumumideki kahraman kumandanımın emrine girmek şahsım için şeref ve cana minnettir. Cevdet bey temiz kalplidir. Fakat bu makamın ehli değildir. Kumanda hakkında zaten Kenan beyle muhaberedeyim. Şimdiye kadar olan muvaffakiyet de sizden ders alan Halidinizin onda dokuz nisbetinde hasrı muvaffakiyeti olduğuna emin olunuz. Zaman nazik olmasa da, Cevdet beyi idare ederdim; fakat bazan aninda yapılacak bir işte tereddüt 
+(Harbiumumideki kahraman kumandanımın emrine girmek şahsım için şeref ve cana minnettir. Cevdet bey temiz kalplidir. Fakat bu makamın ehli değildir. Kumanda hakkında zaten Kenan beyle muhaberedeyim. Şimdiye kadar olan muvaffakiyet de sizden ders alan Halidinizin onda dokuz nisbetinde hasrı muvaffakiyeti olduğuna emin olunuz. Zaman nazik olmasa da, Cevdet beyi idare ederdim; fakat bazan aninda yapılacak bir işte tereddüt
 
-  son vak'a gibi, fırsatın kaçmasını mucip oluyor. Arabistanla hemhudut olduğumuzdan mumaileyhin vücudundan manen istifade vardır. Vali Erzurum kongresi mukarreratını alkışlamıştır. Sivas kongresine de halazadesini intihap etmiştir. Galip beyin hiyânetine çok canı sıkıldı efendimiz.
+ son vak'a gibi, fırsatın kaçmasını mucip oluyor. Arabistanla hemhudut olduğumuzdan mumaileyhin vücudundan manen istifade vardır. Vali Erzurum kongresi mukarreratını alkışlamıştır. Sivas kongresine de halazadesini intihap etmiştir. Galip beyin hiyânetine çok canı sıkıldı efendimiz.
 
-Cevabım : 1 — Hassaten gözlerinden öperim: Gayret ve fedakârlığınız ve mehâsini ahlâkınızla müftehirim. Kenan beyin de gözlerinden öperim. Kumanda meselesini bu veçhile hal ve tespit edersiniz.
+Cevabım : 1 — Hassaten gözlerinden öperim: Gayret ve fedakârlığınız ve mehâsini ahlâkınızla müftehirim. Kenan beyin de gözlerinden öperim. Kumanda meselesini bu veçhile hal ve tespit edersiniz.
 
 2 — Vali Faik Ali beyefendiye ihtiramatımı arzeylerim. Müşarünileyh hakkında yazdığım fıkraları kendilerine arzetmekte hiçbir beis yoktur.
 
 3 — Diğer kolordular kâmilen ve tamamen mutabakat beyan ettiler.
 
-Kongre ile muhaberemiz :
+Kongre ile muhaberemiz :
 
 Telgrafhanede yanımda bulunan zatlar 9 uncu fırka kumandanı Miralay Rüştü, kolordu sertabibi Miralay İbrahim Tali, mevkii müstahkem kumandanı erkânı harp Miralayı Kâzım (Manastırlı), erkânıharp Binbaşı (Mustafa, Fahri ve Saffet) beylerle Erzurum müdafaayı hukukundan bir heyet bulunuyordu. Padişaha kabinenin azli hakkındaki teklifim ve diğer tedbirlerim hakkında görüşmek üzere kongre erkânı muhteremesinden iki üç zat ile “Sivastaki kolordu kumandanı Miralay Selâhattin beyin makine başında bulunmasını rica etmiştim. (Kongrenin hitamına mebni merasimi mahsusa ilemühim ve umumi bir içtima yapıldığından saat altıda bulunacaklarını bildirdiler. Çok hayret ettik, Kongre mukarreratı hakkında bana henüz birşey yazmadıkları gibi bu içtima da bildirmemişlerdi. İstanbul ile muhabereyi kesmek emrini her tarafa veren kongrenin mukarreratından henüz ben dahi haberdar değildim.
 
-Kongre hakkındaki malûmatımız : Reis Mustafa 
+Kongre hakkındaki malûmatımız : Reis Mustafa
 
 For.: 9
 
  Kemal Paşa ikinci reisler de Rauf beyle Ismail Fazıl Paşadır 4 Eylûlde müzakere başlamıştır. Neler yapılacağı hakkında dahi herkes kadar şunu biliyorduk:
 
-Zatı şahaneye keside olunan arizei telgrafiye sureti :
+Zatı şahaneye keside olunan arizei telgrafiye sureti :
 
 SİDDEİ SENİYEİ HİLAFETPENAHİYE
 
 Tarihimizin kaydettiği en büyük felaketi milliyeden çıkarak inkıyadına mecbur olduğumuz Mondros mütarekenamesi ahkâmı feciasile haricen ve dahilen teselsül eden ahd-i şiken tecavüzat ile hükümlerden iskat ediliği gayri mer'î kaldı. Bu hale karşı en hissiz bir siyaseti mutavaatkaârane takip etmek suretile ümetti Muhammed'i dilhun eden heyeti vükelânın iradei milliyeye istinat etmediği ve âmâli milliyeye tercüman olmadığından ve mahza bu suretle devlet ve milletin hukuku sarihasını payimal ettirdiğini nazarı itibara alan bu betbaht millet, meclisi umuminin kanunu esasimizdeki sarahati mutlakaya rağmen hâlâ içtima ettirilmediğini görerek hakkı meşhuuna istinat ve hiç bir fırka hırs ve içtihadına tâbi olmayarak vatanın izmihlaline mani olacak son tedabiri ittihaz için büyün memaliki şahaneleri mürahaslarının iştirakile Sivas'a umumî kongresini akdetti. Kongre heyeti umumiyesi tevtikatı ilâhiyeye musteniden makamı muallâyı hilafeti celilelerile saltanatı seniyelerinin milletin memleketin hukuku meşruasını ve gerek şimdiye kadar müdafaa hususunda ittihaz edeceği tedabiri tezekküre başlamıştır. Bu vesilei müteyemmine ile siddei seuret hilafetpenanillerine teyidi sadakat ve ubudiyeti bir vazifei diniye ve milliye addederler.
 
-Idısaidi Athanın hakkı hümayunu mülukanelerinde ve Hanedanı zışanı saltanatı seniyeleri hakkında müteyemmen ve mes'ut olmasını bütün vahdeti maneviyesille  azarru eder. Alfabe-i ulyada emri ferman hilafetpenah efendimizindir.
+Idısaidi Athanın hakkı hümayunu mülukanelerinde ve Hanedanı zışanı saltanatı seniyeleri hakkında müteyemmen ve mes'ut olmasını bütün vahdeti maneviyesille azarru eder. Alfabe-i ulyada emri ferman hilafetpenah efendimizindir.
 
 5 Eylûl 335
 Sivasta mün'akit umumî
@@ -1375,7 +1373,7 @@ Sivas kongresi hakkındaki 11 Eylûl akşamına kadar başka malûmatum yok. Ak�
 
  kumandanı Salâhattin beyefendi, erkânı harbiye reisi Zeki beyefendi.)
 
-Benim 10 Eylûlde yazdığım şikâyetimi almamış olacaklar, galiba kongre ilk günlerde birşey yapmadı sonra da Ali Galip işile uğraştı, şimdi de âcilen dağıldı!. Bana yazılan şeylere hepimiz hayretler ettik Mukarreratı umum meyanında okuyacağımızdan şimdilik bu hususta sustum, yalnız şunları yazdırdım :
+Benim 10 Eylûlde yazdığım şikâyetimi almamış olacaklar, galiba kongre ilk günlerde birşey yapmadı sonra da Ali Galip işile uğraştı, şimdi de âcilen dağıldı!. Bana yazılan şeylere hepimiz hayretler ettik Mukarreratı umum meyanında okuyacağımızdan şimdilik bu hususta sustum, yalnız şunları yazdırdım :
 
 1 — Hükûmeti merkeziyenin ve haricin tesir ve ihanetile eğer hususü emel defaten müyesser olmazda pek geç kalırsa Anadolu uzun zaman başsız ve mercisiz kalamıyacağı cihetle vaziyet kespi salâh edinceye kadar ittihazı lâzımgelen mukarreratı salime şüphesiz derpiş buyurulmuştur. Binaenaleyh şimdilik kongrenin dağılmaması fikrinde bulunduğumu ve bu baptaki mütalâa ve mukarreratın şifreli telgrafla yarın beyan buyurulması halinde âcizlerile mütalâamı takdim ederim.
 
@@ -1391,17 +1389,17 @@ Heyetin cevabı: (Heyeti temsiliyeden Raif efendi hazretleri, Hüsrev Sâmi, Maz
 
  olunmalıdır. Ankara, Sivas, Amasya, Kastamonu, Niğde, Erzincan, Samsun bu suretle makine başında ısrar etmektedirler.
 
-Makine başında bunlardan başka yaptığım tedbirleri bildirdim. Muvafık olduğunu söylediler. Vedâla çekildik. 12 Eylûl sabahı kongre heyeti şunları yazdı : (Şimdi buradan Diyarbekirle muhabere tellerin ârızası hasebile mümkün olamıyor, vesaikin birer suretinin Diyarıbekire Erzurumdan verdirilmesi rica olunur.)
+Makine başında bunlardan başka yaptığım tedbirleri bildirdim. Muvafık olduğunu söylediler. Vedâla çekildik. 12 Eylûl sabahı kongre heyeti şunları yazdı : (Şimdi buradan Diyarbekirle muhabere tellerin ârızası hasebile mümkün olamıyor, vesaikin birer suretinin Diyarıbekire Erzurumdan verdirilmesi rica olunur.)
 
-Dahiliye nazırile Ali Galibin kongre aleyhindeki muhabereleri derhal her tarafa bildirilmemiş, ben bildirdim. Sivasın Harput ve Diyarıbekirle muhaberesi kesilmişti. Tavassutumu istiyen diğer bir telgraf geldi :
+Dahiliye nazırile Ali Galibin kongre aleyhindeki muhabereleri derhal her tarafa bildirilmemiş, ben bildirdim. Sivasın Harput ve Diyarıbekirle muhaberesi kesilmişti. Tavassutumu istiyen diğer bir telgraf geldi :
 
-Malatyadan İlyas beyin şimdi verdiği malûmatı havi telgraf suretini atiye dercediyorum : 13. K. nun ciddi olarak nazarı dikkati celbedilmek lâzımdır. Vehbi beye şimdiden talimat verilmelidir. Haydar beyefendi bu geceden harekete geçmelidir. Tercandaki süvari alayının bütün kuvvetile Harput istikametine hareketi münasip olur.
+Malatyadan İlyas beyin şimdi verdiği malûmatı havi telgraf suretini atiye dercediyorum : 13. K. nun ciddi olarak nazarı dikkati celbedilmek lâzımdır. Vehbi beye şimdiden talimat verilmelidir. Haydar beyefendi bu geceden harekete geçmelidir. Tercandaki süvari alayının bütün kuvvetile Harput istikametine hareketi münasip olur.
 
 Kongre heyeti
 
 S U R E T
 
-Şimdi şayanı itimat olan jandarma yüzbaşısı Faruk Beyden alınan malûmat berveçhizirdir :
+Şimdi şayanı itimat olan jandarma yüzbaşısı Faruk Beyden alınan malûmat berveçhizirdir :
 
 Faruk bey (Kâht) ve civarında takipte idi. Malatyaya beş saat mesafede Raka kariyesinde kürtlerin içtima eylediklerini ve elyevm mutasarrıfla rüfekâsının orada bulunduğunu, Siverege kadar olan aşairin peyderpey mahalli mezküre gelmek olduğunu dâvet edildiği mutasarrıfın fikri, evvelâ Malatyaya hücum ve kâmilen yağma edildikten sonra bütün kuvvetle Sıvas istikametine yürüyeceklerini, Malatyada bulunan Türkleri katl ve tard edeceklerini ve Dersimlilerin de aynı zamanda (Harput) a
 yürüyeceklerini bildiriyor. Çünkü mutasarrıfın Malatyadan gitmesi Kürtlük namına kendilerine büyük bir zül ve hakaret imiş gibi telâkki oluyormuş. Vali, bu yağma
@@ -1422,19 +1420,19 @@ yürüyeceklerini bildiriyor. Çünkü mutasarrıfın Malatyadan gitmesi Kürtl�
 
 Diyarıbekirde on üçüncü kolorduya ve Elâziğ (
 
- Harput) a on birinci kolordu ahzıaskerine şu şifreli telgrafı yazdım. Kongreye de bildirdim :
+ Harput) a on birinci kolordu ahzıaskerine şu şifreli telgrafı yazdım. Kongreye de bildirdim :
 
 (Malatyada İlyas beyden (Sivas) a varit olan bir telgrafnamenin sureti aynen zirdedir.
 
 Kongre 13. K. nun bu telgrafa nazarı dikkatini celbediyor. Mamafih bunun bir blöf olması da muhtemeldir. Fakat Malatyada bulunan sahra toplarının münasip mahallere tâbiye edilerek şehrin temin edilmesi de münasip tedbirdir. Kürt içtimaını gayrimümkün görüyorum. İki gün sonra aç kalırlar. Herhalde bunun bir İngiliz manevrası olduğunu düşünerek Türk ve Kürt kardeşlerini tenvir etmeniz müvafık olur.)
 
-Kongrenin arzu ettiği Vehbi beye talimatı görüşerek daha evvel vermiştim. Daha lâzım gelenlere makine başında icabını yapmıştım. Suvari alayımı kâmikeb gönderemezdim. Esasen mahalliyelere açık bir telgrafla şunu yazdım :
+Kongrenin arzu ettiği Vehbi beye talimatı görüşerek daha evvel vermiştim. Daha lâzım gelenlere makine başında icabını yapmıştım. Suvari alayımı kâmikeb gönderemezdim. Esasen mahalliyelere açık bir telgrafla şunu yazdım :
 
 (Düşman parasile vatan ve millete ihanet eden ve bilhassa beynelislâm kan dökülmesine çalışan Ali Galip ve hempalarının tenkilleri için kolordumdan da suvari alayının makineli tüfeklerile beraber Malatyaya yola çıkardım. İaşelerinin şimdiden ihzarını rica ederim.)
 
 Ali Galibin Malatyaya yakın Raka köyünde 10 — 11 gecesini geçindiği ve 11 — 12 gecesini de yine bu köye yarım saat mesafede bir kürt aşiret reisinin yanında geçirdiğini Malatya haber verdi.
 
-İstanbul telgraf müdürü 12 de şunu bildirdi :
+İstanbul telgraf müdürü 12 de şunu bildirdi :
 
 (Telgrafname münderecatı Sadrıâzan Paşa hazretlerine arzolundu Vuku bulacak maruzatları usulü dairesinde takdim edilir buyurmuşlardır.)
 
@@ -1444,7 +1442,7 @@ MAKAMI SADARETİ UZMAYA
 
 Erzurum, 12 Eylül 335
 
-Sivasa Kürt eşkiyalarının taarruzu en basit bir dimağa malik olanlar bile idrâk eder ki oradaki ecanip ve anasırı hıristiyaniye davet edildiği mutasarrıfın fikri, evvelâ (Malatya) ya hüyaniyenin «Kürtler Sivası bastı katliam başladı» feryadını mucip olacak, bu da cihana Kürtlerin umumi kıyamı tarzında gösterilerek, vatanın inkisam ve izmihlâlini mucip olacaktır. Bir kolordu merkezi olan (Sivas) taki asakiri şahaneye Kürt eşkiyasını hücum ettirmekle iki din kardeşini ve tarihin aynı ırktan olan iki evlâdını yani Türkle Kürdü biribirile çarpıştırmak istiyen ve batan ve milletin kalpgâhına tevcih edilen bu kadar hainane bir suikastin mürettipleri, ne gibi bir menfaat mukabilinde irtikâp ettikleri henüz anlaşılamıyan dahiliye ve harbiye nazırları olduğu imzalarile aynen tutulan müteaddit şifreli muhaberattan anlaşılmıştır. Amali milliyeye müstenit ve bihakkın meşru olan (Sivas) umumi kongresini Kürt eşkiya çetesile bastırmak ve buna riyaset etmek üzere memur edilen Elâziz Valisi Ali haininin daha evvel keşfolunan muhaberesi ve tertibatı lâinanesi üzerine bilmuhabere mücavir kolorduların müştereken tahrik eylediği kuvvei askeriye tarafından üç gün evvel henüz daha Malatyada iken cürmümeşhut halinde sıkıştırılmış ve düşman parasile Dersaadetten memur olan Mevlân zade Rifat, Kâmran ve Celâdet nam casuslarla ve birkaç eşkiya avenesile beraber müşkülâtla firar edebilmiştir. Bu firariler şiddetle takip edilmektedir. Aynı hakla hayyen veya meyyiten derdestleri müyesser olacaktır, Birkaç gündenberi milletin ve ordunun zatı akdesi padişahi ile temas ve maruzatına muannidane bir surette mümaneat etmenin esbabı müessiresinin bu cinayetler olduğu tahakkuk etmiş olmakla eğer başkumandanı akdesimizle milletin ve ordunun temasına ve vaziyet hakkında ki maruzatına bu andan itibaren bir dakika bile 
+Sivasa Kürt eşkiyalarının taarruzu en basit bir dimağa malik olanlar bile idrâk eder ki oradaki ecanip ve anasırı hıristiyaniye davet edildiği mutasarrıfın fikri, evvelâ (Malatya) ya hüyaniyenin «Kürtler Sivası bastı katliam başladı» feryadını mucip olacak, bu da cihana Kürtlerin umumi kıyamı tarzında gösterilerek, vatanın inkisam ve izmihlâlini mucip olacaktır. Bir kolordu merkezi olan (Sivas) taki asakiri şahaneye Kürt eşkiyasını hücum ettirmekle iki din kardeşini ve tarihin aynı ırktan olan iki evlâdını yani Türkle Kürdü biribirile çarpıştırmak istiyen ve batan ve milletin kalpgâhına tevcih edilen bu kadar hainane bir suikastin mürettipleri, ne gibi bir menfaat mukabilinde irtikâp ettikleri henüz anlaşılamıyan dahiliye ve harbiye nazırları olduğu imzalarile aynen tutulan müteaddit şifreli muhaberattan anlaşılmıştır. Amali milliyeye müstenit ve bihakkın meşru olan (Sivas) umumi kongresini Kürt eşkiya çetesile bastırmak ve buna riyaset etmek üzere memur edilen Elâziz Valisi Ali haininin daha evvel keşfolunan muhaberesi ve tertibatı lâinanesi üzerine bilmuhabere mücavir kolorduların müştereken tahrik eylediği kuvvei askeriye tarafından üç gün evvel henüz daha Malatyada iken cürmümeşhut halinde sıkıştırılmış ve düşman parasile Dersaadetten memur olan Mevlân zade Rifat, Kâmran ve Celâdet nam casuslarla ve birkaç eşkiya avenesile beraber müşkülâtla firar edebilmiştir. Bu firariler şiddetle takip edilmektedir. Aynı hakla hayyen veya meyyiten derdestleri müyesser olacaktır, Birkaç gündenberi milletin ve ordunun zatı akdesi padişahi ile temas ve maruzatına muannidane bir surette mümaneat etmenin esbabı müessiresinin bu cinayetler olduğu tahakkuk etmiş olmakla eğer başkumandanı akdesimizle milletin ve ordunun temasına ve vaziyet hakkında ki maruzatına bu andan itibaren bir dakika bile
 
  muhalefette devam edilirse bu hainler zümresini terviç etmek ve zatı şahanenin itimat ve emniyetini pek fena bir surette suistimal ile beraber mevcudiyeti devleti de kasden muhataraya ilka cürmile mes'ul olmak gibi dünya ve ahretinizi zindan eyliyen avakıbı mühlikeye zatı fahimanelerince bizzat sebebiyet verilmiş olacağından bu hakikatin zatı akdesi padişahiye arz ile beraber milletin ve irdular rüesasinin doğruca zatı şahaneye ref'ine yol verilmesi ve namusu zatinizin kurtarılması tarihi bir hâdise olmak üzere arz ve neticeye intizar olunur.
 
@@ -1456,11 +1454,11 @@ Kongre heyeti de düveli itilâfiye mümessili siyasîlerine ve bitaraf devletle
 
 Bu kadar işlerden sonraki birçok teferruatından da sarfınazar ettim, Sivas kongresinin 11 tarihli beyannamesini gece saat 22 de aldım. Birkaç kere okudum. Tahminim veçhile aceleten yazılmış[26] ben bu hususlardaki münakaşa ve itiraza kapı açmıyarak Erzurum kongre azâlarınca işin nasıl telâkki olunacağına intizarı muvafık
 
- buldum. Kongre beyannemesini takiben benim 10 Eylûldeki şikâyetime heyeti temsiliye şu cevabı verdi :
+ buldum. Kongre beyannemesini takiben benim 10 Eylûldeki şikâyetime heyeti temsiliye şu cevabı verdi :
 
 (Sivas kongresinde ittihaz edilmiş olan mukarrerat şimdiye kadar zatıâlilerince malûm olanlardır. Başka birşey değildir. Zatışahaneye vukubulacak olan son maruzat hakkında tarafı âlinizden teklif olunan suret esas olarak kabul edilmiş bundan daha evvel kongrece hazırlanmış olan arize ise hükûmeti merkeziyenin mümaneatı yüzünden iptale mahkûm olmuştur. Bunun da muhteviyatı kongreyi tenviren evvelce irsal buyurulan yirmi maddelik mütalaâanamedir. Ahiren kararları verildikte esbabı mucibesile bundan haberdar edileceğiniz tabiîdir. Kongrenin mukarreratı esasiyesi Erzurum kongresince ittihaz edilmiş olan mukarreratını hemen aynı gibidir. Ve ancak bugün neşrolunacak bir surete ifrağ olunabilmiştir.)
 
-Kongreyi tenviren evvelce gönderdiğimden bahsedilen (21) maddelik mütalâanamem de aynen şudur :
+Kongreyi tenviren evvelce gönderdiğimden bahsedilen (21) maddelik mütalâanamem de aynen şudur :
 
 SABIK KABİNENİN CÜRÜMLERİ
 
@@ -1470,13 +1468,13 @@ Madde 2 — Sadayı milleti boğmak, düşman amaline karşı munhasıran tevekk
 
 Madde 3 — Kudreti milliyeyi külliyen inkâr ile beraber bunu ecaninbe ve düşmanlarımıza daima akim ve madum bir şekilde göstererek ecanibin vatan ve millet aleyhinde elîm kanaatlerine ve fena kararlarına saik olmak.
 
-Madde 4 — Milletin ruhundan doğan meşru ve kanunî olan millî cereyanı ve teşkilâtını dağıtmak 
+Madde 4 — Milletin ruhundan doğan meşru ve kanunî olan millî cereyanı ve teşkilâtını dağıtmak
 
  muhaberatını ve revabıtını menetmek.
 
 Madde 5 — Devletin hakkı kazasını ve milletin hukuku istiklâlini ecnebilerin elimnden bazice kılmak ve buna daima müsait ve bilfiil muzahir bulunmak.
 
-Madde 6 — Mütarekedenberi dokuz hükûmet ve on bir harbiye nazırı mevkie gelmiş hükûmetlerin her biri adeta müsabaka edercesine biri diğerinden daha aciz ve ihmalkâr bir yol takip etmiş ve her nazırı vatan ve millete bimahaba  birer rahne açarak adeta gayrîmes'ul ve bilâhare millete hesap verilmeyecek imişçesine hareket etmiş ve nihayet düşmanlarımızın bu kadar elîm şekillerde aleyhimize musallat olmalarını teshil ve ihzar eylemiştir.
+Madde 6 — Mütarekedenberi dokuz hükûmet ve on bir harbiye nazırı mevkie gelmiş hükûmetlerin her biri adeta müsabaka edercesine biri diğerinden daha aciz ve ihmalkâr bir yol takip etmiş ve her nazırı vatan ve millete bimahaba birer rahne açarak adeta gayrîmes'ul ve bilâhare millete hesap verilmeyecek imişçesine hareket etmiş ve nihayet düşmanlarımızın bu kadar elîm şekillerde aleyhimize musallat olmalarını teshil ve ihzar eylemiştir.
 
 Madde 7 — Milletin amal ve gayesi mukaddesesini red ve tezyif ile beraber zatı hazreti padişahıyi iğfal ile milletin talip ve tâbi olduğu tariki felâh ve necattan haberdar etmemek ve irâdat-ı seniyei hazreti padişahiyi suiistimal etmek.
 
@@ -1492,13 +1490,13 @@ Madde 12 — Ordu ve devletin tarihinde ve hiçbir devirde görülmediği üzere
 
 Madde 13 — Hiç lüzum ve ihtiyaç olmadığı halde devlet hazinesinin tamamiyle boşaltıldığı bir sırada gayri meşru ve maalesef tamamiyle mütehakkak bazı gizli emelleri neşir ve idare maksadiyle ve caali unvanlar ile birtakım metruk ve kıymetsiz kimseleri Anadoluya teftiş heyetleri namiyle göndererek hem hazinei devleti izrar hem de işbu hattı hareket ile milletin ruh ve ef'aline mugayir ve hakikatte ise birkaç satılmış dinsiz ve vatansızın tesir ve ifsadatiyle bazı ricali safdilânın terviç ve tedvir ettiği harekâtı idare etmek suretiyle hukuk âliyei devlet ve milleti ihlâl etmek.
 
-Madde 14 — Münhasıran vatan ve milletin halâs ve selâmetine matuf bir gayei diniye ve vataniye takip eden Erzurum ve Sivas umumî ve millî Kongrelerinin dağılması ve alâkadaranın tevkif edilmesi gibi esasen muta olmıyan emirleri veren ve namus ve mevcudiyeti milliyeyi darbeleyen hükûmeti merkeziyenin bilâkis payitahtı saltanatta gözü önünde ve bir kısım vatanımızla namusumuzun heder olmasını istihdaf eyleyen meşhur Ermeni Kongresinin in'ikadını terviç ve beyannamelerini 
+Madde 14 — Münhasıran vatan ve milletin halâs ve selâmetine matuf bir gayei diniye ve vataniye takip eden Erzurum ve Sivas umumî ve millî Kongrelerinin dağılması ve alâkadaranın tevkif edilmesi gibi esasen muta olmıyan emirleri veren ve namus ve mevcudiyeti milliyeyi darbeleyen hükûmeti merkeziyenin bilâkis payitahtı saltanatta gözü önünde ve bir kısım vatanımızla namusumuzun heder olmasını istihdaf eyleyen meşhur Ermeni Kongresinin in'ikadını terviç ve beyannamelerini
 
-  neşre müsaade etmesi ve bununla izzeti nefsi milliyi bilkülliye cerihadar ederek düşmanlarımıza muzaheret etmesi.
+ neşre müsaade etmesi ve bununla izzeti nefsi milliyi bilkülliye cerihadar ederek düşmanlarımıza muzaheret etmesi.
 
 Madde 15 — Devletin teşkilâtı esasiyesinden olan ordu müfettişlerinin ve keza şûrayı askerinin sırf istibdadı mutlakı ele almak ve bu suretle mekasıdı menfureyi bilâmurakabe icra için bilümum harekâtta dahi müdafaai memleket vazifei âliyesiyle mükellef ve teşkilât ve hayatı devletin mihveri olan Erkânıharbiyei umumiye dairesini bile haberdar etmeksizin ilga etmek ve şûranın löğvını müteakip tekaütlükleri malûl ve kanunî esbabı âdilei askeriyeye istinat etmeyen vasıflarını ancak bir heyeti âliyei askeriye muvacehesinde ıspata muhtaç bulunan.
 
-Madde 16 — Her devlet tayyarelerle posta muamelâtı tanzim ederken her türlü paket nakliyatını men ile yavaş yavaş milletin posta muhaberatını dahi imha esasını  kabul etmek.
+Madde 16 — Her devlet tayyarelerle posta muamelâtı tanzim ederken her türlü paket nakliyatını men ile yavaş yavaş milletin posta muhaberatını dahi imha esasını kabul etmek.
 
 Madde 17 — Cereyanı milliye taraftar zannolunan Vali Kumandan ve zevatı saireyi tevkif ve tahkir etmek.
 
@@ -1516,7 +1514,7 @@ Ayrıca heyeti temsiliyeden Husrev bey de Erzurum mevkii müstahkem kumandanı M
 
 1 — Kâzım Paşa hazretlerinin vaziyetten günü gününe haberdar olmadığından bâhis serzenişkârane yazılmış bir şifrelerini gördüm. İşin içinde bulunmak hasebiyle sizi bu bapta tenvir eylemekliğimi münasip gördüm. Ve pek hürmetle sevdiğim müşarünileyne de vaziyetin izah buyurulmasını rica ederim. Kongre müzakeratı pek seri cereyan ettiği gibi mükarrerat son günde ittihaz kılındı[27] Şarkî Anadolu mazamname ve beyannamesi ummileştirilerek hemen aynen kabul edildi. Arada hâdis olan vakayii mühimme kolordulara hassaten (Erzurum) a bildirmekte idi. Bugünün meselesi olan Malatya vak'ası ise Kâzım Paşa hazretlerinin tebligatiyle malûm olmuş, telgrafhanelerin işgali suretiyle suretleri maruz şifreli muhaberat yakalanmıştı. Kongre Kâzım Paşa hazretlerinin pek vakıfane kaleme aldıkları muhtıra esas itibar olunarak hükûmet aleyhinde Padişaha müracaat etti. Fakat merkez bunun saraya isahine mümaneat etti. Manda mes'elesine gelince kuradaki Amerikalı muhabirin teminat verecek veya müzakereye girişecek salâhiyeti yoktur. Yalnız bununla müteaddit defalar mahremane mülâkat yapılmış tavsiyesi veçhile bunun vasıtasiyle Amerika Senatosuna telgraf çekilerek aleyhimizde haksız karar verilmeden bir heyet göndererek hakikati mahallinde görmeleri istirham edilmiştir. Sadrâzam Ferit Paşa İstiklâl
 
- havası çalarken kongrenin alenen velevkî şeraati miliye dahilinde olsun bir müzaheret talep eylemesi efkarı ummumiyeyi kaybetmek noktai nazarından pek tehlikeli görülmektedir. Birbirini tevali eden hadisat ve vakayi birçok muhaberata sebebiyet vermiş bu hal tabii olarak haleldar kılınmasını da ayrıca istirham ederim. Kongre üç gün kadar Kâzım Paşa hazretlerinin tavsiyesi veçhile vaziyeti hazırasını muhafaza ederek ondan sonra yalnız heyeti temsiliye mi kalacak, yoksa heyeti umumiye mi idare-i memleketi tedvir edecek, buna karar verilecektir. HUSREV.) Husrev bey diğer mühim malûmatı da 14 ve 15 te vermişti ki şunlardır :
+ havası çalarken kongrenin alenen velevkî şeraati miliye dahilinde olsun bir müzaheret talep eylemesi efkarı ummumiyeyi kaybetmek noktai nazarından pek tehlikeli görülmektedir. Birbirini tevali eden hadisat ve vakayi birçok muhaberata sebebiyet vermiş bu hal tabii olarak haleldar kılınmasını da ayrıca istirham ederim. Kongre üç gün kadar Kâzım Paşa hazretlerinin tavsiyesi veçhile vaziyeti hazırasını muhafaza ederek ondan sonra yalnız heyeti temsiliye mi kalacak, yoksa heyeti umumiye mi idare-i memleketi tedvir edecek, buna karar verilecektir. HUSREV.) Husrev bey diğer mühim malûmatı da 14 ve 15 te vermişti ki şunlardır :
 
 «Mister Bravn arkadaşlara şahsî fikir kaydiyle demişti ki İran Azerbaycanını Türk Azerbaycanı ile birleştirerek bir hükûmet yapmak, Gürcüleri ihmal eylemek, Erzurum ve Trabzonu da Ermenistana ilhak ile Azerbaycan, Ermenistan ve Memalikî Osmaniye olmak üzere üç hükûmete Amerika mandası tatbik eylemek, fakat Ermenistan müstakil olmayıp Türkiyeye tabî bir muhtariyet teşkil etmek.» Bu belki de efkârı bir iskandil olacaktır. Binaenaleyh elviyei selâse ve şarkî vilâyetler müdafai hukukunun buna nazaran nazarı teemmüle alınması ve gelecek Amerika heyetiyle müzakerat ve mübahasata mukabil hazırlıklarla yürütülmesi şayani dikkattir.
 
@@ -1530,7 +1528,7 @@ S. 3 — Siyasî fırkaların adetleri ve hali faaliyetleri[29]
 
 C — Yalnız hürriyet ve Itilâf fırkası olduğu halde faaliyette bulunmakta olduğu esasen vaziyeti hazıra fırka faaliyetlerini akamete uğratmış tekmil millet istiklâl ve mevcudiyeti için birleşmiştir. Matbuat ve ekseriyeti efkâr kezalik fırka cereyanlarının söndüğü efkârı umumiyenin vahdet etrafında toplandığı amali milliye ne ittihadı İslâm ve ne de Turancılık. Yegâne gaye mütareke esnasındaki hudutlarımız dahilinde kalan İslâmları birbirinden ayırmamak, liberal yani hür bir hükûmet teşkil eylemek bu meyanda halkın harekâti milliyeye son derece merbut kaldığı, Ferit Paşa kabinesinden evvel onu tutan İngilizlerden nefret eylediği, bilhassa İzmir meselesinin İngilizlerden büsbütün soğumamıza sebep olduğu, Türklerin umumiyetle Avrupalılardan ağızları yandığı için yalnız Amerikadan muaveneti insaniyetkârane beklediği fakat bu ümidi de boşa çıkarsa artık işin hilâl ve salip meselesi olduğuna iman eyliyeceği, kanının son damlasını dahi lüzumunda akıtmaktan o çekinmiyeceği izah edilmiştir.
 
-S. 4 — Şimendiferler hakkındaki suallerine C. — Erzincan - Sıvas hattı hakkında evvelce tetkikat yapıldığı o zaman Erzincanın Fırat vâdisi ile Eğin'e uğrayıp (Sıvas) a getirilmek suretiyle ileride (Eğin) den (Harput) a bir kol ayırmak düşünüldüğü ve bu suretle (Sıvas - 
+S. 4 — Şimendiferler hakkındaki suallerine C. — Erzincan - Sıvas hattı hakkında evvelce tetkikat yapıldığı o zaman Erzincanın Fırat vâdisi ile Eğin'e uğrayıp (Sıvas) a getirilmek suretiyle ileride (Eğin) den (Harput) a bir kol ayırmak düşünüldüğü ve bu suretle (Sıvas -
 
  sun) hattı da inşa olunacağından cenubun mahsulâtını şimale Karadeniz limanlarına ve oradan Rusya sahillerine isal gibi büyük menafi-i ticariye muhakkak olduğu.
 
@@ -1586,9 +1584,9 @@ Erzurum Kongre âzaları (Sıvas) dan bildirilen altı maddelik mukarreratı kab
 
 16 Eylûlde kongreye şunu sordum: (Vezaif ve mes'uliyeti nizamname-i mahsusla tâyin edilmiş olan Şarkî Anadolu vilâyatı hey'et-i temsiliyesi ile umum hey'et-i temsiliye vezaif ve münasebatı ne suretle birbirine rapt ve telif etmiştir.) Aynı zamanda kongre nizamnamesini de makine başında istedim.
 
-17 Eylûlde Mustafa Kemal Paşa hazretlerine 
+17 Eylûlde Mustafa Kemal Paşa hazretlerine
 
-  bir müddet imsâk etmeleri lüzumunu yazmak zaruretinde kaldım. Şâyân-ı esef vaziyetler tahaddüs edeceğini görüyordum. Kendilerine şunu yazdım:
+ bir müddet imsâk etmeleri lüzumunu yazmak zaruretinde kaldım. Şâyân-ı esef vaziyetler tahaddüs edeceğini görüyordum. Kendilerine şunu yazdım:
 
 ÜÇÜNCÜ KOLORDU KUMANDANLIĞINA
 
@@ -1606,9 +1604,9 @@ Bittabi aramızdaki şifre muhaberatının icap ettirdiği şekl-i malümdaki za
 
 İttifak-ı ârâ gerek Erzurum Kongresi âzaları ve gerekse erkân ve ümerâ-yı askeriye idi. Bütün şarkı hüsnü idare etmesem ve bana samimi bağlı olmasalar ayaklanmak ve Mustafa Kemal Paşa hazretlerine karşı vaziyet almak üzere idiler.[30] Ben bunu yazdığım gün Mustafa Kemal Paşa da (Broşür) halinde tab'edilmek ve kongre mukarreratlariyle birlikte zatî muhaberat ve teşebbüslerini de Erzurumda tab'ettirmek üzere mevki-i müstahkem kumandanı Kâzım Beye yazmışlar o da (Hâlen bu neşriyatın zamanı değildir. Vakt-i müsaitte bittabi neşredilir ve kıymet-i tarihiyesine göre tasnif ve hey'et-i umumiyesi bir hâtırat şeklinde tab ve neşrolunur. Mehazirinin oraca da takdir buyurulmasını riica ederiz) cevabını verir.
 
-19 Eylûlde (Şarkî Anadolu Müdafaa-i Hukuk Cemiyeti artık kalmamış, daha doğrusu tekmil Anadolu bir kütle halinde bir cemiyet teşkil eylemiş olduğundan bütün vatandaki millî cemiyetler Anadolu ve Rumeli Müdafaai Hukuk Cemiyeti namı altında birleşmiş olduğu gibi malümunuz hey'et-i temsiliye de Sıvas Kongresince intihap olunan daha altı âza ile bittakviye umumileştirilmiştir.) tarzında evvelce sorduğum sule cevap geldi. Akşam üstü de makine başında Mustafa Kemal Paşa hazretleri ile görüştüm. (Trabzon) un kendilerine vaziyet aldığını gösteren telgrafları bildirdiler. Belediye ve Müdafaa-i Hukuk Cemiyeti Reisleri müşterek imza ile yazılan bu telgrafta İstanbul ile muhaberatın kat'ını ve 6 maddelik tebligatı kabul etmediklerini yazıyorlar. Ve 
+19 Eylûlde (Şarkî Anadolu Müdafaa-i Hukuk Cemiyeti artık kalmamış, daha doğrusu tekmil Anadolu bir kütle halinde bir cemiyet teşkil eylemiş olduğundan bütün vatandaki millî cemiyetler Anadolu ve Rumeli Müdafaai Hukuk Cemiyeti namı altında birleşmiş olduğu gibi malümunuz hey'et-i temsiliye de Sıvas Kongresince intihap olunan daha altı âza ile bittakviye umumileştirilmiştir.) tarzında evvelce sorduğum sule cevap geldi. Akşam üstü de makine başında Mustafa Kemal Paşa hazretleri ile görüştüm. (Trabzon) un kendilerine vaziyet aldığını gösteren telgrafları bildirdiler. Belediye ve Müdafaa-i Hukuk Cemiyeti Reisleri müşterek imza ile yazılan bu telgrafta İstanbul ile muhaberatın kat'ını ve 6 maddelik tebligatı kabul etmediklerini yazıyorlar. Ve
 
-  Kongresi hey'et-i temsiliyesinden İzzet ve Servet Beylerin telgraflarını da tasvip ettiklerini bildiriyorlardı. Mustafa Kemal Paşa benim tavassutumu ve Trabzona Halit Beyi göndermekliğimi istediler. (Işi ben suret-i muslihanede halledeceğimi Halit Beyin mizacı iktizası ihdas eylemesi muhtemel vaziyetlerin bu nazik zamanda belki ıslahı mümkün olamaz. Haberim olmadan Halit Bey herhangi bir teşebbüs için mâruzatta bulunursa terviç buyurulmasın.) dedim.[31]
+ Kongresi hey'et-i temsiliyesinden İzzet ve Servet Beylerin telgraflarını da tasvip ettiklerini bildiriyorlardı. Mustafa Kemal Paşa benim tavassutumu ve Trabzona Halit Beyi göndermekliğimi istediler. (Işi ben suret-i muslihanede halledeceğimi Halit Beyin mizacı iktizası ihdas eylemesi muhtemel vaziyetlerin bu nazik zamanda belki ıslahı mümkün olamaz. Haberim olmadan Halit Bey herhangi bir teşebbüs için mâruzatta bulunursa terviç buyurulmasın.) dedim.[31]
 
 Bu Trabzon işi de hayli muhabereleri mucip olmuş, neticede benim iknaımla vaziyet ıslah olunmuştur. Bu vaziyetler dolayısıyla Rauf Bey ve M. Kemal Paşa ile mühim münakaşalarımız olmuştu, Rauf Beye cevaben 21 Eylûlde yazdığım şifre de şudur:
 
@@ -1628,9 +1626,9 @@ Hepimiz aynı gayenin ve aynı aşkın merbutu olduğumuz cihetle biribirimiz li
 
 3 — Hey'et-i temsiliye meselesine gelince: Evvelâ şunu rica edeyim ki bizi ancak telif ve tavassut mevkiinde tasavvur buyurunuz. Burada verilen kararda yapılan nizamnamenin tadil, tashihi selâhiyeti olmadığı halde hiçbir mütalâa sorulmadan yapılan tadilâttan haberdar olunca gerek Erzurum ve gerekse Trabzon, âcizlerine bu haksızlıktır diye pek acı şikâyette bulundular ve hattâ en mutemet olan Zeki 16 Eylûl 335 de bunu şöyle tasvir etti: (Henüz mürekkebi kurumayan nizamnamemiz bugün parçalanıyor ki bu da âti için başka türlü endişeleri tevlid eder.)
 
-Zâtı- âli-i biraderanelerinden rica ederim. Âcizleri yerinde olsanız ne yaparsınız? Daha ilk günü rica ettim ki tâdilâta ait kararlar badel'istişare yapılsın. Bendeniz âkıbeti derpiş ederek bu istirhamda bulunmuştum. Kâzım Beye Hüsrev Beyin yazdığı cevapta ise serzenişkârâne telgraf tabiri ile mesküt kaldı. Mukarrerat ittihaz edilirken arkadan yürüyecek aksam-ı millet dalma düşünülmeli idi. Bendeniz bunu bizzarur Erzurumda iken 
+Zâtı- âli-i biraderanelerinden rica ederim. Âcizleri yerinde olsanız ne yaparsınız? Daha ilk günü rica ettim ki tâdilâta ait kararlar badel'istişare yapılsın. Bendeniz âkıbeti derpiş ederek bu istirhamda bulunmuştum. Kâzım Beye Hüsrev Beyin yazdığı cevapta ise serzenişkârâne telgraf tabiri ile mesküt kaldı. Mukarrerat ittihaz edilirken arkadan yürüyecek aksam-ı millet dalma düşünülmeli idi. Bendeniz bunu bizzarur Erzurumda iken
 
-  de bir kere arzetmek mecburiyetinde kalmıştım. Efkâr tazyik ile veya emr-i vâkilerle yürütülemez. Şimdiye kadar bu nokta-i nazike etrafında ne zaman gaflet edilmiş ise mutlaka mukabelesini ve cezasını çektik. Asıl şâyân-ı nazar olan da vakayi-i mühimme karşısında hemfikirden teferruat-ı umurla birçoklarını lisana getirmeğe ve tehlike-i azime yerine eşkâle taallük eden hususata hasr-ı zihin ve vakte meydan verildi. Erzurum ve Trabzon nizamnamesinin tâdil ve tashihine muvafakat etmiyor. Ve tekiden bendenizi de iz'aç ediyorlar. Bendeniz tekrar meseleyi hey'et-i muhteremenize arzla beraber suret-i hususiyede zât-ı biraderanelerinden hepimizin kanâat-ı müşterekesi olmak üzere rica ediyorum ki içtihat ve kanâatlara tevafuk etmeyen hususat için ısrar yerine erbab-ı fikr-i selimeden olan bu hey'etleri telif ve irza elzemdir. Arz-ı samimiyetle gözlerinden öperim.
+ de bir kere arzetmek mecburiyetinde kalmıştım. Efkâr tazyik ile veya emr-i vâkilerle yürütülemez. Şimdiye kadar bu nokta-i nazike etrafında ne zaman gaflet edilmiş ise mutlaka mukabelesini ve cezasını çektik. Asıl şâyân-ı nazar olan da vakayi-i mühimme karşısında hemfikirden teferruat-ı umurla birçoklarını lisana getirmeğe ve tehlike-i azime yerine eşkâle taallük eden hususata hasr-ı zihin ve vakte meydan verildi. Erzurum ve Trabzon nizamnamesinin tâdil ve tashihine muvafakat etmiyor. Ve tekiden bendenizi de iz'aç ediyorlar. Bendeniz tekrar meseleyi hey'et-i muhteremenize arzla beraber suret-i hususiyede zât-ı biraderanelerinden hepimizin kanâat-ı müşterekesi olmak üzere rica ediyorum ki içtihat ve kanâatlara tevafuk etmeyen hususat için ısrar yerine erbab-ı fikr-i selimeden olan bu hey'etleri telif ve irza elzemdir. Arz-ı samimiyetle gözlerinden öperim.
 
 4 — Şunu da arzedeyim ki buradan müşterek imzalar ile çekilmiş telgraflar olmadığı gibi böyle mazbutiyeti çığırından çıkaran müşterek imzalara taraftar da değilim. Binaenaleyh ledeltetkik buradaki mukarreratımızın müsveddesi emsali veçhile rüfekamız tarafından imzalanmış ve yanıbaşımızdaki odada çalışan telgraf memuru da o müsveddede gördüğü imzaları vaz'eylemedi hatâsında bulunmuştur ki zannederim zâtıâlilerinin de diğer rüfekamız ile beraber imza buyurmalarına saik olmuştur.
 
@@ -1650,29 +1648,29 @@ Erzurum21 Eylûl 335
 
 2 — Trabzon ve Erzurum merkezlerinin kongre mukarretanıdan bir iki mühim nokta-yı içtihat ve kanaatleriyle telif edememelerinden mütehassıl muhabere ve bitaraf bulunmamız kadar basit bir hattı hareket olamazdı; fakat takdir buyurulur ki böyle bir tavassutu ihdas yegâne salim bir harekettir. Efkâr ve kanaatler üzerine ve bahusus samimî ve kıymetli bir muhitte vâki olacak tazyik ve icbarın hiçbir zaman müsbet neticeler vermiyeceği şüphesizdir. İkna her teşebbüsün esası olmalıdır. İşte âcizlerinin vazifesi âhengi bozmamak nokta-i nazarına mâtuf bir tahlil ve telif ifasıdır. Eğer evvelce arz ve ricalarım veçhile bu kabil bir nokta hakkında mukarrerattan evvel âcizlerinin veyahut alâkadarının mütalâaları emir buyurulsaydı böyle bir teşettüte de mahal kalmazdı sanırım. Kongre ise bayramdan bir gün evvel in'ikat ile beşinci günü müzakeratına hateme ve mukarreratını ittihaz eylemişti.
 
-Şimdi mevzubahis ve muhtac-ı hal ve telif görülen iki noktaya gelince: Birisi Şarkî Anadolu Vilâyat-ı Müdafaa-i Hukuk hey'et-i temsiliyesinin yine umum hey'et-i temsiliyeye merbut şartiyle ipkası, diğeri de şarkî Anadolu tâbirinin kaldırılması yani unvanın tebdil edilmemesidir. Bu mevzuların leh ve aleyhinde uzun boylu bir fikir arzedilmiyecektir. Çünkü son günlerdeki muhaberat şüphesiz tahlil buyurulmuş olacaktır. 19-20 gecesi olan izahat-ı âlinizde Şarkî Anadolu hey'et-i temsiliyesinin aynen ipka ve fakat umum hey'et-i temsiliyeye kalbedildiği beyan buyurulmuştu. 19 Eylûl 335 telgrafnamesinden ise bu hey'et-i temsiliyenin artık kalmadığı bildirilmişti ki binnetice (Bel'ü ilga) keyfiyetinin bilfil vukuu görülüyor. Halbuki bu hey'et-i temsiliyenin şarki vilâyet namına hususî bir hüviyetinin muhafazasına şiddetle taraftar bulunuyorlar, bundan nâşidir ki âcizleri âdeta ordu müfettişliği gibi bir vazifeye muadil telâkki ve tefsir etmiştim. Şark mıntıkasının seferberliğinde nasıl bir kumanda mercii lâzımsa Erzurum Kongresinin hikmet-i akdi olan Şarkî eyaletin bir Ermeni muhtariyetine kalbini veyahut Samsun ve Maraş tarikleri ile ihraç ve tazyik hareket vukuu ile tav'an ve kerhen hükûmet-i merkeziyenin terk ve ihmali vukuunda o zaman Şarkî Anadolu kıt'ası bittabi fiilen müdafaaya başlıyacağı ve neticeye kadar Garbi Anadoludan ayrı düşeceği cihetle böyle bir hakikat-i muhtemele karşısında ise Anadolu ve Rumeli Müdafaa-i Hukuk hey'et-i temsiliyesinin şarka mı garba mı geçeceği yeniden mevzuu bahsolması icabeder ki her halde teşkilât-ı milliyenin ya Şarkta veyahut Garpta başsız ve mercisiz kalacağında şüphe yoktur. İşte bu bedahet karşısındadır ki şarkî vilâyet hey'et-i temsiliyesinin fiilen mevcut ve meşgul ve mes'ul olması icabeder. Artık umum hey'et-i temsiliye içinde mi yoksa ayrı mı bulunmalı veyahut tasvir olunan hakikat-i muhtemele karşısında mahallî başka bir tedbir mi ittihaz edilmeli. O 
+Şimdi mevzubahis ve muhtac-ı hal ve telif görülen iki noktaya gelince: Birisi Şarkî Anadolu Vilâyat-ı Müdafaa-i Hukuk hey'et-i temsiliyesinin yine umum hey'et-i temsiliyeye merbut şartiyle ipkası, diğeri de şarkî Anadolu tâbirinin kaldırılması yani unvanın tebdil edilmemesidir. Bu mevzuların leh ve aleyhinde uzun boylu bir fikir arzedilmiyecektir. Çünkü son günlerdeki muhaberat şüphesiz tahlil buyurulmuş olacaktır. 19-20 gecesi olan izahat-ı âlinizde Şarkî Anadolu hey'et-i temsiliyesinin aynen ipka ve fakat umum hey'et-i temsiliyeye kalbedildiği beyan buyurulmuştu. 19 Eylûl 335 telgrafnamesinden ise bu hey'et-i temsiliyenin artık kalmadığı bildirilmişti ki binnetice (Bel'ü ilga) keyfiyetinin bilfil vukuu görülüyor. Halbuki bu hey'et-i temsiliyenin şarki vilâyet namına hususî bir hüviyetinin muhafazasına şiddetle taraftar bulunuyorlar, bundan nâşidir ki âcizleri âdeta ordu müfettişliği gibi bir vazifeye muadil telâkki ve tefsir etmiştim. Şark mıntıkasının seferberliğinde nasıl bir kumanda mercii lâzımsa Erzurum Kongresinin hikmet-i akdi olan Şarkî eyaletin bir Ermeni muhtariyetine kalbini veyahut Samsun ve Maraş tarikleri ile ihraç ve tazyik hareket vukuu ile tav'an ve kerhen hükûmet-i merkeziyenin terk ve ihmali vukuunda o zaman Şarkî Anadolu kıt'ası bittabi fiilen müdafaaya başlıyacağı ve neticeye kadar Garbi Anadoludan ayrı düşeceği cihetle böyle bir hakikat-i muhtemele karşısında ise Anadolu ve Rumeli Müdafaa-i Hukuk hey'et-i temsiliyesinin şarka mı garba mı geçeceği yeniden mevzuu bahsolması icabeder ki her halde teşkilât-ı milliyenin ya Şarkta veyahut Garpta başsız ve mercisiz kalacağında şüphe yoktur. İşte bu bedahet karşısındadır ki şarkî vilâyet hey'et-i temsiliyesinin fiilen mevcut ve meşgul ve mes'ul olması icabeder. Artık umum hey'et-i temsiliye içinde mi yoksa ayrı mı bulunmalı veyahut tasvir olunan hakikat-i muhtemele karşısında mahallî başka bir tedbir mi ittihaz edilmeli. O
 
-  yeniden muhtac-ı hal ve tetkiktir. Unvana gelince: Birinci nokta ihtiyaç ve hakikate göre kabul ve takdir edildikten sonra kongrenin verdiği umumî unvan için de bizzarur eski namı kendinde baki kalır ve hey'et-i temsiliye ve merkezlerde de mahzursuz bu ismi taşır. Tekrar burada arzederim ki âcizleri hey'et-i merkeziyelerde heyeti temsiliye arasında bir mercii tahlil ve muhabere olmasını hiç arzu etmiyorum; fakat merkezlerin içtihat ve kanaatlerini ve harekât-ı vâklasını mütebayin görünce telif ve teskin cihetini iltizam mecburiyeti oldu ve bu vaziyet ile gerçi pek müşkül bir vaziyette kaldığımı itiraf ile beraber hararetli bir muhabere ve münakaşanın ihdas edeceği mahzurları izaleye ve bir tarz-ı hal ve te'lif bulmağa hadim olacağından müsterihim. Bugün Erzurum hey'et-i merkeziyesinden bir zat müracaat ederek bilmünasebe nizamnamenin vâkı olan tashihatına ve bir iki noktasının da Şarkî Anadolu kongresinin muhafaza etmek istediği hususiyete mugayir olduğunu ve hattâ burada kongre encümenlerinde bin müşkülâtla tadil ve ibka edilen maddelerin Sıvas Kongresince kâmilen ilga veya tashih olunmasına muteriz bulundu.. Tafsilâtını bilmiyorsam da bir kere gaye için vahdet-i müşterek muhakkaktır. Hal böyle iken şekle, nizamnameye, teferruata ait hususatta ısrar buyurulmıyarak nokta-i telif aranmasını işin selâmeti namına pek ziyade rica eylerim.
+ yeniden muhtac-ı hal ve tetkiktir. Unvana gelince: Birinci nokta ihtiyaç ve hakikate göre kabul ve takdir edildikten sonra kongrenin verdiği umumî unvan için de bizzarur eski namı kendinde baki kalır ve hey'et-i temsiliye ve merkezlerde de mahzursuz bu ismi taşır. Tekrar burada arzederim ki âcizleri hey'et-i merkeziyelerde heyeti temsiliye arasında bir mercii tahlil ve muhabere olmasını hiç arzu etmiyorum; fakat merkezlerin içtihat ve kanaatlerini ve harekât-ı vâklasını mütebayin görünce telif ve teskin cihetini iltizam mecburiyeti oldu ve bu vaziyet ile gerçi pek müşkül bir vaziyette kaldığımı itiraf ile beraber hararetli bir muhabere ve münakaşanın ihdas edeceği mahzurları izaleye ve bir tarz-ı hal ve te'lif bulmağa hadim olacağından müsterihim. Bugün Erzurum hey'et-i merkeziyesinden bir zat müracaat ederek bilmünasebe nizamnamenin vâkı olan tashihatına ve bir iki noktasının da Şarkî Anadolu kongresinin muhafaza etmek istediği hususiyete mugayir olduğunu ve hattâ burada kongre encümenlerinde bin müşkülâtla tadil ve ibka edilen maddelerin Sıvas Kongresince kâmilen ilga veya tashih olunmasına muteriz bulundu.. Tafsilâtını bilmiyorsam da bir kere gaye için vahdet-i müşterek muhakkaktır. Hal böyle iken şekle, nizamnameye, teferruata ait hususatta ısrar buyurulmıyarak nokta-i telif aranmasını işin selâmeti namına pek ziyade rica eylerim.
 
 Kâzım Karabekir
 
 Diğer taraftan Erzurum ve Trabzon merkezlerini de teskin etmiştid. Artık asılda ayrılık yoktu. Vaziyetin icabına göre fiilî hareket zaruriydi.
 
-Sıvasla iki umak münakaşamız daha oldu :
+Sıvasla iki umak münakaşamız daha oldu :
 
 (1) Veliaht Padişaha bir lâyiha veriyor. Tarihi 16 Temmuz 335 tir. Bunu memleket gazetesi aynen yazmış. Erzurum ve Trabzon gazeteleriyle de yazılmak üzere 16 Eylûlde heyeti temsiliyeden açık telgrafla da bildirilmişti. Ben de gazetelere verdim. 18 Eylûlde Mustafa Kemal
 
- Paşa hazretleri heyeti temsiliye namına baştan iki satırın tayyedilmesini ve bu suretle bilcümle makamat ve heyeatı merkeziyeye tamimini istediler. Ben bunu iki noktadan muvafık bulmadım : (Biri; açık telgrafla gelmiş, gazeteler yazmış, biz de gazetelere vermişiz, böyle olmasa dahi ya hiç yazmamalı veyahut tahrif etmemeli, tadile hakkımız yoktur. İkincisi harekâtı milliyeye Veliahtın da nasıl gördüğü veya göstermek istediğini milletin bilmesi bilâkis faydalıdır.) Bu mahzurları 19 da heyeti temsiliyeye yazdım. Lâyiha da 21 de gazetelerde aynen neşrolundu. 23 te aldığım 22 tarihli şifre:
+ Paşa hazretleri heyeti temsiliye namına baştan iki satırın tayyedilmesini ve bu suretle bilcümle makamat ve heyeatı merkeziyeye tamimini istediler. Ben bunu iki noktadan muvafık bulmadım : (Biri; açık telgrafla gelmiş, gazeteler yazmış, biz de gazetelere vermişiz, böyle olmasa dahi ya hiç yazmamalı veyahut tahrif etmemeli, tadile hakkımız yoktur. İkincisi harekâtı milliyeye Veliahtın da nasıl gördüğü veya göstermek istediğini milletin bilmesi bilâkis faydalıdır.) Bu mahzurları 19 da heyeti temsiliyeye yazdım. Lâyiha da 21 de gazetelerde aynen neşrolundu. 23 te aldığım 22 tarihli şifre:
 
 Veliahtı saltanat hazretlerinin lâyihalarındaki maruz aksam hakikatte mevcut olmıyan ve betahsis harekâtı milliye aleyhinde yazılmış bir ibare olmak cihetiyle tay lüzumuna tekiden karar verilmişti. İş'aratı ahireleri üzere keyfiyet bir kere daha müzakere olundu. Aleyhimizde yazılmış bir şeyin tayyından hasıl olacak faide mahzuruna galip görüldüğünden kelevvel tayolarak neşrine mesağ verildi. Heyeti Temsiliye namına Mustafa Kemal
 
-(2) Heyeti temsiliyenin 18 ve 21 Eylûl tarihli iki tamimi vardı. Bunun en küçük makamata ve nahiyelere ve kariyelere kadar tamimini istiyorlardı. Hülâsası İstanbul hükûmetinin gayrimeşru işler yaptığı ve yapacağı hakkında izahatla o membadan gelecek beyanata inanılmamasıydı. Birincisinde (Hainlerin yeni bir teşebbüsü caniyanede bulunacakları mevsukan haber alınmıştı.) İkincisinin nihayetinde de (Böyle bir mukateleyi ihzar eden) cümleleri pek mühim şeyler ifade ettiği halde hiç izahat verilmemişti. Her iki mesele hakıknda mütalâamı yazmadan evvel ikinci mesele hakkında 22 Eylûlde heyeti temsiliyeye şunu yazdım : (Trabzon valisine Damat Ferit Paşadan bolşeviklik hakkında gelen şifre üzerine yazılan beyanname geldi: (1) — Bunun nihayetinde muhtemel bir mukateleden bahsolunuyor. Filhakika böyle bir mukatele ihtimali var mı? Yoksa maksat Ali Galip meselesine kıyasen hükûmeti tehdit ve mes'ul etmek mi? Herhangi şık olursa olsun bu kelimenin General Harbord'ta «bir mukatele olacak da bunu bu tarzda önlüyorlar» fikrini hasıl etmesinden bihakkın endişe edilir. Bu kelime yerine tezebzüp veya buna muadil bir kelime konulması taraftarıyım. (2) Bu beyannamenin bilümum kaza ve kurraya kadar
+(2) Heyeti temsiliyenin 18 ve 21 Eylûl tarihli iki tamimi vardı. Bunun en küçük makamata ve nahiyelere ve kariyelere kadar tamimini istiyorlardı. Hülâsası İstanbul hükûmetinin gayrimeşru işler yaptığı ve yapacağı hakkında izahatla o membadan gelecek beyanata inanılmamasıydı. Birincisinde (Hainlerin yeni bir teşebbüsü caniyanede bulunacakları mevsukan haber alınmıştı.) İkincisinin nihayetinde de (Böyle bir mukateleyi ihzar eden) cümleleri pek mühim şeyler ifade ettiği halde hiç izahat verilmemişti. Her iki mesele hakıknda mütalâamı yazmadan evvel ikinci mesele hakkında 22 Eylûlde heyeti temsiliyeye şunu yazdım : (Trabzon valisine Damat Ferit Paşadan bolşeviklik hakkında gelen şifre üzerine yazılan beyanname geldi: (1) — Bunun nihayetinde muhtemel bir mukateleden bahsolunuyor. Filhakika böyle bir mukatele ihtimali var mı? Yoksa maksat Ali Galip meselesine kıyasen hükûmeti tehdit ve mes'ul etmek mi? Herhangi şık olursa olsun bu kelimenin General Harbord'ta «bir mukatele olacak da bunu bu tarzda önlüyorlar» fikrini hasıl etmesinden bihakkın endişe edilir. Bu kelime yerine tezebzüp veya buna muadil bir kelime konulması taraftarıyım. (2) Bu beyannamenin bilümum kaza ve kurraya kadar
 
- neşrü tamimi arzu olunuyor. Memleket ve millet ne bolşeviklikten, ne de Galip beye gelen bu şifreden külliyen bihaberken böyle bir tamimin neşri hiç yoktan bir şüphe ve aksi tesir hasıl etmesinden korkulur. Binaenaleyh yalnız heyeti merkeziyelere ve valilere tamimini kâfi addederim. Bu baptaki kararı ülileri makine başında istirham olunur. 
+ neşrü tamimi arzu olunuyor. Memleket ve millet ne bolşeviklikten, ne de Galip beye gelen bu şifreden külliyen bihaberken böyle bir tamimin neşri hiç yoktan bir şüphe ve aksi tesir hasıl etmesinden korkulur. Binaenaleyh yalnız heyeti merkeziyelere ve valilere tamimini kâfi addederim. Bu baptaki kararı ülileri makine başında istirham olunur.
 
 Kâzım Karabekir
 
-Netice haklı mütalâamın tasvibi olmuştur. 24 Eylûlde heyeti temsiliye Veliahtın lâyıhası ve bu tamimler dolayısiyle bir şikâyette daha bulundum : Ben de herkes gibi tamimlerden haberdar olmaklığım dolayısiyle ne maksada vâkıf olabiliyorum ve nede heyeti temsiliyenin mahzurlu kararlarını önliyebiliyorum. Bir çok münakaşa ve muhabereler yapmağa mecbur oluyorum ve şarkın sükün ve emniyeti derecesini daha yakından görmekle beraber en yakın mes'ul de olduğumdan mahzurlu gördüğüm arzuları da bittabi yapmıyorum.
+Netice haklı mütalâamın tasvibi olmuştur. 24 Eylûlde heyeti temsiliye Veliahtın lâyıhası ve bu tamimler dolayısiyle bir şikâyette daha bulundum : Ben de herkes gibi tamimlerden haberdar olmaklığım dolayısiyle ne maksada vâkıf olabiliyorum ve nede heyeti temsiliyenin mahzurlu kararlarını önliyebiliyorum. Bir çok münakaşa ve muhabereler yapmağa mecbur oluyorum ve şarkın sükün ve emniyeti derecesini daha yakından görmekle beraber en yakın mes'ul de olduğumdan mahzurlu gördüğüm arzuları da bittabi yapmıyorum.
 
 Ali Galip meselesi hallonduysa da (Maraş) ta İngilizlerin bulunmasına rağmen Fransız kıtaatının da (Elbistan) a kadar uzaması ve bu vaziyetin on üçüncü kolordudan da tehlikesi bildirildiğinden süvari müfrezesinin bir müddet daha Harputta bulundurmağı muvafık buldum. Vali Haydar beyden 20 tarihli atideki şifreyi aldım:
 
@@ -1688,7 +1686,7 @@ Ali Galip meselesi hallonduysa da (Maraş) ta İngilizlerin bulunmasına rağmen
 
 Bunları heyeti temsiliyeye yazmakla beraber süvari müfrezesini Ali Galip meselesi hallolunmasına rağmen bir müddet Harput'ta bulundurmağı bu noktadan da münasip buldum.
 
-Pek mühim bir vaziyette para meselesi idi :
+Pek mühim bir vaziyette para meselesi idi :
 
 Heyeti temsiliyenin 18 Eylûldeki tamimini 20 de almıştım:
 
@@ -1696,7 +1694,7 @@ Heyeti temsiliyenin 18 Eylûldeki tamimini 20 de almıştım:
 
 2 — Hususî, şahsî para muamelesi bittabi bu kaideden müstesnadır.)
 
-22 Eylûlde Mustafa Kemal paşa da şifre ile bana şunu yazıyordu :
+22 Eylûlde Mustafa Kemal paşa da şifre ile bana şunu yazıyordu :
 
 Üçüncü kolordunun vaziyeti maliyece pek sıkıntıda bulunduğu, yüz bin lira yardım edilmesini, heyeti temsiliyenin de paraya ihtiyacı mahsusu olduğundan sırf mekasıdı milliyeye sarfedilmek üzere öbür tarafa verilen cephaneye mukabil alınan paradan gönderilmesini rica ederim.) deniliyor.
 
@@ -1718,7 +1716,7 @@ Fr. 11
 
 AMERİKALI GENERAL HARBORD'LA MÜLAKAT
 
-Harput heyeti hakkında 22 Ağustos 919 tarihli (Temps) gazetesinde şu malûmat yazılı idi :
+Harput heyeti hakkında 22 Ağustos 919 tarihli (Temps) gazetesinde şu malûmat yazılı idi :
 
 (Amerika kuvvei seferiyesi erkânıharbiye reisi General Harbord Amerika Reisicumhurundan gelen talimat üzerine Ermenistan ve Maverayı Kafkasyayı teftiş için bir heyet riyasetinde olmak üzere dün Parisi terketmiştir. General Harbord Maverayı Kafkasyadaki teşkilâttan büsbütün başkadır. Bunlar oralardaki bilcümle ahvali tetkik edeceklerdir.) Hakikaten şimdiye kadar aldığımız malûmatta (Amerikalıların Ermenistanda, Gürcistanda vasi mikyasta çocuklara ve kimsesizlere yardım ettikleri ve binlerce çocukları himayelerine alarak besledikleri ve talim ve terbiye ettikleridir. İslâm çocuklarının da bunlar arasında din ve milliyetlerini kaybettikleri ve hıristiyan isimlerile vaftiz edildiklerini) [32] işitiyorduk. Bilhassa
 
@@ -1736,15 +1734,15 @@ Harbord muhtelif sahalardaki canlı hareektleri bir daha gözden geçirdi. Yüks
 
 Lisan bilir birçok zabitleri aralarında görmekten de çok hayret ettiler. İngilizce, Fransızca konuşmalar vakit vakit heyetin kendi aralarında görüşmelerini de mucip oluyordu.
 
-(Türkiyede seyahatimize rağmen Türkleri bugüne kadar tanımamışız, bu müthiş kuvvet), (Türk hanımları evden çıkmazmış, binlerce kadın karşımızda, Amerikalılar sinemalarını görsünler de inansınlar.) cümlelerini 
+(Türkiyede seyahatimize rağmen Türkleri bugüne kadar tanımamışız, bu müthiş kuvvet), (Türk hanımları evden çıkmazmış, binlerce kadın karşımızda, Amerikalılar sinemalarını görsünler de inansınlar.) cümlelerini
 
-  muhtelif âzası takdirlerini gelip gelip bana ve yanımdakilerine anlatıyordu. Program mucibince otomobillerle Erzurumdaki Yakutiye medresesi, Çifte minareler gibi asırlık âbidelerini, içkaleyi, saat kulesini, Ermenilerin yakıp yıktığı yerleri ve canlı müze gibi muhafaza olunan içinde yanmış insanlariyle karşılıklı büyük yanık konakları gezdik. Öğle yemeğini dairemde yedik. Türk ve Amerikan bayraklariyle tezyin olunan gazinamuzdan çok mütehassis oldular. Heyet aralarında kendileri gibi tipte ve lisan bilir zabitlerle yemek yediler. (Piyano, keman, flüt) ten mürekkep zabitan heyetinin oda muzikası yemek bitinceye kadar terennüm etti. Öteden beri âdetim veçhile soframızda başlarımız açık ve tuvaletli idi. (Harbiumumi ve İstiklâl harbi esnasında baş açmağa karargâhlarda dahi müsaade olunmaz, mafevkler itiraz ederdi.) Harbord bir aralı kkulağıma söyledi: (Avrupa orduları karargâhında bulunuyoruz hissini verdiniz. Fakat bu varlığı memleketinizde başka bir yerde görmedik. Temenni ederim ki bulunsun da biz görmüş olmıyalım; fakat General bunda sizin şahsiyetiniz görülüyor. Bununla beraber hudut mıntıkasında gördüklerimiz ve bir Avrupaî sofrada yemek yemek bizde tasavvurunuzun fevkinde bir tesir yaptı. Sizi tebrik ederim.) Cevap verdim: (Gördüğünüz halk, asker ve heyeti zabitan her yerde tabiî aynıdır. Yarın Ermeniler arasına gireceksiniz. Mukayeseye medar olmak için burda belki fazla tezahürat görüyorsunuz. Diğer mıntıkalar ihtiyaç görmemiş olacaklar. Yemekten sonra hükûmete gittik. Bazı ihsari malûmat sorduktan sonra Harbord şu beyanatta bulundu:
+ muhtelif âzası takdirlerini gelip gelip bana ve yanımdakilerine anlatıyordu. Program mucibince otomobillerle Erzurumdaki Yakutiye medresesi, Çifte minareler gibi asırlık âbidelerini, içkaleyi, saat kulesini, Ermenilerin yakıp yıktığı yerleri ve canlı müze gibi muhafaza olunan içinde yanmış insanlariyle karşılıklı büyük yanık konakları gezdik. Öğle yemeğini dairemde yedik. Türk ve Amerikan bayraklariyle tezyin olunan gazinamuzdan çok mütehassis oldular. Heyet aralarında kendileri gibi tipte ve lisan bilir zabitlerle yemek yediler. (Piyano, keman, flüt) ten mürekkep zabitan heyetinin oda muzikası yemek bitinceye kadar terennüm etti. Öteden beri âdetim veçhile soframızda başlarımız açık ve tuvaletli idi. (Harbiumumi ve İstiklâl harbi esnasında baş açmağa karargâhlarda dahi müsaade olunmaz, mafevkler itiraz ederdi.) Harbord bir aralı kkulağıma söyledi: (Avrupa orduları karargâhında bulunuyoruz hissini verdiniz. Fakat bu varlığı memleketinizde başka bir yerde görmedik. Temenni ederim ki bulunsun da biz görmüş olmıyalım; fakat General bunda sizin şahsiyetiniz görülüyor. Bununla beraber hudut mıntıkasında gördüklerimiz ve bir Avrupaî sofrada yemek yemek bizde tasavvurunuzun fevkinde bir tesir yaptı. Sizi tebrik ederim.) Cevap verdim: (Gördüğünüz halk, asker ve heyeti zabitan her yerde tabiî aynıdır. Yarın Ermeniler arasına gireceksiniz. Mukayeseye medar olmak için burda belki fazla tezahürat görüyorsunuz. Diğer mıntıkalar ihtiyaç görmemiş olacaklar. Yemekten sonra hükûmete gittik. Bazı ihsari malûmat sorduktan sonra Harbord şu beyanatta bulundu:
 
 (Amerika, sermayesiyle Türkiyeye yardım etmek ister. Bunu hüsnü kabul edeceğinizi şimdiye kadar görüştüğümüz ricalinizden ve halkınızdan anladık; fakat bu sermayeyi himaye için bir miktar da asker getirmek ister.)
 
-Cevap verdim : (Sermayenizi getirmekle sizler de Türk milleti de menfaat görür. Bunun için bunun mânası vardır. Fakat asker ne olacak, bunun sizce mânası nedir?) Harbord: (Sermayenin hini hacette her hale karşı muhafazâsı için münasip miktar kıtaat) Ben : (Sermayenizi Türklerin yağma etmesinden mi korkuyorsunuz? Yoksa harici bir devletin taarruzundan mı? Eğer Türklerden
+Cevap verdim : (Sermayenizi getirmekle sizler de Türk milleti de menfaat görür. Bunun için bunun mânası vardır. Fakat asker ne olacak, bunun sizce mânası nedir?) Harbord: (Sermayenin hini hacette her hale karşı muhafazâsı için münasip miktar kıtaat) Ben : (Sermayenizi Türklerin yağma etmesinden mi korkuyorsunuz? Yoksa harici bir devletin taarruzundan mı? Eğer Türklerden
 
- korkuyorsanız büyük bir haksızlık ve bizi hiç tanımamaktır. Türk her zaman sözünde durmuştur. Maatteesüf bize verilen sözde duranlar azdır ve bundan biz şimdiye kadar çok kaybettik. Bundan başka Türklerin yağmasını tasavvur ediyorsanız getireceğiniz kuvvetlerin daha evvel ellerinden silâhlarının alınacağını da düşünün. Türkün tarihine bakın! Türke tahakküm edilmiş midir? Asırlarca müstakil yaşamış bir milete askerle hâkim olmak mümkün müdür? Meselâ şu bulunduğunuz Erzuruma hâkim olabilmeniz için en az üç yüzbin süngü lâzımdır. Siz sermayenin kazanciyle asker mi besliyeceksiniz? Bu Türkiyeyi istilâ demektir ki: Buna milyonlar ordusu lâzımdır ve bunun için çok büyük kanlar akar. Siz Türkün sözüne itimat edin! Türkler nazarında Amerikalıların insaniyette en ileri gitmiş bir kavım olduğunu tecelli ettirin. Hürryet ve istiklâlimizi alacak sermaye bizim için ateştir. Harbord : (Hissiyatınızı tebcil ederim. Katiyen mutasavver bir şey ifade etmedim. Memleketinizin saadetini arzu ederim. Maksadım Amerikada maruz kalabileceğim sualler hakkında fikir anlamaktı. Amerika sermayesinin Türkiyeye muaveneti için lâzımı gibi çalışacağım.)
+ korkuyorsanız büyük bir haksızlık ve bizi hiç tanımamaktır. Türk her zaman sözünde durmuştur. Maatteesüf bize verilen sözde duranlar azdır ve bundan biz şimdiye kadar çok kaybettik. Bundan başka Türklerin yağmasını tasavvur ediyorsanız getireceğiniz kuvvetlerin daha evvel ellerinden silâhlarının alınacağını da düşünün. Türkün tarihine bakın! Türke tahakküm edilmiş midir? Asırlarca müstakil yaşamış bir milete askerle hâkim olmak mümkün müdür? Meselâ şu bulunduğunuz Erzuruma hâkim olabilmeniz için en az üç yüzbin süngü lâzımdır. Siz sermayenin kazanciyle asker mi besliyeceksiniz? Bu Türkiyeyi istilâ demektir ki: Buna milyonlar ordusu lâzımdır ve bunun için çok büyük kanlar akar. Siz Türkün sözüne itimat edin! Türkler nazarında Amerikalıların insaniyette en ileri gitmiş bir kavım olduğunu tecelli ettirin. Hürryet ve istiklâlimizi alacak sermaye bizim için ateştir. Harbord : (Hissiyatınızı tebcil ederim. Katiyen mutasavver bir şey ifade etmedim. Memleketinizin saadetini arzu ederim. Maksadım Amerikada maruz kalabileceğim sualler hakkında fikir anlamaktı. Amerika sermayesinin Türkiyeye muaveneti için lâzımı gibi çalışacağım.)
 
 Vali Reşit Paşa ve mevkii müstahkem kumandanı Miralay Kâzım beyin de bulunduğu bu müsahabeden sonra vilâyetten ayrıldık. Bazı yerleri daha dolaştık. Generallerden biri tabya ve kışlaların çokluğunu göstererek: (Bunlar yerine mektep ve fabrika yapsa idiniz. Şimdi memleketiniz böyle fakir değil biizmki gibi zengin olurdu,) dedi.
 
@@ -1764,15 +1762,15 @@ Ermeniler bugün bir politika âletidir, iyi düşünmüyorlar veya Taşnak komi
 
 Bu izahatı şifahen vermekle beraber yazarak verdiğim raporun nihayetine de şunu ilâve ettim.
 
-(Devam eden şu beş ay zarfında hududun öte tarafından kaçıp gelenlerden ve gerekse birçok biçarelerin feryadından anladım ki: Ermeni milletinin içerisinde kök tutmuş çeteciler, kesip yakmakta hâlâ berdevamdırlar ve bunların bu cinayetlerini tasvip ve fakat enzarı beşere aksini göstermek için her tarafta kuvvetli naşiri efkârı da vardır; fakat, itikadımca komitecileri aralarından defetmedikçe ve siyasi entrikalardan uzaklaşmadıkça Ermeni milleti, ne kendisi ve ne de aralarında yaşıyanlar rahat ve emniyet görmiyecektir. Bundan dolayı o milletin tanıdığım efradı masumesine karşı da bir hissi şefkatle acımaktan kendimi alamıyorum; fakat bir âdil elin dünyanın o köşesinde dahi saadetler uyandıracağını 
+(Devam eden şu beş ay zarfında hududun öte tarafından kaçıp gelenlerden ve gerekse birçok biçarelerin feryadından anladım ki: Ermeni milletinin içerisinde kök tutmuş çeteciler, kesip yakmakta hâlâ berdevamdırlar ve bunların bu cinayetlerini tasvip ve fakat enzarı beşere aksini göstermek için her tarafta kuvvetli naşiri efkârı da vardır; fakat, itikadımca komitecileri aralarından defetmedikçe ve siyasi entrikalardan uzaklaşmadıkça Ermeni milleti, ne kendisi ve ne de aralarında yaşıyanlar rahat ve emniyet görmiyecektir. Bundan dolayı o milletin tanıdığım efradı masumesine karşı da bir hissi şefkatle acımaktan kendimi alamıyorum; fakat bir âdil elin dünyanın o köşesinde dahi saadetler uyandıracağını
 
-  müsterih bulunuyorum.)
+ müsterih bulunuyorum.)
 
 Amerikan heyetini akşam (Kars) kapısında teşyi ettik. Büyük memnuniyetle ayrıldılar. Gördüğüm ruhi hal şu idi ki Amerikalılar (Türk - Ermeni) dâvasına hiçbir suretle karşmıyacaklardır. Bugün en çetin bir muharebe günü kadar yoruldum. Fakat kazandığımız zaferi pek büyük gördüm. Şehre avdette belediye reisi Zakir efendi dedi ki Harbord bana bir şey sordu, ben de bir şey söylediim. Ne dersin?
 
 Harbord: Erzurumda Ermeniler Türklerden ziyade imiş, şimdi hiç Ermeni kalmamış!
 
-Belediye reisi : Aham mezarlıklar burada: (Erzurum) un ölüsü de Türk dirisi de!
+Belediye reisi : Aham mezarlıklar burada: (Erzurum) un ölüsü de Türk dirisi de!
 
 Tahsil görmemiş Zakir efendinin bu cevabını çok takdir ettim.
 
@@ -1782,14 +1780,14 @@ MİLLET MECLİSİ NEREDE TOPLANMALI
 
 Damat Ferit Paşa kabinesini düşürmüştük. Fakat İstanbuldan gelen şayialar tehlikeliydi. (Heyeti temsiliye ricalinin kabineye ve yüksek makam ve memuriyetlere getirileceği.) Böyle bir hal işi bizim Anadoluya gelmekliğimizden evvelki vaziyete icra demek olurdu. Ben bunun felâketini arkadaşlarımıza İstanbulda iken anlatmış ve millî bir Anadolu hükûmeti esasını hazırlamak lüzumunu ispat etmiştim. Bu kerre yeniden münakaşaya lüzum yoktu. Erzurum ve Sıvas kongreleri büyük zahmetler ve tehlikeler içinde kurulmuştu. Heyeti temsiliyenin Sıvasta kalarak sulh esasatımızın tebliğine kadar orada kalması emniyet ve maslahat için lâzımdı.
 
-Bir de istiklâlimizi muhil bir karara karşı Erzurum ve Sıvas kongreleri mucibince harekete geçecektik. Henüz meclisi millinin nerede toplanacağı tesbit olunmadan ve daha sükûnet teessüs etmeden heyeti temsiliyeden aldığım bir şiirede heyeti temsiliyenin İstanbula yakın bir mahalle gitmek arzularını yanlış gördüm ve şu mütalâamı yazdım :
+Bir de istiklâlimizi muhil bir karara karşı Erzurum ve Sıvas kongreleri mucibince harekete geçecektik. Henüz meclisi millinin nerede toplanacağı tesbit olunmadan ve daha sükûnet teessüs etmeden heyeti temsiliyeden aldığım bir şiirede heyeti temsiliyenin İstanbula yakın bir mahalle gitmek arzularını yanlış gördüm ve şu mütalâamı yazdım :
 
 HEYETİ TEMSİLİYEYE
 3 Teşrinievvel 335Erzurumdan
 
-Kuvayi Milliyeyi temsil eden heyeli âliyenin, değil Ankaraya hattâ Sıvasın garbına bile geçmemesi 
+Kuvayi Milliyeyi temsil eden heyeli âliyenin, değil Ankaraya hattâ Sıvasın garbına bile geçmemesi
 
- . Çünkü, şarkî vilâyatın Kuvayi Milliyesini teşkil eden heyetin, bütün bütün uzaklaşması, dolayısiyle bu vilâyetlerin teşkilâtsızlığını mucip olacağı gibi, şimdiye kadar pek meşru ve mantıkan idare edilmekte olan harekâtı milliyenin; ötedenberi her bir teşebbüsümüzü fena görmek isteyen düşmanlarımızca bir çetecilik harekâtı gibi göstermeleri maksadı millînin böylece gürültülere boğulması mahzuru mevcuttur. Kabinenin sukutiyle lehülhamt buna hacet kalmadığından ve Kuvayı Milliyenin matlup olan derecei hevazünde muhafazası için heyeti temsiliyenin Sıvastan garba geçmemesi mütalâasında bulunduğumu arzeylerim. 
+ . Çünkü, şarkî vilâyatın Kuvayi Milliyesini teşkil eden heyetin, bütün bütün uzaklaşması, dolayısiyle bu vilâyetlerin teşkilâtsızlığını mucip olacağı gibi, şimdiye kadar pek meşru ve mantıkan idare edilmekte olan harekâtı milliyenin; ötedenberi her bir teşebbüsümüzü fena görmek isteyen düşmanlarımızca bir çetecilik harekâtı gibi göstermeleri maksadı millînin böylece gürültülere boğulması mahzuru mevcuttur. Kabinenin sukutiyle lehülhamt buna hacet kalmadığından ve Kuvayı Milliyenin matlup olan derecei hevazünde muhafazası için heyeti temsiliyenin Sıvastan garba geçmemesi mütalâasında bulunduğumu arzeylerim.
 15. K. Kumandanı
 Kâzım Karabekir
 
@@ -1807,15 +1805,15 @@ VE KUMANDANLAR İÇTİMAI
 
 Van mıntıkasını teftiş için 27 Teşrinievvel 335 te Erzurumdan yola çıkmıştım. 30 Teşrinievvel 335 te Beyazıtta iken M. Kemal Paşa Hz. inden aldığım şifrede heyeti temsiliye ile kolordu kumanlanları bir arada meclisi meb'usanın içtima mahalli ve sair mühim hususatı görüşmek üzere Sıvasta bir içtimaa lüzum görüldüğünü bildirdi. Ve teftişi müteakip derhal Sıvasa hareket ettim. 14 Teşrinisani 335 te Sıvasa vardım. Iki haftalık bir müzakerat neticesini teklifim üzerine imza altına aldık. İşbu üç maddelik karar heyeti temsiliye için bir direktif oldu. Mezkür mukarrerat aynen âtidedir:
 
-1 — Meclisi Millînin İstanbulda içtimaındaki mehazir ve mehalike rağmen, hükûmeti seniyenin hariçte içtimaına ademi muvafakati yüzünden ve memleketi buhrana duçar etmekten içtinaben, İstanbulda içtimaı zarureti kabul edildi. Ancak atideki tedabirin ittihazı lüzumu tekarrür etti :
+1 — Meclisi Millînin İstanbulda içtimaındaki mehazir ve mehalike rağmen, hükûmeti seniyenin hariçte içtimaına ademi muvafakati yüzünden ve memleketi buhrana duçar etmekten içtinaben, İstanbulda içtimaı zarureti kabul edildi. Ancak atideki tedabirin ittihazı lüzumu tekarrür etti :
 
 A — Bilûmum meb'usları vaziyet hakkında tenviriyle münferiden mütalâalarını talep etmek.
 
 B — Mebuslar, İstanbula gitmeden evvel Trabzon, Samsun, İnebolu, Eskişehir ve Edirne gibi mahallerde kısım kısım toplanarak meclisi millinin İstanbulda içtimaına nazaran gerek İstanbulda ve gerek hariçte alınması lâzım gelen emniyet tedabirini ve programımızın esasatını müdafaa edecek kuvvetli bir gurubun vücuda getirilmesi esbabını tezekkür ve teemmül eylemesi.
 
-C — Teşkilât cemiyeti, süratle teşmil ve tarsin için kolordu kumandanlarının mıntıka kumandanları ve 
+C — Teşkilât cemiyeti, süratle teşmil ve tarsin için kolordu kumandanlarının mıntıka kumandanları ve
 
-  rüesası vasıtasiyle delâleti seriai filiyede bulunmaları.
+ rüesası vasıtasiyle delâleti seriai filiyede bulunmaları.
 
 D — Bilcümle rüesayı memurini mülkiyeden her ihtimale karşı teşkilâtı milliyeye sadakatte bulunacaklarına dair söz almak ve kendilerinin vesaiti mevcudeleriyle teşkilâtı cemiyeti taazzuv ettirmeğe sürati tevessüllerini talep etmek.
 
@@ -1823,7 +1821,7 @@ D — Bilcümle rüesayı memurini mülkiyeden her ihtimale karşı teşkilâtı
 
 Meclisi meb'usan, emniyeti mutlaka içinde bulunduğunu teyit ettiği zaman, heyeti temsiliye nizamnamede mevcut salâhiyetine istinaden, umumi Kongreyi içtimaa davet ederek on birinci madde mucibince, cemiyetin alacağı vaziyeti âtiyenin tekarrürünü, kongrenin kararına terkedecektir. Kongrenin mahalli içtimaı ve sureti inikadı, o zamanki ahval ve icabata tâbi olacaktır. Kongrenin davet olunduğu zaman ile inikadı arasında geçecek müddet zarfında heyeti temsiliye, hükûmeti merkeziye ve meclisi meb'usan riyaseti ile mecburiyeti katiye görmedikçe münasebatı resmiyede bulunmaz.
 
-3 — Paris sulh konferansı, hakkımızda menfi bir karar verdiği ve hükûmet meclisi kabul ve tasdik edildiği halde vesaiti seriai münasibe ile iradei milliye bilistimzaç nizamnamede musarrah olan esasatın istihsaline 
+3 — Paris sulh konferansı, hakkımızda menfi bir karar verdiği ve hükûmet meclisi kabul ve tasdik edildiği halde vesaiti seriai münasibe ile iradei milliye bilistimzaç nizamnamede musarrah olan esasatın istihsaline
 
  çalışacaktır. 29 Teşrintevvel 335 Mustafa Kemal, Kâzım Karabekir, Hüseyin Rauf, Husrev, Ali Fuat, Mazhar Müfit, Rüstem, Ömer Mümtaz, Bekir Sami, Ibrahim Süreyya, Hüseyin Selâhattin, Hakkı Behiç, K. 12 Erkânıharbiye reisi Şemsettin, Vasıf.
 
@@ -1837,7 +1835,7 @@ Bunlardan başka işin tatbik sahası düşünülmelidir. Siz meb'usları Ankara
 
 Cihan efkârı umumiyesi de bize müteveccih olur.
 
-Bu mütalâat karşısında teklifim heyeti umumiyece kabul olundu.[36] Heyeti temsiliyeden Rauf bey şu mütalâada bulundu :
+Bu mütalâat karşısında teklifim heyeti umumiyece kabul olundu.[36] Heyeti temsiliyeden Rauf bey şu mütalâada bulundu :
 
 Tasavvurumuz veçhile İstanbul meclisinin başına geleceklerini temin ve teshil için bizzat ben de meclise iltihakımı teklif ediyorum. Harekâtı milliyenin muvaffakiyeti için ben hayatımı bu suretle tehlikeye koyacağım.
 
@@ -1855,7 +1853,7 @@ Damat Feridin yedi maddelik İngiliz mandası hakkındaki muahede suretini heyet
 
  çalıştıklarının kendilerine anlatılarak ikaz edilmelerini söyledim.
 
-Fevzi Paşa hazretlerinin de sükûnetle dinledikleri muhaveremiz şudur :
+Fevzi Paşa hazretlerinin de sükûnetle dinledikleri muhaveremiz şudur :
 
 İlhami bey — Kürt cemiyeti muhterem insanlardır. Malûm ya şimdi miliyet prensibi var. Vilâyatı şarkiyeden Türkler çekilince Ermenileri sokmama kiçin çalışıyorlar.
 
@@ -1871,17 +1869,17 @@ Sivasa hareketimde vekâletime Manastırlı Miralay Kâzım beyi bırakmıştım
 
 9 Kânunuevvel 335 Erzuruma avdetimde Bayburta yakın Hart köyünde Şeyh Eşref namında çılgınca bir müteassıbın peygamber oldum diye başına birçok avene toplayarak üzerine gönderilen jandarma ve askerin silâhlarını alarak zabitlerini hapis ve efradını terhis ettiklerini öğrendim.
 
-Tarihi millimizi vakit vakit lekeleyen ve milli bünyemize iztirap veren irtica hâdiselerinin nasıl çıktığı ve büyüdüğü hakkında bir ibret nümunesi olmak üzere işbu hâdisenin tafsilini faideli buldum :
+Tarihi millimizi vakit vakit lekeleyen ve milli bünyemize iztirap veren irtica hâdiselerinin nasıl çıktığı ve büyüdüğü hakkında bir ibret nümunesi olmak üzere işbu hâdisenin tafsilini faideli buldum :
 
 6 Ağustos 335 te Bayburt kaymakamı Hart nahiye müdürünün ve Bayburt kadısının Şeyh Eşrefin Şiilik telkinatı yaptığı hakkındaki şikâyeti vilâyete geliyor. Vilâyet ehemmiyet vermiyor.
 
-20 Teşrinievvel 335 Hart müdürü sabıkı tekrar 
+20 Teşrinievvel 335 Hart müdürü sabıkı tekrar
 
  bizzat vilâyete gelerek şikâyet ediyor. 26 Teşrinievvel 335 te vilâyet Bayburt kaymakamlığından tahkikat neticesini soruyor. (Kaymakam vekili jandarma yüzbaşısıdır.)
 
 6 Kânunuevvel 335 te kaza müftüsü riyaseti altında hocalardan mürekkep bir heyetle tahkikat yapmak isteniyorsa da müftünün davetine Şeyh Eşref (Hükûmet dinsizdir. Zabitler şer'i şerife riayetsizdir.) diyerek gelmiyor.
 
-8 Kânunu evel 335 te satveti hükûmeti ibraz için gönderilen jandarmalar ve onları takviye eden elli kişilik müfrezeye Şeyh Eşref baskın yaparak silâhlarını alır. Bayburttan sevkolunan takviye kıtaatı görünce şayanı ibret bir hiyle kullanır. Müfreze kumandanına şunu söyler :
+8 Kânunu evel 335 te satveti hükûmeti ibraz için gönderilen jandarmalar ve onları takviye eden elli kişilik müfrezeye Şeyh Eşref baskın yaparak silâhlarını alır. Bayburttan sevkolunan takviye kıtaatı görünce şayanı ibret bir hiyle kullanır. Müfreze kumandanına şunu söyler :
 
 — Bu meselenin aslı daha beş ay evvel nahiye müdüriyle aramızda başlıyan bir geçimsizliktir. Bir düğün alayı camii şerifin yanında davul çaldırıyordu. Camiin yanında davul çalmamalarını söyledim. Fakat nahiye müdürü geldi, bana hakaret etti ve zorla çaldırdı. Ben de günahtır yapmayınız dedim. Beni hükûmete şikâyet etmiş. Cinayet yapmışım gibi üzerime jandarma ve asker gönderdiler. Halk bizi vuracaklar zanniyle korkudan müfrezenin silâhlarını almış silâhlar burada alın. Ben hükûmete mutiim, nereye emrediyorsa gelirim. Üzerime taburlarla asker gönderilmesi revayı hak değildir. Asker beyhude yere yoruldu. Evlerde istirahate geçin. Sabahleyin nereye isterseniz gideriz. Müfreze kumandanı bu sözlerin samimiyetine inanır. Askerlerini evlere üçer beşer dağıtır. Bir kıt'ai muntazıra bırakmaz, emniyet tertibatı da almağa
 lüzum görmez. Zabitler de Şeyh Eşrefin evinin yanında bir evde istirahate geçerler. Halk samimi görünür. Zabitlere ve askerlere yemek çıkarırlar. Fakat gece yarısı her ev misafirlerinin silâhlarını toplar. Zabitlerin bulunduğu mahal hapishane yapılarak kapısına müritlerden nöbetçi dikiliyor. Sabahleyin bu feci manzara karşısında kalan müfrezenin efradı terhis ve zabitlere tecdidi iman ettirilerek, günlerce ibadet ve zikrettirdiler.
@@ -1920,13 +1918,13 @@ Bugün yeni kabine ile makine başında muhabereye devam edilmiştir. Kabine dü
 
 Heyeti Temsiliye namına MUSTAFA KEMAL
 
-İstanbul bizi bir siyasi teşekkül diye propaganda ediyordu. Heyeti temsiliye de İstanbuldan azil ve nasıpları kolorduların birden talep ve nümayişiyle yaptırılıyordu. Gerek İstanbul hükûmetine ve gerekse heyeti temsiliyeye karar ve icraatında düstur olmak üzere şu teklifte bulundum :
+İstanbul bizi bir siyasi teşekkül diye propaganda ediyordu. Heyeti temsiliye de İstanbuldan azil ve nasıpları kolorduların birden talep ve nümayişiyle yaptırılıyordu. Gerek İstanbul hükûmetine ve gerekse heyeti temsiliyeye karar ve icraatında düstur olmak üzere şu teklifte bulundum :
 
 Hasankaleden 5/10/335
 
 MUSTAFA KEMAL PAŞA HAZRETLERİNE
 
-Kuvayi Milliyenin bir cereyanı siyasî olduğu zımnında bulunanlara bu tarzda görmeği emellerine muvafık bulanlara karşı güzel tedbirler ittihazını muvafık bulduğumu arzeylerim, meselâ :
+Kuvayi Milliyenin bir cereyanı siyasî olduğu zımnında bulunanlara bu tarzda görmeği emellerine muvafık bulanlara karşı güzel tedbirler ittihazını muvafık bulduğumu arzeylerim, meselâ :
 
 1 — Milleti azîm zararlara giriftar eden ve âlemi medeniyet nazarında mevkii siyasimizi sarsan Balkan ve harbiumumî seferleri mes'ullerinin sulhün akabinde Divanıâliye verilmeleri esasının talep edildiğini hükûmete ihsas etmek ve bu suretle birkaç mahdut zatın yine bir gün gelip te bakiyyei milleti his ve arzularına göre imha
 
@@ -1942,10 +1940,10 @@ Mustafa Kemal Paşa hazretleri ordu müfettişliğinden istifa ettiği 7-8 Temmu
 
 Mücadele sahasında dahi kolordular takviye olunarak bir cephe ihdası herhalde daha faideli olurdu. Garp cephesinin Kuvayi Milliye haline inkılâbı birçok sergerdelerin türemesine sebep oldu. Millet Meclisi açıldıktan sonra hâdiselerin bu vaziyetin sakatlığını gösterdiğinden tekrar muntazam ordu haline rücu edildi. Fakat bu tahavvülât sergerdelerle muntazam kıtaat arasında şayanı teessür bir takım hâdisatın zuhuriyle neticelendi.
 
-Padişahın kabul ettiği gizli bir muahede metni geldi. İlhami Bey, heyetinin Erzuruma kadar gelerek her tarafa aşılamak istediği fikir ve sair teşebbüslerin mayiteti bu muahede ile büsbütün anlaşıldı :
+Padişahın kabul ettiği gizli bir muahede metni geldi. İlhami Bey, heyetinin Erzuruma kadar gelerek her tarafa aşılamak istediği fikir ve sair teşebbüslerin mayiteti bu muahede ile büsbütün anlaşıldı :
 
 15. KOLORDU KUMANDANLIĞINA
-Zata mahsustur.Sivas 12/12/335 
+Zata mahsustur.Sivas 12/12/335
 
 Zatı şahanenin tasvibine iktiran ve İngiliz murahhaslariyle sabık Sadrıâzam Damat Ferit Paşa arasında tekarrür ve imza olunan 12.9.919 muahedei hafiye sureti bu kerre Dersaadette elde edilmiştir. Teyit ve mevsukiyeti için aslının ele geçmesine çalışılmaktadır. Mezkûr muahedename berveçhiati 7 maddeyi ihtiva eylemektedir.
 
@@ -1969,7 +1967,7 @@ S U R E T
 
 Heyeti Temsiliye namına MUSTAFA KEMAL
 
-İsmet Beyin Anadoluya gönderilmesi için Şevket 
+İsmet Beyin Anadoluya gönderilmesi için Şevket
 
  Turgut ve Cevat Paşalara şifahen olduğu gibi Erzurumdan şifre ile de ricalarda bulunmuştum. 20 Kânunusani 336 da aldığım bu şifre, beni çok memnun etti:
 Mustafa KemalMiralay İsmet
@@ -1998,7 +1996,7 @@ Cevap:
 
 Fakat 22 de Mustafa Kemal Paşa hazretlerinden gelen şifrede İngilizler hükûmete bir nota vererek Harbiye Nazırı ve Erkânı Harbiye Reisini istifaya mecbur ederek İsmet Beyin İstanbula avdetini istediklerini, İsmet Beyin de bilmecburiye avdet ettiğini öğrenerek meyus oldum ve İsmet Beyin İstanbula avdetinin hiç de iyi olmadığını Mustafa Kemal Paşa hazretlerine yazdım.
 
-Erkânı Harbiyei umumiyenin nezaret ve mesuliyeti altında neşrolunan mecmuai askeriyenin 26 Teşrinievvel 385 tarihli nüshasında genç kumandanlara bir taarruz vardı. Bu makaleyi tenkit ederek hayatımız pahasına işe atıldığımız bir zamanda bu gibi yazılara erkânı harbiyei umumiye riyaseti neden müsaade ediyor diye şifreli telgrafla acı yazmıştım. Cevat paşa hazretleri bana hususî mektup olarak şunu yazdı :
+Erkânı Harbiyei umumiyenin nezaret ve mesuliyeti altında neşrolunan mecmuai askeriyenin 26 Teşrinievvel 385 tarihli nüshasında genç kumandanlara bir taarruz vardı. Bu makaleyi tenkit ederek hayatımız pahasına işe atıldığımız bir zamanda bu gibi yazılara erkânı harbiyei umumiye riyaseti neden müsaade ediyor diye şifreli telgrafla acı yazmıştım. Cevat paşa hazretleri bana hususî mektup olarak şunu yazdı :
 
 HUZURU BİRADERLERİNE
 
@@ -2014,7 +2012,7 @@ ERKÂNI HARBİYEİ UMUMİYE REİSİ
 
 CEVAT PAŞA HAZRETLERİNE
 
-Maruzumdur :
+Maruzumdur :
 
 14.11.335 tarihli iltifatı samileri 10.1.336 da kemali şükran ile şeref telâkki olundu. Makamların bir hılat ve libas olduğunu kabul ediyorum. Fakat her önüne gelenin muhterem olduğu kadar da mes'uliyetli olan bu hılatı sırtına alamamasını da pek mühim görüyorum. Bu hıl'atın nikabı namus ve iffetine bürünerek senelerce her varlığımızı emen istibdadı idareyi yeniden vaz ile biçâre milleti büsbütün malûl ve sakat süründürerek kendi saadeti hayatiyelerini temine çalışanlara karşı bir kolordu kumandanı sıfatile hakkı tenkit ve itiraza malik olduğumu zannediyorum. Bu hıl'atın bahsettiği kuvvet ve kudreti suiistimal vatan ve milletimizi mahv ve tahribe çalışanlara karşı yine mevkiim dolayısiyle sükûtu onların şeriki cürüm ve cinayeti olmak addediyorum. Buna rana misal bugün şark ve garbın içinde bulunduğu haldir.
 
@@ -2034,7 +2032,7 @@ Millî Mücadele plânının harekâtı askeriye kısmı evvelâ Şarktaki tehli
 
 Erzurum ve Sivasta dahi bu esasları görüşmüş idik, yani Şarkı ben, Garbı da M. Kemal Paşa hazretleri müdafaa ve temin edecektik. Yalnız bu plânda Şark hareketi bahsi yoktu. Bütün kuvvetlerin dahilde uğraşacağı zikrolunuyordu. Şöyle ki: (M. Kemal Paşa Hazretleri Garp cephesile meşgul iken Sivastaki 3 üncü kolordunun dahili taşkınlıklara ve harici teşebbüslere karşı vazifesi zikredilerek 15 ve 13 üncü kolordulara da bu kolordunun vazifesini mümkün olduğu kadar teshile çalışması bildiriliyordu.)
 
-6 Şubat 336 da M. Kemal Paşa hazretlerinin gönderdiği şifrede ise (Diğer cephelerde bir şey yapmak imkânı yok. Gayri müsait sulh şeraitine karşı müsellehan mukavemet imkânını gösteren Kafkas cephesidir. Türkiye Kafkasyada Bolşevik istilâsını teshil ve onunla tevhidi harekât etmekle Garptan Şarka doğru Anadolu, Suriye, Irak, İran ve Hindistan kapılarını müthiş bir surette açmış olacaktır. Bu açık kapıları kapamak için müttefikan taarruzî harekâtı sevkülceyşiyi yapacak kuvvetleri süratle tedarik edemezler) diye izahatala (Bolşeviklerle Türkler arasını Kafkas milletleri vasıtasile kat etmek plânını bulmuşlardır. Azerbaycan, Ermenistan, Gürcistan belki Şimalî Kafkas hükûmetlerinin istiklâlini tasdik ederek onları celp ettiler. Şimdi Bolşeviklerle vuruşmalarını bir emrivaki yapmak için her suretle teşvik ve takviye etmektedirler. Bundan mâda bizzat kuvvet sevkine de başlamışlardır ki bu kuvvet tesirile hem bolşeviklerle müşademeyi tesri etmek hem de Kafkas milletlerinin gerek Türklerle bolşeviklerin herhangi bir temaslarını men ve murakabe eylemek fikrindedirler. Plân kemali ciddiyet ve istical ile tatbik olunmaktadır. Eğer bu plân muvaffak olur ve Kafkas milletlerinin bize karşı kat'i bir sed vaziyeti almasile memleketimiz mahzur kalırsa Türkiye için icabı mukavemet esasından yıkılmış olur. Ondan sonra mevcudiyeti siyasiyelerini tamamen zayi edebilecek olan Anadolu Türkleri düveli itilâfiye zabitleri kumandası 
+6 Şubat 336 da M. Kemal Paşa hazretlerinin gönderdiği şifrede ise (Diğer cephelerde bir şey yapmak imkânı yok. Gayri müsait sulh şeraitine karşı müsellehan mukavemet imkânını gösteren Kafkas cephesidir. Türkiye Kafkasyada Bolşevik istilâsını teshil ve onunla tevhidi harekât etmekle Garptan Şarka doğru Anadolu, Suriye, Irak, İran ve Hindistan kapılarını müthiş bir surette açmış olacaktır. Bu açık kapıları kapamak için müttefikan taarruzî harekâtı sevkülceyşiyi yapacak kuvvetleri süratle tedarik edemezler) diye izahatala (Bolşeviklerle Türkler arasını Kafkas milletleri vasıtasile kat etmek plânını bulmuşlardır. Azerbaycan, Ermenistan, Gürcistan belki Şimalî Kafkas hükûmetlerinin istiklâlini tasdik ederek onları celp ettiler. Şimdi Bolşeviklerle vuruşmalarını bir emrivaki yapmak için her suretle teşvik ve takviye etmektedirler. Bundan mâda bizzat kuvvet sevkine de başlamışlardır ki bu kuvvet tesirile hem bolşeviklerle müşademeyi tesri etmek hem de Kafkas milletlerinin gerek Türklerle bolşeviklerin herhangi bir temaslarını men ve murakabe eylemek fikrindedirler. Plân kemali ciddiyet ve istical ile tatbik olunmaktadır. Eğer bu plân muvaffak olur ve Kafkas milletlerinin bize karşı kat'i bir sed vaziyeti almasile memleketimiz mahzur kalırsa Türkiye için icabı mukavemet esasından yıkılmış olur. Ondan sonra mevcudiyeti siyasiyelerini tamamen zayi edebilecek olan Anadolu Türkleri düveli itilâfiye zabitleri kumandası
 
  altında müstemleke askerî olarak ordular teşkil edecek ve Kafkasya milletlerinin İtilâf iitaatinde tutulmasını, hem bolşevik istilâsının, durdurulmasını temin için kan dökeceklerdir. Bu halde Düveli itilâfiyeye teslimiyeti mutlaka halinde dahi Türkler içini fedayi nefsetmekten kurtulmak emin değildir.
 
@@ -2042,7 +2040,7 @@ Binaenaleyh Kafkasya seddinin yapılmasını Türkiyenin mahvü katisi proje add
 
 Birinci derecede Kafkasya plânını ve ikinci derecede inhidamı dahiliyi temine muktazi zamanı itilâfiyun ancak zayıf ve mütereddit hükûmetler sayesinde temin edebilirler. Bu suretle kazanılan zamanlardan istifade edilerek itilâfiyun nihayet Türkiyenin muhasarasını ve inhidamı dahilisi tedabirini ikmal edecekler ve ondan sonra maskelerini birden atarak İstanbulda vasi mikyasta tevkifata, mahsur Türkiyenin muhtelif cephelerinde tahşidata ve abluka tedabirine başlıyacaklar ve aynı zamanda hükmü idam mahiyetinde şeraiti sulhiyelerini tebliğ edeceklerdir. İşte 6 Şubat 336 da aleyhimizde tatbik edilmekte olduğunu gördüğümüz plân budur. Bu plânın teşrihi, bizi teveccüh eden tedavir ve vezaifi göstermektedir.
 
-Bu tedabir berveçhiâtidir :
+Bu tedabir berveçhiâtidir :
 
 Şark cephesinde resmî veya gayrî resmi seferberlik yaparak Kafkas seddini arkadan yıkacak tahşidata başlamak, yeni Kafkas hükûmetlerile ve bilhssa Azarbaycan, Dağıstan gibi İslâm hükûmetlerile müstacelen temasa gelerek İtilâf plânına karşı kararlarını ve vaziyetlerini anlamak. Kafkas milletleri bize set olmağa karar verdikleri halde harekâtı taarruziyemizi tevhit için bolşeviklerle anlaşmak ve dahilen teşkilâtı milliyeyi son derece tevsi ve takviye ve esliha ve cephane ve malzememizi vermemek için silâh istimal tmektir. En mühim vazife ise İtilâfın zaman kazanmasına meydan vermemek. Bunu ancak vaziyeti bu suretle muhakeme eden kat'î sahibii bir hükûmet yapabilir. Hinihacette memleketin Anadoludan idaresini mümkün kılacak ihzaratı saireye bilfiil tevessül eylediğini de izhar eyler. Biz bu müsaadeyi iki ay sonra vââki olacağından daha müsait şerait dahilinde ve itilâf
 
@@ -2052,7 +2050,7 @@ Heyeti Temsiliye Namına M. KEMAL
 
 (Mabadi var) diye hâlâ devam eden bu şifreyi biribirinden mühim iki noktadan pek tehlikeli buldum:
 
-1 — İngiliz ricalile görüşüp avdet eden (Lord Gürson) un biraderi (Ravlenson) da bugünlerde aynı izahatı vererek hemen taarruza geçmekliğimi teşvik ediyordu. Bu teşvikin sebebini şöyle bulmuştum: İtilâf devletleri hakkımızdaki sulh muahedenamesini çoktan hazırladıkları halde mütarekenin akabinde imzalatmamalarının sebebini ordumuzu silâhtan tecrit etmeden evvel askerî bir kıyamdan korktukları olduğuna şüphe yoktu. (İzmir) in işgaline rağmen bunun hâlâ da sürüncemede kalmasına sebep Şark ordusunun silâhlarını bırakmaması ve şark halkının müthiş silâhlı olduğu halde beklediği propagandasının tesiri idi. (Ravlenson) mütemadiyen (Paris) teki dörtler meclisine Türk sulhunu tacilen muvaffakıyetsizlikte neticeleneceğini yazmış ve nihayet gidip şifahen de vaziyeti anlatmıştı. Şimdi yeni bir tertiple bizi avlamak isteyeceklerini tabii görüyordum. (Ravlenson) un taarruz teklifleri iki noktadan şayanı nazardı :
+1 — İngiliz ricalile görüşüp avdet eden (Lord Gürson) un biraderi (Ravlenson) da bugünlerde aynı izahatı vererek hemen taarruza geçmekliğimi teşvik ediyordu. Bu teşvikin sebebini şöyle bulmuştum: İtilâf devletleri hakkımızdaki sulh muahedenamesini çoktan hazırladıkları halde mütarekenin akabinde imzalatmamalarının sebebini ordumuzu silâhtan tecrit etmeden evvel askerî bir kıyamdan korktukları olduğuna şüphe yoktu. (İzmir) in işgaline rağmen bunun hâlâ da sürüncemede kalmasına sebep Şark ordusunun silâhlarını bırakmaması ve şark halkının müthiş silâhlı olduğu halde beklediği propagandasının tesiri idi. (Ravlenson) mütemadiyen (Paris) teki dörtler meclisine Türk sulhunu tacilen muvaffakıyetsizlikte neticeleneceğini yazmış ve nihayet gidip şifahen de vaziyeti anlatmıştı. Şimdi yeni bir tertiple bizi avlamak isteyeceklerini tabii görüyordum. (Ravlenson) un taarruz teklifleri iki noktadan şayanı nazardı :
 
 (a) — Kafkas dağlarına henüz bolşevik orduları girmemişti. İngilizlerde çekilmemişti. Ermeni Gürcü kuvvetleri de İngilizlerin emrinde idi. Böyle bir zamanda yapacağım taarruzun felâketle neticeleneceği tabiî idi.
 
@@ -2064,13 +2062,13 @@ Heyeti Temsiliye Namına M. KEMAL
 
 2 — 16 - 29 Teşrinisani 335 te münakaşa, kabul ve imzaladığımız mukarreratın ikinci maddesi mucibince heyeti temsiliye hükûmeti merkeziye ve meclisi mebusan reisile dahi muhabere salâhiyetini haiz değil iken 6 şubatta yani meclisi mebusanın toplandığı henüz bir ay olmadan bir ordunun seferberlik ve tahşidine başlanması, İstanbuldaki heyeti temsiliye âzalarının geri alınması, harici devletlerle taahhüdata girilmesi nasıl kabul olunur? Bizim böyle bir teşebbüsümüz dahilde arkadaşlarımıza karşı imza altındaki taahhüdümüze bile sadakat göstermediğimiz şeklinde telâkki olunarak müthiş bir tefrikaya sebep olmaz mı?
 
-Bu mütalâalardan başka daha Amasya içtimaı sıralarında dahi gösterilen isticale karşıda İtilâf devletleri sebebiyet vermedikçe felâket olacağını mükerreren teklif etmiş ve fikrimi de kabul ettirmiştim. İşte bu mühim mülâhazalarla şu cevabı 14 Şubat 336 da yazdım :
+Bu mütalâalardan başka daha Amasya içtimaı sıralarında dahi gösterilen isticale karşıda İtilâf devletleri sebebiyet vermedikçe felâket olacağını mükerreren teklif etmiş ve fikrimi de kabul ettirmiştim. İşte bu mühim mülâhazalarla şu cevabı 14 Şubat 336 da yazdım :
 
 HEYETİ TEMSİLİYEYE
 
 6 Şubat 336 tarihinde keşide buyrulan mufassal şifreli telgrafnamenin 9 tarihli üçüncü mabadı alındıktan sonra mütebakisi henüz gelmedi. Mahaza bu mülâhazata âmili aslı olan vaziyetler tevazzuh etmekte bulunmasından naşi maruzatı mütekabilem berveçhi atidir.
 
-1 — İtilâf devletlerinin vücuda getirmek istediği Kafkasya seddi ve binnetice memleketimizin her tarafından işgali ve inhidamı dahili mülâhazatı artık tasvir ve 
+1 — İtilâf devletlerinin vücuda getirmek istediği Kafkasya seddi ve binnetice memleketimizin her tarafından işgali ve inhidamı dahili mülâhazatı artık tasvir ve
 
  tasavvur buyurulan şekilde varit olamıyacağını zannederim.
 
@@ -2086,7 +2084,7 @@ HEYETİ TEMSİLİYEYE
 
 15. K. Kumandanı Kâzım Karabekir
 
-Aynı günde M Kemal Paşa hazretlerinden, Bolşeviklerin Kafkasyaya girdikleri ve İtilâf devletlerinin memleketimizi terketmeleri için teşebbüsün tam zamanı olduğu hakkındaki Harbiye Nezaretine ve Heyeti Temsiliyeve yazdığım şifrenin cevabını aldım :
+Aynı günde M Kemal Paşa hazretlerinden, Bolşeviklerin Kafkasyaya girdikleri ve İtilâf devletlerinin memleketimizi terketmeleri için teşebbüsün tam zamanı olduğu hakkındaki Harbiye Nezaretine ve Heyeti Temsiliyeve yazdığım şifrenin cevabını aldım :
 
 ON BEŞİNCİ KOLORDU KUMANDANI KÂZIM
 
@@ -2094,9 +2092,9 @@ KARABEKİR PAŞA HAZRETLERİNE
 
 11 - 12 Şubat tarih ve zata mahsus şifreli telgrafnamei âlileri alındı. Teşekkür ederiz.
 
-Zahirde aleyhlerine istimal ve fakat hakikatta onları istikbal etmek üzere onbeşinci kolordunun daha şimdiden seferber hale vaz'ı hakkında hükümetin İtilâf devletleri nezdinde teşebbüsatta bulunmasına dair mütalâai âliyelerinin iş'ar ve Dağistan ile Azerbaycanda malümulesami zevat ile daha sıkı irtibat tesisi mümkün olup 
+Zahirde aleyhlerine istimal ve fakat hakikatta onları istikbal etmek üzere onbeşinci kolordunun daha şimdiden seferber hale vaz'ı hakkında hükümetin İtilâf devletleri nezdinde teşebbüsatta bulunmasına dair mütalâai âliyelerinin iş'ar ve Dağistan ile Azerbaycanda malümulesami zevat ile daha sıkı irtibat tesisi mümkün olup
 
- olamıyacağı hakkında itayı malûmat buyrulmasını rica ederiz. 
+ olamıyacağı hakkında itayı malûmat buyrulmasını rica ederiz.
 
 Heyeti Temsiliye Namına M. KEMAL
 
@@ -2124,12 +2122,12 @@ Heyeti Temsiliye Namına M. KEMAL
 
 Mevsimsiz ve neticesi felâket olacağı muhakkak olan Kafkas taarruzu macerası bu suretle sükûnet buldu. Fakat Heyeti Temsiliye bu sefer de İstanbul hükûmeti ve Meclisi meb'usana karşı malüm mukarreratımız hilâfıha hareket ettiğimden ve madunlarımla da muharebeye hâlâ devamda bulunduğumdan 23 Şubat 1336 da «Heyeti temsiliyenin Meclisi Milliye karşı makûs ve mütehakkim bir vaziyet almamasını ve madunlarımla da muhabere etmemeleri lüzumunu» yazmak zaruretinde kaldım. Böyle bir zarureti bir kere de Heyeti temsiliye daha Sivasta iken duymuştum. Vakitsiz salâhiyet istimali ve madunlarımla muhabere - Heyeti temsiliyenin şahsiyeti maddiye ve maneviyesini muhafaza hususunda - beni müşkül vaziyette bırakıyordu. Bunun için bir müddet imzalarını imsak etmelerini M. Kemal Paşa hazretlerinden 17 Eylül 335 tarihile de rica etmiştim.
 
-Vaziyeti umumiye ve bundan edilecek istifade hakkında yazdıklarım :
+Vaziyeti umumiye ve bundan edilecek istifade hakkında yazdıklarım :
 
 HARBİYE NEZARETİ HEYETİ TEMSİLİYEYE
 
 KOLORDU KUMANDANLIKLARINA
-Şifre mahlûlü;Erzurum, 22/2/336 
+Şifre mahlûlü;Erzurum, 22/2/336
 
 15.2.3836 tarihli bir malûmata göre evvelce üç vapura irkâben ikinci bir emre intizar eyledikleri 172.336 tarihli
 
@@ -2150,7 +2148,7 @@ Nezarete ve berayi malûmat kolordulara yazılmıştır.
 HARBİYE NEZARETİNE HEYETİ TEMSİLİYEYE
 
 KOLORDU KUMANDANLARINA
-Şifre mahlûlü;Erzurum, 22 - 23/2/336 
+Şifre mahlûlü;Erzurum, 22 - 23/2/336
 
 Doksan üç muharebesinden sonra Ruslar kendileri için her türlü sevkülceyş ve tabiye fevaidini temin edecek biri hudut tayinine muvaffak olmuş ve bizi pek fena bir vaziyette bırakmış oldukları malûmu samileridir. Binaenaleyh; 30.12.335 ve 721 numaralı şifre ile arzettiğim
 
@@ -2178,7 +2176,7 @@ CEREYAN ALEYHİNE TEŞEBBÜSLER
 
  Bunu harbiye nezaretine ve Kolordulara da bildirdim. Her mıntıkada bu tedbir yapılmalıdır). Bu tarzı Harbiye Nezaretine ve umum Kolordulara da yazarak şunu da ilâve ettim. (Tek bir cephane teslim edilmemesi bunun için derhal dahile nakilleri ve bu esnada herhangi bir müdahaleye şedit mukabele olunması lâzımdır.)
 
-26 Şubat 26 Ajansı beni pek müteessir etti: (Konya, Niğde, Nevşehir) ahalisi Kuvayı Milliye aleyhine İstanbula telgraf çekmiş.) Aynı zamanda Konyadaki on ikinci kolordu karargâhında ahenk olmadığı ve kumandan Fahrettin Beyin İstanbula gittiğini de haber aldım. Buna hayret ettim, çünkü 20 Şubat 336 da Harbiye Nezareti şu tamimi göndermişti :
+26 Şubat 26 Ajansı beni pek müteessir etti: (Konya, Niğde, Nevşehir) ahalisi Kuvayı Milliye aleyhine İstanbula telgraf çekmiş.) Aynı zamanda Konyadaki on ikinci kolordu karargâhında ahenk olmadığı ve kumandan Fahrettin Beyin İstanbula gittiğini de haber aldım. Buna hayret ettim, çünkü 20 Şubat 336 da Harbiye Nezareti şu tamimi göndermişti :
 
 (İngilizlerin Anadoluya ve Kafkasyaya asker sevki için Fransa, İtalya, Yunanistana teklifte bulunduğu, İtalyanların reddettikleri ve Trabzon vilâyetine sevk etmek üzere Yunanlıların 30 bin kişi ihzar etmekte oldukları ve dört sınıf askeri silâh altına aldıkları).
 
@@ -2216,7 +2214,7 @@ KUMANDANLIĞINA
 
 (Galatalı miralay Şevket Bey idi)
 
-Aceledir.Erzurum, 28/Şubat/336 
+Aceledir.Erzurum, 28/Şubat/336
 
 Ajanslarda Konya ahalisinin telgrafı ve Biga hâdisesinin neşri ve Kuvayi Milliye aleyhinde cereyanlar zuhuru pek çok dikkatimizi celp ediyor. Dersaadette din perdesi altında yine bir irtica cemiyetinin teşekkül ve bunların Anzavur çetelerile temas ve münasebette ve daha büyük mikyasta bazı tertibatı hafiyeleri işitilmektedir. Zat-ı âlii biraderilerinden hassaten şunu rica ederim ki, hükûmeti merkeziyenin bu irtica hakkındaki kanaat ve buna karşı icraat veya tasavvuratı nedir? Zatıâliniz şahsen bu babta ne dereceye kadar haizi malûmat bulunuyorsunuz? Ve bir de acilen Rauf ve İsmet ve Erzurum mebusu Necati Beylerle seri bir temas yaparak kendilerinin malûmat ve bilhassa ahval ve şeraiti maruzatının sıhhati takdirinde meclisin derecei emniyetini öğrenerek iki güne kadar müsaraaten tenvir buyurmanızı ve bir de on ikinci Kolordu kumandanı Miralay Fahrettin Bey ne suretle Dersaadete gelmiştir. Kolordunun mıntıkası ve hassatan Konya ehemmiyet kespettiği şu sırada mutlaka kumanda başında bulunması lâzım geleceği cihetle zamanı avdetinin tahkik ve inba buyrulmasını hassatan rica ederim efendim.
 
@@ -2224,9 +2222,9 @@ Ajanslarda Konya ahalisinin telgrafı ve Biga hâdisesinin neşri ve Kuvayi Mill
 
 Gelen cevaplardan aldığım intiba tahminlerimin hakikatını bana anlattı. Heyeti Temsiliyeyi de tenvir ettim.
 
-Heyeti Temsiliyeden İstanbul hakkında gelen 4 Mart tarihli şifre şu idi :
+Heyeti Temsiliyeden İstanbul hakkında gelen 4 Mart tarihli şifre şu idi :
 
-İstanbulda teşekkül eden bir cemiyeti fesadiye İngilizlerle müttehiden :
+İstanbulda teşekkül eden bir cemiyeti fesadiye İngilizlerle müttehiden :
 
 1 — Hükûmetin iskatile Ferit paşa ve emsalinden bir hükûmet tesisi,
 
@@ -2239,11 +2237,11 @@ Heyeti Temsiliyeden İstanbul hakkında gelen 4 Mart tarihli şifre şu idi :
 28 Şubatta İstanbulda arkadaşlarımı ben ikaz ederek harekete geçirmiştim bu meyanda İsmet Beyin de Şevket Bey tarafından ikaz olunarak 3 Martta balâdaki malûmatı Mustafa Kemal Paşaya yazdığını öğrendim. Ben mıntıkamda her tarafı zaten lâzımı gibi mütemadiyen tenvir ve irşat ediyordum. Yapılacak iş İstanbuldaki mel'anet ocağı müntesiplerinden bir kaçını bir gece Anadoluya aşırmak ve İstanbulda Meclisi millimizin dağıttıkları anda Ankarada millî hükûmeti ilân için hazırlık yapmaktır. Bunları sekiz Martta Heyeti Temsiliyeye teklif ettim.
 
 HEYETİ TEMSİLİYEYE
-C. 8 Mart 336Erzurum, 10 Mart 336 
+C. 8 Mart 336Erzurum, 10 Mart 336
 
 1 — Ahvali nasıl görüyoruz?
 
-Bütün ecnebi matbuatı ve itlâf hükûmetlerinin etvar ve harekâtı pek sarih gösteriyor ki hakkımızda yapılan imha plânile Meclisi millimizin toplanmasından sonra dahi kemafissabık hatve behatve yürüüyor. Bu plânın hududu asliyesi :
+Bütün ecnebi matbuatı ve itlâf hükûmetlerinin etvar ve harekâtı pek sarih gösteriyor ki hakkımızda yapılan imha plânile Meclisi millimizin toplanmasından sonra dahi kemafissabık hatve behatve yürüüyor. Bu plânın hududu asliyesi :
 
 Evvelâ — Kürdü, hattâ Çerkesi ayırmak, Türkleri birbirine düşürmek, Anadoluyu paylaşmak, en sonra da — Endülüsteki engizisyon mezalimini tatbikle Anadoluda Türklüğü ve İslâmlığı bitiren Rum ve Ermeni gibi kendiliğine sadık kültürler yapmaktır. Bu plânın tatbikini Kuvayi Milliye tehir etti. Bolşevizm galebesi ise bir mani olarak tebellür etti. Bolşeviklerin Kafkası aşmalarile tahassül edecek netice muhayyel olan bu mel'un plânı altüst etti ve değil Türkün belki İslâmın umumî ittihadına sebep olacak korkusu esas plânı ilk fırsata tulikan daha basit bir plân tertip ettirdi. O da Anadolunun Bolşeviklerle ittifakına karşı boğazları ve garbî ve cenubi Anadolu parçalarını elden kaçırmak ve bu suretle bugün Rus milletine tatbike muvaffa koldukları birbirine kavuşturmak plânını tatbik etmek. Yani Anadolu Bolşeviklerle birleşince İngilizden ziyade İngiliz olan mel'unları Türk
 
@@ -2271,7 +2269,7 @@ Ankara, 12/12/336
 
 1 — Kabineye itimat edilmesi hakkındaki fikriniz bizim de mütalâamıza tevafuk ediyor. Ancak yeni kabinenin icraatında muhalifi maksat noktalar görülüp bilâhare bunun önüne geçilemezse meclisin ademi itimat hususunda noktai nazarına iştirâk etmemekle ve Meclisi itimada teşvik eylemekle kabinenin yolsuzluklarına sebebiyet vermiş addedilmez ihtimali vardır. Binaenaleyh kabinenin Meclise mazharı itimat olup olmaması hususunda ekseriyet gurubunda hiçbir mütalâa dermeyan etmiyerek serbest bırakmağı tercih eyliyoruz.
 
-2 — Bolşeviklerle temas ve muhabere için buradan ayrı bir heyet izamına lüzum görüyor musunuz? Heyeti temsiliyenin şarkla teması hususundaki noktai nazarı 
+2 — Bolşeviklerle temas ve muhabere için buradan ayrı bir heyet izamına lüzum görüyor musunuz? Heyeti temsiliyenin şarkla teması hususundaki noktai nazarı
 
  malûmuâlileridir. Bizatiâlileri tarafından görülmesini münasip görmekteyiz. Başka bir mütalâaları varsa iş'arı mercudur.Heyeti Temsiliye Namına M. KEMAL
 
@@ -2289,7 +2287,7 @@ Rauf Beyin şifresi:
 
 2 — Mevsukan istihbar olunduğuna göre (Allenby) mütareke zeyli Yaver ve Reşit Paşalar tarafından Hükûmet namına Tevfik Paşa kabinesi zamanında imza edilmiştir. Ele geçince sureti takdim kılınacaktır.RAUF
 
-Benim endişemi mucip olan bir mesele de hazinedeki mücevheratın ecnebi ve muhtekirlere kaptırılması idi. Bunların Anadoluya nakli hususunu da 11 Martta 
+Benim endişemi mucip olan bir mesele de hazinedeki mücevheratın ecnebi ve muhtekirlere kaptırılması idi. Bunların Anadoluya nakli hususunu da 11 Martta
 
  Heyeti Temsiliyeye yazdım. Sadrâzama söylemiş ise de İtilâfın tarassudu altında bulunduğundan aleyhimize vahim işaeleri mucip olacağından şimdilik kabil olmadığını 15 Martta Heyeti Temsiliyeye bildirdi. Aynı günde şu haberi de verdiler ki, ben 16 Mart sabahı aldım ve müteakiben de İstanbul hâdisesine dair de malûmat verdiler:
 
@@ -2343,9 +2341,9 @@ Bu sözlerimin tesirile, Fevzi Paşa Hazretleri, bugün, müzakeremize iştirâk
 
 İSTANBUL FACİASI ve MİLLİ HÜKUMETİN TULUU
 
-İngilizler her ne şekilde olursa olsun memleketin istinat ettiği Şark ordusunu silâhtan tecrit edemiyeceklerini anlayınca işe kestirme noktadan yürümeğe mecbur oldular: Meclisi Mebusanı bastılar ve Kuvayi Milliyeci mebusları Maltada açtıkları Türkler menfasına yolladılar. Artık maskeler düşmüştü. Bu facianın hazırlandığı daha evvelden görülüyor ve tedbirler alınıyordu. Hattâ (Ravlenson) un kaçırılması ve icabında mukabelei bilmisil olmak üzere tevkifi için tedbirler almıştım. İstanbul faciası üzerine mukabelei bilmisil yapıldı. İtilâf mümessilleri valilere bir tamim göndererek makine başında itaat 
+İngilizler her ne şekilde olursa olsun memleketin istinat ettiği Şark ordusunu silâhtan tecrit edemiyeceklerini anlayınca işe kestirme noktadan yürümeğe mecbur oldular: Meclisi Mebusanı bastılar ve Kuvayi Milliyeci mebusları Maltada açtıkları Türkler menfasına yolladılar. Artık maskeler düşmüştü. Bu facianın hazırlandığı daha evvelden görülüyor ve tedbirler alınıyordu. Hattâ (Ravlenson) un kaçırılması ve icabında mukabelei bilmisil olmak üzere tevkifi için tedbirler almıştım. İstanbul faciası üzerine mukabelei bilmisil yapıldı. İtilâf mümessilleri valilere bir tamim göndererek makine başında itaat
 
-  beklediler. Cevap verilmemesini valilere yazdım Heyeti Temsiliyeye de bildirdim. Ayrıca Heyeti Temsiliyenin millî hükûmet olarak işe başlamasını ve bilcümle mülkî ve askerî makamların da artık milli hükûmete mer but bulunmalarını atideki şifremle heyeti temsiliyeye, umum kumandanlara, vali ve müstakil mutasarrıflara, Urfa, Antep, Maraş mücahitlerine yazdım ki aynen şudur:
+ beklediler. Cevap verilmemesini valilere yazdım Heyeti Temsiliyeye de bildirdim. Ayrıca Heyeti Temsiliyenin millî hükûmet olarak işe başlamasını ve bilcümle mülkî ve askerî makamların da artık milli hükûmete mer but bulunmalarını atideki şifremle heyeti temsiliyeye, umum kumandanlara, vali ve müstakil mutasarrıflara, Urfa, Antep, Maraş mücahitlerine yazdım ki aynen şudur:
 
 T A M İ M
 
@@ -2369,7 +2367,7 @@ C. 163.336 İstanbul vaziyeti henüz tamamen inkişaf ve hükûmetin alacağı �
 
 Kâzım Karabekir
 
-Cevabı :
+Cevabı :
 
 MÜTALAATI ALİYELERİNE TAMAMEN İŞTIRAK
 
@@ -2399,7 +2397,7 @@ Bu arkadaşları lâzımı gibi ikaz için hayli uğraştık. Kendilerine lâzı
 
 Ankara, 25/3/336
 
-İstanbul işgali hâdisesinin Diyarbekir havalisinde Kürtçüleri canlandırdığı Cevdet Beyden bildiriliyor. 
+İstanbul işgali hâdisesinin Diyarbekir havalisinde Kürtçüleri canlandırdığı Cevdet Beyden bildiriliyor.
 
  İntihabata başlamaktan korkuyorlar. Cevdet Beyin malûm zâtı Diyarıbekirde pek muzır bir şekilde tebarüz ediyor. Kendilerine heyetçe yazıldı. Tarafı samilerinden tesci buyurulması münasip olur.
 
@@ -2437,5 +2435,3 @@ Beni getiren zevatla beraber matbaaya geldik. Biraz sonra Recep Zühtü Beyle Ha
 Muhterem okuyucularım, bu tarihi hadisenin tam tafsilâtı böyle bir kaç sahifeye sığmaz. Bu vak'anın çok enteresan taraflarını İnşallah bir gün büyük bir eser halinde takdim edeceğimi vaad ediyorum.
 
 Sinan OMUR
-
-Notlar

@@ -5,7 +5,7 @@ layout: null
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "name": "Habil Özdemir Permanent Digital Archive Architecture Specification",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "inLanguage": ["en", "tr"],
   "author": {
     "@type": "Person",
@@ -16,12 +16,12 @@ layout: null
   "license": "{{ 'https://' | append: 'creativecommons.org/licenses/by/4.0/' }}",
   "core_philosophy": {
     "model": "POSSE (Publish on your Own Site, Syndicate Elsewhere)",
-    "design_goal": "Zero-maintenance, platform-independent, century-scale preservation of long-form essays and short aphorisms without database dependencies or commercial platform lock-in.",
+    "design_goal": "Zero-maintenance, platform-independent, century-scale preservation of 130 public-domain Turkish classical, Ottoman, and historical works (Turkish Law No. 5846) without database dependencies or platform lock-in.",
     "vitrinless_vault_pattern": "The root landing page (README.md) acts strictly as an identity and institutional seal cover rather than a chronological feed, eliminating publishing pressure while exposing full content via /arsiv, feed.xml, llms.txt, and llms-full.txt.",
-    "content_unity": "All entries use identical timestamped filenames regardless of length (from single-sentence aphorisms to multi-thousand-word essays) and carry no social media platform labels to preserve timelessness."
+    "content_unity": "All 130 public-domain works use clean slugified Markdown filenames, preserve authentic historical texts verbatim with primary-source attribution, and carry no decorative bloat."
   },
   "naming_convention": {
-    "pattern": "YYYY-MM-DD-HH-MM-UTC3.md",
+    "pattern": "<slugified-work-title>.md",
     "timezone": "UTC+03:00",
     "zero_padding": "Mandatory two-digit month, day, hour, and minute (01-09 included) for strict lexicographical and chronological sorting.",
     "front_matter_policy": "None required in content files; date, time, title, canonical URL, Open Graph tags, and Schema.org JSON-LD metadata are dynamically derived from the filename by _layouts/default.html."
@@ -29,7 +29,7 @@ layout: null
   "repository_architecture": {
     "_config.yml": "Jekyll configuration enabling jekyll-sitemap and jekyll-seo-tag with Turkish locale (lang: tr) and ORCID/GitHub social identity links.",
     "README.md": "Minimalist root cover displaying GitHub, ORCID, Zenodo DOI, Software Heritage, and /arsiv links.",
-    "arsiv.md": "Auto-generated reverse-chronological directory (/arsiv) preventing orphan-page SEO decay without bloating the root page.",
+    "arsiv.md": "Turkish-alphabetical directory (/arsiv) listing all 130 public-domain works with author/source attribution.",
     "_layouts/default.html": "HTML5 layout template injecting dynamic TDK-formatted Turkish timestamps (DD.MM.YYYY · HH.MM), ISO 8601 dates, Schema.org JSON-LD, Open Graph tags, and feed/LLM discovery links.",
     "_includes/head-custom.html": "Custom head partial injecting JSON-LD structured data and discovery links.",
     "feed.xml": "Unlimited W3C-valid Atom 1.0 full-text syndication feed.",
@@ -66,7 +66,7 @@ layout: null
     {
       "layer": 3,
       "system": "UNESCO Software Heritage",
-      "url": "{{ 'https://' | append: 'archive.softwareheritage.org/browse/origin/directory/?origin_url=https://' | append: 'https://github.com' | append: 'ozdemirhabil/ozdemirhabil.github.io' }}",
+      "url": "https://softwareheritage.org",
       "role": "Universal source-code and text preservation with intrinsic SWHID cryptographic hashes triggered via GitHub Webhooks."
     }
   ]

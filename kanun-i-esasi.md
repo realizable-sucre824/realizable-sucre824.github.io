@@ -1,10 +1,6 @@
-# Kânûn-ı Esâsî
+## Kânûn-ı Esâsî
 
-**Müellif / Kaynak:** Osmanlı Devleti İlk Anayasası (1876) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/K%C3%A2n%C3%BBn-%C4%B1_Es%C3%A2s%C3%AE) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-| 
+Osmanlı Anayasası (1876)
 
 Madde 60 – Heyeti Ayanın reis ve âzası nihayet miktarı Heyeti Mebusan âzasının sülüsü miktarını tecavüz etmemek üzere doğrudan doğruya tarafı hazireti padişahiden nasbolunur.
 
@@ -137,9 +133,3 @@ Madde 117 – Bir maddei kanuniyenin tefsiri lâzım geldikte umuru adliyeye mü
 Madde 118 – Elyevm düsturülamel bulunan nizamat ve teamül ve âdat ilerüde vazolunacak kavanin ve nizamat ile tadil veya ilga olunmadıkça meriyülicra olacaktır.
 
 Madde 119 – Meclisi Umumiye dair olan fi 1-Şevval sene 93 tarihli talimatı muvakkatenin cereyanı ahkâmı yalnız birinci defa içtimâ edecek Meclisi Umuminin müddeti inikadiyesi hitamına kadar olup andan sonra hükmü carî değildir.
-
- | 
-
-Kaynak: Gözübüyük, A. Şeref; Kili, Suna (1985). Türk Anayasa Metinleri: Senedi İttifak'tan Günümüze. İstanbul: Türkiye İş Bankası Kültür Yayınları. s. 31-44
-
-Telif durumu:

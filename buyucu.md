@@ -1,10 +1,7 @@
-# Büyücü
+## Büyücü
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/B%C3%BCy%C3%BCc%C3%BC) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Ömer Seyfettin
 
----
-
-±
 Büyük Selahaddin, kendisinden aman dileyen Kudüs'ü aldıktan sonra hiç durmamıştı. Şam'da "Biraz dinlenelim!" istirhamında bulunan askerine,
 
 — Ömür kısadır. Ecelden emin değiliz! cevabını verdi.
@@ -42,7 +39,7 @@ Ferruhşah gülümsedi. Kaleler almasını, krallar esir etmesini, ordular dağ�
 — Maksatları "Bizi meraktan kurtar!" demektir.
 — Neyi merak ederler?
 — ...
-Ferruhşah, Doğan'ın yıllarca süren sessiz itikâfını, asaletini, gençken medresede kimya ilmiyle hendese ilmine çalıştığını, gayet derin bir âlim olduğunu, şimdi madde ile yanar cisimlerle uğraşıp bilinmeyen şeyler keşfine savaştığını amcasına uzun uzadıya anlattı. Halkın mahiyetini bilmediği şeye kin bağlaması tabii idi. Bu zavallı adam, kırk senedir, merak ettiği bir noktaya ömrünü hasretmişti. İşte onu anlamaya çabalıyordu. Başka bir kabahati yoktu. Fakat Selahaddin, 
+Ferruhşah, Doğan'ın yıllarca süren sessiz itikâfını, asaletini, gençken medresede kimya ilmiyle hendese ilmine çalıştığını, gayet derin bir âlim olduğunu, şimdi madde ile yanar cisimlerle uğraşıp bilinmeyen şeyler keşfine savaştığını amcasına uzun uzadıya anlattı. Halkın mahiyetini bilmediği şeye kin bağlaması tabii idi. Bu zavallı adam, kırk senedir, merak ettiği bir noktaya ömrünü hasretmişti. İşte onu anlamaya çabalıyordu. Başka bir kabahati yoktu. Fakat Selahaddin,
 
 — Canına dokunmayalım. Buradan çekilip gitsin... kararını verdi.
 Vâkıa o da büyüye, sihire inanmazdı. Ama, halkın istemediği bir adamı şehirde bırakmayı, siyasete muhalif görüyordu. En vâhi bir şayia dan kan, kavga, nizâ çıkabilirdi. Ferruhşah, o gün adamlarını ihtiyar Doğan'a gönderdi. Sultanın emrini tebliğ etti. Ertesi sabah, evinin önüne toplanan halk, büyük kapının açıldığını, yedeklerinde birer deve çeken iki ihtiyarın çıktığını gördü. Öndeki beyaz sakallı, kısa boylu, mavi gözlü adam Büyücü Doğan'dı. Birçok kişi ilk defa olarak görüyordu. Arkadaki, kambur hizmetçisi... Onu zaten tanıyorlardı. Savrulan küfürleri, lanetleri duymuyor gibi ikisi de yere bakarak yürüyorlardı. Çöle çıkan caddeden gittiler. Açık kapıdan halk bahçeye üşüştü. Bağırarak evin her tarafını aradılar. Fıçı fıçı neftlerden, şişe şişe renkli sulardan, türlü türlü tozlardan, ne olduğunu anlayamadıkları birtakım cetvellerden, pergellerden, hendese aletlerinden başka bir şey bulamadılar. Hepsini kırdılar, kopardılar, döktüler, dağıttılar, yıktılar. Bir hafta geçmeden Büyücü Doğan unutuldu. Yıllarca onunla korkunç bir kabus, meşum bir birsâm gibi uğraşan Dımışk'ın mustarip ruhu sanki birdenbire rahatladı!
@@ -50,9 +47,9 @@ Vâkıa o da büyüye, sihire inanmazdı. Ama, halkın istemediği bir adamı ş
 🙝🙟
 Ramazanda, ordusu ile Şam'dan çıkan Selahaddin, birkaç hafta sonra Safad'la Kevkeb'i de aman vererek aldı. Oranın ahalisini de Sur'a gönderdi. Beş altı sene içinde Irak'ta, Suriye'de hükmü altına girmeyen bir kale yoktu. Ötede beride kalan mutaassıp güruhu aman istiyor, teslim oluyorlardı. İslamın bu parlak galebelerinden kederlenen Papa'nın yüreğine inmişti. Mukaddes Roma-Cermen İmparatoru ile, Fransız kralı Filip, İngiliz Kralı Rişar... sonra Avrupa'nın bütün namdâr şövalyeleri haç alametleri taktılar. Filip'le Rişar, deniz yolu ile geleceklerdi. Sur, Avrupa'dan hıncahınç gelen imdatlarla o kadar doldu ki... kale bu kalabalığı almadı. Siyah bayraklı hadsiz hesapsız bir ordu Akkâ'ya doğru taştı, fışkırdı. Selahaddin, bu kara tufanın önüne yıkılmaz bir çelik kaya gibi çıktı. Bu kudurmuş canlı dalgaları kırdı. Sahrayı kırmızı, sakin bir denize çevirdi. Evet, birkaç saat içinde düşmanın on bin tanesini öldürdü. Geri kalanları esir etti. Ölüleri nehre attılar. Zira gömmek imkanı yoktu. Her taraf ceset dolmuştu. Nihayetsiz leş yığınlarının kötü kokusu havayı bozdu. Şanlı galip hastalandı. Kulunç illeti onu kımıldanamaz bir ıstırap yumağı haline soktu. Hekimler ölüm nehriyle kaplanmış bu er meydanının hemen terkine lüzum gösterdiler. Selahaddin, Akkâ'daki askerine: "Ben hastalandım, iyi olmak için buradan uzaklaşmaya mecburum. Siz sebat ediniz. Korkmayınız. Yine geleceğim." haberini gönderdi. Dünyayı titreten bu kahraman, sedye içinde kıvrana kıvrana Harube'ye gitti. Meydanı boş bulan mutaassıp Haçlılar, Akkâ'yı bütün kuvvetleriyle karadan, denizden sardılar.
 Bütün kış muharebe ile geçti...
-Mukaddes Roma-Cermen İmparatorunun, ordusu ile Suriye'ye yaklaştığı söyleniyordu. Yaz gelince kulunçları geçen Selahaddin, yatağından kalktı. Atına bindi. Bir dakika durmadı. Cihada koştu. Yine eskisi gibi ordusunu "Tel Kisan" da kurdu. Akk'acirc;'yı saran hesapsız kuvvete her gün hücuma başladı. Haçlılar fütur getirmiyorlardı. Her tarafa istihkâmlar kazmışlar, muhasara ordusundan başka, arkalarını vuran Selahaddin'e karşı da iki büyük ordu kurmuşlardı.
+Mukaddes Roma-Cermen İmparatorunun, ordusu ile Suriye'ye yaklaştığı söyleniyordu. Yaz gelince kulunçları geçen Selahaddin, yatağından kalktı. Atına bindi. Bir dakika durmadı. Cihada koştu. Yine eskisi gibi ordusunu "Tel Kisan" da kurdu. Akkâ'yı saran hesapsız kuvvete her gün hücuma başladı. Haçlılar fütur getirmiyorlardı. Her tarafa istihkâmlar kazmışlar, muhasara ordusundan başka, arkalarını vuran Selahaddin'e karşı da iki büyük ordu kurmuşlardı.
 Artık Akkâ'yı kurtarabilmek ümidi sönüyor gibiydi.
-Frenkler, deniz  yolu ile birçok kavi keresteler getirmişler; kalenin üç köşesine altmış arşın yüksekliğinde, beşer tabakalı üç büyük burç kurmuşlardı. Burçların her tabakasında asker vardı. Gece gündüz kalenin siperlerine ok, ateş yağdırıyorlar, büyük hendekleri dolduruyorlardı. Selahaddin, atıyla muharip saflarının arkasındaki küçük tepeciklerde geziniyor, kalenin etrafında yükselen bu büyük burçlara bakarak dişlerini gıcırdatıyor,
+Frenkler, deniz yolu ile birçok kavi keresteler getirmişler; kalenin üç köşesine altmış arşın yüksekliğinde, beşer tabakalı üç büyük burç kurmuşlardı. Burçların her tabakasında asker vardı. Gece gündüz kalenin siperlerine ok, ateş yağdırıyorlar, büyük hendekleri dolduruyorlardı. Selahaddin, atıyla muharip saflarının arkasındaki küçük tepeciklerde geziniyor, kalenin etrafında yükselen bu büyük burçlara bakarak dişlerini gıcırdatıyor,
 
 — Ah gitti, ah gitti... diyordu.
 Vaâkıa içeriden bu burçların üstüne neft, paçavra filan atıyorlardı. Fakat, hiçbirisi tutuşmuyordu. Selahaddin, şahin gözleriyle kalenin müdafaadaki hareketini görüyor. "Acaba bu tahtalar niçin yanmıyor?" diye düşünüyordu. Bu merakını, o gün tutulan bir esir halletti: "Frenk mühendisleri kulelerin ahşap kısımlarını derilerle kaplamışlar, üstüne sirke, çamur, sonra birtakım yanmaz eczalar sıvamışlardı." Küçük, büyük, harple, amanla şimdiye kadar elli kale alan bu kahraman, sevgili Akkâ'sının can çekişmesine dayanamıyor, geceli gündüzlü, az kuvvetleriyle bu çok düşmana saldırıyordu. Artık iki taraf da fütur getirmek üzereydi. Hırsından kıvranan Selahaddin, bir sabah burçların birisinin tutuştuğunu gördü. Gözlerine inanamadı. Atının üstünde doğruldu. Sağ elini gözlerine siper yaptı. Dikkatle baktı. Arkasındaki muhariplere sordu:
@@ -103,7 +100,3 @@ Sonra sultanın cevabına meydan vermeden döndü. Yüksek sesle hükümdarları
 
 — Yalnız beni bunların elinden kurtar!
 . . . . . . .
-
-## Dipnotlar
-
-## Kaynakça

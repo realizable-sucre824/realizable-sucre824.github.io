@@ -1,8 +1,6 @@
-# Çün Sana Gönlüm Mübtela Düştü
+## Çün Sana Gönlüm Mübtela Düştü
 
-**Kategori:** Niyâzî-i Mısrî şiirleri · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/%C3%87%C3%BCn_Sana_G%C3%B6nl%C3%BCm_M%C3%BCbtela_D%C3%BC%C5%9Ft%C3%BC) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Niyâzî-i Mısrî
 
 Çün sana gönlüm mübtelâ düşdü
 

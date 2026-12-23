@@ -1,10 +1,8 @@
-# Başını Vermeyen Şehit
+## Başını Vermeyen Şehit
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Ba%C5%9F%C4%B1n%C4%B1_Vermeyen_%C5%9Eehit) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Ömer Seyfettin
 
----
-
-Yarın arifeydi. Öbür günkü bayram için hazırlanan beyaz kurbanlar, küçük Grijgal palangasının etrafında otluyorlardı. Karşıda... Yarım mil ötede Toygun Paşa'nın son muhasarasından çılgın kışın hiddeti sayesinde kurtulan Zigetvar Kalesi, sönmüş bir yanardağ gibi, simsiyah duruyordu. Hava bozuktu. Ufku, küflü demir renginde, ağır bulut yığınları eziyor... Sürü sürü geçen kargalar tam hisarın üstünden uçarken sanki gizli bir kara haber götürüyorlarmış gibi, acı acı bağırıyorlardı. Palanga kapısının sağındaki beden siperinde sahipsiz bir gölge kadar sakin duran Kuru Kadı yavaşça kımıldadı; ikindiden  beri rutubetli rüzgarın altında düşünüyor, uzakta, belirsiz sisler içinde süzülen kurşuni kulelere bakıyordu. Bunların hepsi Türklerin elindeydi. Yalnız şu Zigetvar...
+Yarın arifeydi. Öbür günkü bayram için hazırlanan beyaz kurbanlar, küçük Grijgal palangasının etrafında otluyorlardı. Karşıda... Yarım mil ötede Toygun Paşa'nın son muhasarasından çılgın kışın hiddeti sayesinde kurtulan Zigetvar Kalesi, sönmüş bir yanardağ gibi, simsiyah duruyordu. Hava bozuktu. Ufku, küflü demir renginde, ağır bulut yığınları eziyor... Sürü sürü geçen kargalar tam hisarın üstünden uçarken sanki gizli bir kara haber götürüyorlarmış gibi, acı acı bağırıyorlardı. Palanga kapısının sağındaki beden siperinde sahipsiz bir gölge kadar sakin duran Kuru Kadı yavaşça kımıldadı; ikindiden beri rutubetli rüzgarın altında düşünüyor, uzakta, belirsiz sisler içinde süzülen kurşuni kulelere bakıyordu. Bunların hepsi Türklerin elindeydi. Yalnız şu Zigetvar...
 Yıkılmaz bir ölüm seddi halinde "Kızılelma" yolunu kapatıyordu. Sanki bu uğursuz kargalar hep onun mazgallarından taşıyor, anlaşılmaz bir lisanın çirkin küfürlerine benzeyen sesleriyle her tarafı gürültüye boğuyorlardı. Kuru Kadı içini çekti. Sonra "Ah..." dedi. İncecik, sinirli boynunun üstünde bir taş topuz gibi duran çıkık alınlı, iri kafasını salladı. Yeşil sarığını arkaya itti. Islak gözlerini ovuşturdu. Şimdiye kadar, asker olmadığı halde, her muharebeye girmişti. Birkaç bin yeniçeriyle dört beş topu olsa... Bir gece içinde şu kaleyi alıvermek işten bile değildi! Şimdi vâkıa müstakildi. Ne isterse yapabilirdi. Palanganın kumandanı Ahmed Bey, öteki boy beyleriyle beraber Toygun Paşa ordusuna katılıp Kapuşvar fethine gitmişti. Kapuşvar'dan sonra Zigetvar'ı saran ordu, kışın aman vermez zoruyla, zaptı yaza bırakarak Budin'e dönünce, o da askerleriyle tekrar palangasına gelmemiş, Toygun Paşa'nın yanında kalmıştı. Bugün Grijgal'den altı mil uzaktaydı. Palangaya yalnız Kuru Kadı karışıyordu; esmer, zayıf yüzünü buruşturdu: "Palanga, palanga...Amma topu tüfeği kaç kişi?" dedi. Bütün genç muharipleri, Ahmed Bey, beraberinde götürmüştü. Hisardakiler zayıflardan, bekçilerden, hastalardan, ihtiyar sipahilerden ibaretti. Hepsi yüz on üç kişiydi!!! Düşman, galiba öteki palangalardan çekiniyordu. Yoksa burasını bırakmaz, mutlaka almaya kalkardı. Biraz eğildi. İnce yosunlu, soğuk sipere dirseklerini dayadı. Aşağıya baktı. İki üç asker beyaz koyunların arasında dolaşıyordu. Bir tanesi karşısına geçtiği iri bir koçu, başına dokunarak kızdırıyor tos vurduruyordu. Öbürleri elleri silahlarında bu oyunu seyrediyordu. Bağırdı:
 
 — Oynamayın şu hayvanla...
@@ -16,7 +14,7 @@ Askerler, başlarını tepelerinden gelen sese doğru kaldırdılar. Kuru Kadı'
 Askerler koyunları toplamaya başladılar. Kuru Kadı'nın dirsekleri acıdı. Doğruldu. Tekrar Zigetvar'a baktı. Üst tarafındaki göl, kirli bakır bir levha gibi yeri kaplıyordu. Kargalar, havaya boşaltılmış bir çuval canlı kömür ellemeleri gibi karmakarışık geçiyorlar, sükûtu parçalayan keskin, sivri sesleriyle gaklıyorlardı. Kalbinde ağır bir elem duydu. "Hayırdır inşallah..." dedi. Canı o kadar sıkılıyordu ki... Elleri arkasında, başı önüne eğik, bastığı siyah kaplama taşlarına görmez bir dikkatle bakarak yavaş yavaş yürüdü. Derin bir karanlık kuyusunu andıran merdivenin dar basamaklarında kayboldu.
 
 🙝🙟
-... Arife sabahı, herkes uyurken, o, her vakitki gibi yine uyanıktı! Mescit odasının önündeki taş yalakta, iki büklüm, abdestini tazeliyordu. Giden gece, daha gölgeden eteklerini toplayamamıştı. Bahçeye çıkan kapı kemerinde asılı kandil, sönük ziyasıyla, duvarları titretiyordu. 
+... Arife sabahı, herkes uyurken, o, her vakitki gibi yine uyanıktı! Mescit odasının önündeki taş yalakta, iki büklüm, abdestini tazeliyordu. Giden gece, daha gölgeden eteklerini toplayamamıştı. Bahçeye çıkan kapı kemerinde asılı kandil, sönük ziyasıyla, duvarları titretiyordu.
 
 — Hey, çavuşbaşı... Hey!...
 ......
@@ -148,8 +146,5 @@ Kuru Kadı, gittikçe öyle serseri, öyle perişan, öyle berbat oldu ki... Ken
 
 🙝🙟
 On iki sene sonra...
-Zigetvar'ın zaptı akşamı yaralılar toplanırken meşhur kahraman Deli Hüsrev'in —bir gülleyle parçalanmış— naaşı yanında, uzun boylu, ak saçlı, ak sakallı, yeşil cübbeli bir şehit buldular. Kıbleye karşı yüzükoyun uzanmış yatan bu şehidin büyük, yeşil sarığı henüz bozulmamıştı. Üzerinde hiçbir silah yoktu. Yarası, neresinden olduğu belli değildi. Günlerce süren muhâsara esnasında hiç kimse böyle bir adam görmemişti. İnceden inceye tahkîkat yapıldı. Kim olduğu bir türlü anlaşılamadı. 
+Zigetvar'ın zaptı akşamı yaralılar toplanırken meşhur kahraman Deli Hüsrev'in —bir gülleyle parçalanmış— naaşı yanında, uzun boylu, ak saçlı, ak sakallı, yeşil cübbeli bir şehit buldular. Kıbleye karşı yüzükoyun uzanmış yatan bu şehidin büyük, yeşil sarığı henüz bozulmamıştı. Üzerinde hiçbir silah yoktu. Yarası, neresinden olduğu belli değildi. Günlerce süren muhâsara esnasında hiç kimse böyle bir adam görmemişti. İnceden inceye tahkîkat yapıldı. Kim olduğu bir türlü anlaşılamadı.
 O vakit birçok gazilerin "gayp ordusundan imdada gelmiş bir velî" sandıkları bu şehit, acaba, Grijgal hisarının o eski meczup kadısı mıydı?
-
-## Dipnotlar
-Kaynakça: Başını vermeyen şehit

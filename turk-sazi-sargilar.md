@@ -1,8 +1,6 @@
-# Türk Sazı/Sargılar
+## Türk Sazı/Sargılar
 
-**Kategori:** Mehmet Emin Yurdakul şiirleri · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/T%C3%BCrk_Saz%C4%B1/Sarg%C4%B1lar) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Mehmet Emin Yurdakul
 
 Müjdeciler
 
@@ -40,7 +38,7 @@ Ancak yine sen, o perde altında, bir ekmeğe hasrettin.
 
 MARTİN LUTHER
 
-Musa Carullah Efendiye 
+Musa Carullah Efendiye
 
 Evet, o gün, sen Roma’nın o korkunç esrarını anladın;
 
@@ -147,7 +145,7 @@ Buhari-i Şerif gibi Kur’anı da toplattırın.
 
 Eğer bundan ümidiniz fikirleri körletmekse.
 
-Karanlıklar içersinde korkusuzca zulmetmekse 
+Karanlıklar içersinde korkusuzca zulmetmekse
 
 Şunu iyi biliniz ki ey gaddarlar,
 
@@ -353,7 +351,7 @@ Vazifemiz hayvan gibi durmak mı?...
 
 Hayır, hayır... Fedailik gömleğini giyerek.
 
-Yüksek sesle: «Meşrutiyet, yahut ölüm !» diyerek
+Yüksek sesle: «Meşrutiyet, yahut ölüm !» diyerek
 
 Hürriyetin bayrağını açalım,
 
@@ -367,7 +365,7 @@ Bu uğurda kanımızı saçalım!...
 
 Orhun ve Ganj'ın evlâtlarına
 
-Bu âlemde  bir iş yok ki sıkıntısız yapılsın.
+Bu âlemde bir iş yok ki sıkıntısız yapılsın.
 
 Bizi yeşil dallarında imrendiren her yemiş.
 
@@ -459,7 +457,7 @@ Bir intikam saatından çekinmeyen müstebitler?...
 
 Esir millet yaratmayan âdil Allah
 
-Bize dahi: «Kalkın !» dedi:
+Bize dahi: «Kalkın !» dedi:
 
 Elimizde parıldayan keskin silâh
 
@@ -483,7 +481,7 @@ Alınlardan en sönük bir kıvılcımı körletemez.
 
 Esir millet yaratmayan âdil Allah
 
-Bize dahi: «Kalkın !» dedi;
+Bize dahi: «Kalkın !» dedi;
 
 Elimizde parıldayan keskin silâh
 
@@ -661,7 +659,7 @@ Hakikatler ele geçti, sefaletin girdabına inildi;
 
 Talih adı değişerek arzu oldu, sırra ilim denildi.
 
-İlim, İlim !... Bu ses nerden yükselmişse ora mesut olmuştur;
+İlim, İlim !... Bu ses nerden yükselmişse ora mesut olmuştur;
 
 Mazlum arzın hayatını düşünücü alınlarla dolmuştur;
 
@@ -695,7 +693,7 @@ Yoksulluklar: memlekete tehlikedir, hamiyeti ağlatır;
 
 Zira bu hal asil eli bir canavar pençesine döndürür;
 
-Yapacağı yangınlarla mabetlerin çerağını söndürür 
+Yapacağı yangınlarla mabetlerin çerağını söndürür
 
 Ve o melun yarasını yabancılar bayrağıyle bağlatır.
 
@@ -749,7 +747,7 @@ Hakkaniyet: Evet buna, yüreklerde her şeyden çok aşk vardır.
 
 İnsanoğlu istiyor ki, kendisinin bu öz hakkı verilsin;
 
-Doğduğu gün hayatına adanılan saadete erilsin. 
+Doğduğu gün hayatına adanılan saadete erilsin.
 
 İşte size bir son harta!... Bakın bunda yeni yeni şeyler var;
 
@@ -879,7 +877,7 @@ Bu kitaptır: Yürekleri iyilikle besleyen.
 
 «El bağına girme!...» diyen, dost yarasın bağlatan.
 
-Bu anadır: Her öksüze «Yavrum !» diye seslenen;
+Bu anadır: Her öksüze «Yavrum !» diye seslenen;
 
 Nice canlar kardeş eden, birbiriyçin ağlatan!...
 
@@ -1027,7 +1025,7 @@ Herkes senin ocağını gariplere göstersin;
 
 Konuk dolu sofralarla yüreğine zevk dolsun!...
 
- Demirci 
+ Demirci
 
 DEMİR
 
@@ -1153,7 +1151,7 @@ Evet yavrum, bu dünyada sefa sürmek istersen
 
 Sen de örsün hakkını ver, kolda kuvvet var iken:
 
-İşbaşında biri sana: «Kalk gidelim !» diyince,
+İşbaşında biri sana: «Kalk gidelim !» diyince,
 
 Ona de ki: «Bırak beni, şimdi benim iş vaktim;
 
@@ -1521,7 +1519,7 @@ Onun, sağken çalıştığı aziz yerdi: Şu toprak!
 
 Bunlardır ki, çok işleri canla, başla görürler;
 
-Memleketin büyükleri: «Öl! » diyince ölürler;
+Memleketin büyükleri: «Öl! » diyince ölürler;
 
 Bu uğurda ne bir para, ne de bir ad isterler;
 
@@ -1539,7 +1537,7 @@ Varsın, bütün yırtıcılar bir olsun;
 
 Varsın, haçlar intikama çağırsın;
 
-Varsın, bütün yüreklere kin dolsun; 
+Varsın, bütün yüreklere kin dolsun;
 
 Varsın, çanlar «Ölüm!» diye bağırsın!...
 
@@ -1667,7 +1665,7 @@ Benden senin her fedakâr evlâdına yüz bin hürmet!..
 
 BİR GENÇ KIZA
 
-«Beyaz Gölgeler» şairine 
+«Beyaz Gölgeler» şairine
 
 Evet yavrum, musiki fikre kanat verdirir;
 
@@ -2017,7 +2015,7 @@ Demezsin ki: «Bunların içlerinde kimler var?»
 
 Felâkete düşenler, senin için hep insan;
 
-Tehlikeler önünde: «Yardım !» diye haykıran
+Tehlikeler önünde: «Yardım !» diye haykıran
 
 Herkes senin o büyük yüreğini yaralar.
 
@@ -2369,7 +2367,7 @@ Zafer için göğse iman getirir,
 
 En büyüğe ve en güçe saldırtır.
 
-Sarp yollarda: «İleriye !» dedirir.
+Sarp yollarda: «İleriye !» dedirir.
 
 Eğiliniz ey şerefler, ey şanlar,
 
@@ -2710,7 +2708,7 @@ Sizi candan koruyanım.
 Gelin, size Sakarya’nın ırmağından
 Daha soğuk bir pınardan su vereyim;
 Gelin, size babanızın kucağından
-Daha sıcak bağrımda yer göstereyim !...»
+Daha sıcak bağrımda yer göstereyim !...»
 
 **
 
@@ -2864,7 +2862,7 @@ Beyaz, Siyah ve Kırm ızı denizlerin
 
 Burulganlı sularında savaştılar.
 
-** 
+**
 
 Ey hakanım! İki asrın içersinde Kafkasya’dan
 
@@ -2980,7 +2978,7 @@ Cıvıldaşan kuşlar kadar
 
 Bahtiyarız ve serbestiz.
 
-Bizim vakur alnımıza  şeref veren bu hayata
+Bizim vakur alnımıza şeref veren bu hayata
 
 Yeryüzünün altınlan, incileri, hepsi feda!....
 
@@ -3070,7 +3068,7 @@ Bir yabancı çehre var ki, kendisinden hiç hoşlanmam;
 
 Her ne vakit onu görsem, gözlerine bakmış olsam
 
-Bana karşı iki yılan gözü gibi alev saçar; 
+Bana karşı iki yılan gözü gibi alev saçar;
 
 Benim m illî gururuma bir.zehirli yara açar...
 
@@ -3227,13 +3225,3 @@ Bu zayıf kalp, en mağrur alınlan eğiltir.
 O kartala benzer ki, en yangınlı şimşekler
 
 Onun sisli ve korkunç yollarına nur serper.
-
-Bu eser, kültürel öneminden ötürü Türkiye Cumhuriyeti'nde kamuya maledilmiştir ya da 5846 sayılı Fikir ve Sanat Eserleri Kanunu'na göre eserin koruma süresi dolmuştur. Kanun'un 27. maddesine göre:
-
-Koruma süresi eser sahibinin yaşadığı müddetçe ve ölümünden itibaren 70 yıl devam eder.
-
-Sahibinin ölümünden sonra alenileşen (herkesçe bilinir duruma gelen) eserlerde koruma süresi ölüm tarihinden sonra 70 yıldır.
-
-12. maddenin birinci fıkrasındaki hallerde (sahibinin adı belirtilmeyen eserlerde) koruma süresi, eserin aleniyet tarihinden sonra 70 yıldır; meğer ki eser sahibi bu sürenin bitmesinden önce adını açıklamış bulunsun.
-
-İlk eser sahibi tüzelkişi ise, koruma süresi aleniyet tarihinden itibaren 70 yıldır.

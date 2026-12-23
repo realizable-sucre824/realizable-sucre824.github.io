@@ -1,8 +1,6 @@
-# Şu Destanı
+## Şu Destanı
 
-**Müellif / Kaynak:** Anonim Saka Destanı · **Kategori:** Kadim Türk Metinleri · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/%C5%9Eu_Destan%C4%B1) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Anonim (Türk Destanı)
 
 Şu Kalesi; Balasagun yakınlarında, genç bir Hakan olan Şu tarafından yapılmış bir kaleydi. Ne var ki Hakanın sarayı Balasagun'da idi. Kalede ve Balasagun'da, o çağların en güçlü, en büyük ordusu bulunuyordu. Şehir varsıldı. Öyle ki, her gün, Şu Hakanın sarayının önünde, ordu beyleri için 365 nöbet vurulurdu.
 Bu sıralarda, bir ismine de "Zülkarneyn" denilen Makedonya Kralı İskender; ünlü Doğu seferine çıkmış, Ön Asya'dan İran içlerine doğru önüne neresi gelmişse ordusunu yenmiş, ülkesini ellerinden almıştı. İskender, Semerkand'e kadar gelmiş ve burayı da geçip Türklerin yaşadığı ülkelere doğru ilerlemişti.

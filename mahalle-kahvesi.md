@@ -1,12 +1,6 @@
-# Mahalle Kahvesi
+## Mahalle Kahvesi
 
-**Müellif / Kaynak:** Mehmed Âkif Ersoy (1873–1936) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Mahalle_Kahvesi) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-Mehmet Akif Ersoy
-
-4866Mahalle KahvesiMehmet Akif Ersoy
+Mehmed Âkif Ersoy
 
 Kardeşim Hüseyin Avni'ye
 
@@ -112,7 +106,7 @@ Bu kahveler gibi Cennet de müslimîne gedik!
 
 "Hayât-ı âile" isminde bir ma'îşet var;
 
-Sa'âdet ancak odur... Dense hangimiz anlar ?
+Sa'âdet ancak odur... Dense hangimiz anlar ?
 
 Hayât-ı âile dünyâda en safâlı hayat,
 
@@ -260,7 +254,7 @@ Beyaz mı taşları, yâhud siyah mı, hiç sonna!
 
 Hutûtu: Gâyr-i muayyen hudûdu memleketin:
 
-Nazarda haylice idman gerek ki fark etsin ;
+Nazarda haylice idman gerek ki fark etsin ;
 
 Deliklerindeki pislik lebâleb olsa, yine,
 

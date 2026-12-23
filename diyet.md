@@ -1,10 +1,8 @@
-# Diyet
+## Diyet
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Diyet) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Ömer Seyfettin
 
----
-
-Dar kapısından başka aydınlık girecek hiçbir yeri olmayan dükkânında, tek başına, gece gündüz kıvılcımlar saçarak çalışan Koca Ali, tıpkı kafese konmuş terbiyeli bir arslanı andırıyordu. Uzun boylu, iri pençeli, kalın bazulu, geniş omuzlu bir pehlivandı. On senedir bu karanlık in içinde ham demirden dövdüğü kılıç namluları bütün Anadolu'da, bütün Rumeli'de, serhat boylarında büyük bir nâm kazanmıştı. Hatta İstanbul'da bile yeniçeriler, satın alacakları kamaların, saldırmaların, yatağanların üstünde "Amel-i Ali Usta" damgasını arıyorlardı. O, çeliğe "çifte su" vermesini biliyordu. Uzun kılıçlar değil, yaptığı kısacık bıçaklar bile iki kat olur, yine kırılmazdı. "Çifte su vermek", sanatının, yalnız ona özgü bir sırrı idi. Yanına çırak almaz, kimseyle çok konuşmaz, dükkânından dışarı çıkmaz, habire uğraşırdı. Bekardı. Hısımı, akrabası yoktu. Memleketin yabancısıydı. Kılıçtan, demirden, çelikten, ateşten başka laf bilmez, pazarlığa girişmez, müşterileri ne verirse alırdı. Yalnız muharebe zamanları ocağını söndürür, dükkânının kapısını kilitler, kaybolur; muharebeden  sonra meydana çıkardı. Şehirde ona dair birçok hikâyeler söylenirdi. Kimi "cellat elinden kaçmış bir çelebi", kimi "sevgilisi öldüğü için vakitsiz dünyayı terketmiş bir garip" derdi. Siyah şahane gözlerinin yüksek bakışından, kibar tavrından, mağrur sükunundan, düzgün sözlerinden onun öyle sıradan bir adam olmadığı belliydi... Ama kimdi? Nereliydi? Nereden gelmişti? Bunları bilen yoktu. Halk kendisini seviyordu. Şehirde böyle meşhur bir ustanın bulunması herkes için ayrı bir iftihardı. 
+Dar kapısından başka aydınlık girecek hiçbir yeri olmayan dükkânında, tek başına, gece gündüz kıvılcımlar saçarak çalışan Koca Ali, tıpkı kafese konmuş terbiyeli bir arslanı andırıyordu. Uzun boylu, iri pençeli, kalın bazulu, geniş omuzlu bir pehlivandı. On senedir bu karanlık in içinde ham demirden dövdüğü kılıç namluları bütün Anadolu'da, bütün Rumeli'de, serhat boylarında büyük bir nâm kazanmıştı. Hatta İstanbul'da bile yeniçeriler, satın alacakları kamaların, saldırmaların, yatağanların üstünde "Amel-i Ali Usta" damgasını arıyorlardı. O, çeliğe "çifte su" vermesini biliyordu. Uzun kılıçlar değil, yaptığı kısacık bıçaklar bile iki kat olur, yine kırılmazdı. "Çifte su vermek", sanatının, yalnız ona özgü bir sırrı idi. Yanına çırak almaz, kimseyle çok konuşmaz, dükkânından dışarı çıkmaz, habire uğraşırdı. Bekardı. Hısımı, akrabası yoktu. Memleketin yabancısıydı. Kılıçtan, demirden, çelikten, ateşten başka laf bilmez, pazarlığa girişmez, müşterileri ne verirse alırdı. Yalnız muharebe zamanları ocağını söndürür, dükkânının kapısını kilitler, kaybolur; muharebeden sonra meydana çıkardı. Şehirde ona dair birçok hikâyeler söylenirdi. Kimi "cellat elinden kaçmış bir çelebi", kimi "sevgilisi öldüğü için vakitsiz dünyayı terketmiş bir garip" derdi. Siyah şahane gözlerinin yüksek bakışından, kibar tavrından, mağrur sükunundan, düzgün sözlerinden onun öyle sıradan bir adam olmadığı belliydi... Ama kimdi? Nereliydi? Nereden gelmişti? Bunları bilen yoktu. Halk kendisini seviyordu. Şehirde böyle meşhur bir ustanın bulunması herkes için ayrı bir iftihardı.
 
 — Bizim Ali...
 — Bizim koca usta...
@@ -18,7 +16,7 @@ Koca Ali en kalın, en katı demirleri mısır yaprağı gibi incelten, kağıt 
 İşte bugün de sabah namazından beri durmadan on saat uğraşmıştı. Dövdüğü eğri namluyu örsünün yanındaki su fıçısına daldırdı. Ocağının sönmeye başlayan ateşine baktı. Çekici bırakan eliyle terini sildi. Kapıya döndü. Karşıki mescitte hazin hazin akşam ezanı okunuyor; bacasının tepesindeki yuvada leylekler nihayetsiz bir takırtı koparıyorlardı. İkindi abdesti daha duruyordu. Yalnız ellerini yıkadı. Kuruladı. Yenlerini indirdi. Saltasını omzuna attı. Dışarıya çıktı. Kapısını iyice çekti. Kilitlemeye lüzum görmezdi. Uzun meydandan mescite doğru yürüdü... Şehrin kenarındaki bu mütevazi mabede hep fakirler gelirdi. Minaresi sokağa bakan küçük bir pencereydi. Müezzin buradan başını çıkarır, ezanını okurdu.
 Koca Ali mescide girince her vakitkinden fazla bir kalabalık gördü. Daima üç kandil yakılırken bu akşam Ramazan gibi bütün kandiller yanmıştı. Daha namaz safları dizilmemişti. Kapının yanına çöktü. Yanında alçak sesle konuşanların sözlerine istemeye istemeye kulak kabarttı. Konya'dan iki garip derviş geldiğini, yatsı namazına kadar Mesnevî okuyacaklarını duydu.
 Akşam namazı kılınıp bittikten sonra cemaatin bir kısmı çıktı.
-Koca Ali yerinden oynamadı. Zaten biraz başı ağrıyordu. "Mesnevî dinler, açılırım!" dedi. Büyük bir gönül rahatlığı içinde, iki garip dervişin ruhu ürperten nağmeleriyle gaşyoldu. Her âşık gibi onun kalbinde de nihayetsiz bir vecd, bir heyecan, bir galeyan istidâdı vardı. En küçük bir vesileyle coşardı. Mânâsını anlamadığı bu lisanın uhrevî ahengi onun sakin kanını sular altında saklı derin bir girdap gibi kaynattı. Her tarafı sebepsiz bir sarsıntıyla titriyor, sökülmez bir hıçkırık boğazına tıkılır gibi oluyordu. Yatsı namazını kıldıktan sonra mescitten çıkınca, doğru dükkânına giremedi. Yürüdü. Uykusu yoktu. Ilık, yıldızlı bir yaz gecesiydi. Saman uğrusu, sarı altın tozundan nihayetsiz bir bulut gibi göğün bir tarafından öbür tarafına uzanıyordu. Yürüdü, yürüdü. Şehirden mandıralara giden yolun geçtiği tahta köprüde durdu. Kenara dayandı. Geniş derenin dibine akseden yıldızlar, nurdan çakıltaşları gibi parlıyor, şırıldıyordu. Kenarlardaki karanlık top söğütlerde bülbüller ötüyordu. Daldı, gitti. Saatlerce kımıldamadı. Dinlediği nağmelerin, ruhunda kalan ahenklerini işitiyor, tıpkı mescidde gibi gaşyoluyordu. Ansızın arkasından bir ses:  
+Koca Ali yerinden oynamadı. Zaten biraz başı ağrıyordu. "Mesnevî dinler, açılırım!" dedi. Büyük bir gönül rahatlığı içinde, iki garip dervişin ruhu ürperten nağmeleriyle gaşyoldu. Her âşık gibi onun kalbinde de nihayetsiz bir vecd, bir heyecan, bir galeyan istidâdı vardı. En küçük bir vesileyle coşardı. Mânâsını anlamadığı bu lisanın uhrevî ahengi onun sakin kanını sular altında saklı derin bir girdap gibi kaynattı. Her tarafı sebepsiz bir sarsıntıyla titriyor, sökülmez bir hıçkırık boğazına tıkılır gibi oluyordu. Yatsı namazını kıldıktan sonra mescitten çıkınca, doğru dükkânına giremedi. Yürüdü. Uykusu yoktu. Ilık, yıldızlı bir yaz gecesiydi. Saman uğrusu, sarı altın tozundan nihayetsiz bir bulut gibi göğün bir tarafından öbür tarafına uzanıyordu. Yürüdü, yürüdü. Şehirden mandıralara giden yolun geçtiği tahta köprüde durdu. Kenara dayandı. Geniş derenin dibine akseden yıldızlar, nurdan çakıltaşları gibi parlıyor, şırıldıyordu. Kenarlardaki karanlık top söğütlerde bülbüller ötüyordu. Daldı, gitti. Saatlerce kımıldamadı. Dinlediği nağmelerin, ruhunda kalan ahenklerini işitiyor, tıpkı mescidde gibi gaşyoluyordu. Ansızın arkasından bir ses:
 
 — Kimdir o?...
 Diye bağırdı.
@@ -54,7 +52,7 @@ Bunlar şehir subaşısının adamları, dizdarlardı. Kol geziyorlardı. Ne cev
 Koca Ali yine cevap vermedi. Dizdarlar onun namuslu bir adam olduğunu biliyorlardı. Hırpalamadılar. Yalnız:
 
 — Haydi yerine git, dolaşma... dediler.
-Geldiği yollardan hızlı hızlı dönen Koca Ali, ruhunda demin dinlediği ahengi tekrarlıyordu. 
+Geldiği yollardan hızlı hızlı dönen Koca Ali, ruhunda demin dinlediği ahengi tekrarlıyordu.
 Bülbüller keskin keskin ötüyor, uzaktan mandıraların köpekleri havlıyorlardı. Sokakta hiç kimseye rastgelmedi. Dükkânının önüne gelince durdu. Bacasının üstündeki leylek uyumamış, kefenli bir hayal gibi ayakta duruyordu. Kapısı aralıktı. Çıkarken sıkı sıkıya kapadığını hatırladı:
 
 — Tuhaf, rüzgâr açmış olacak!...
@@ -67,7 +65,7 @@ Sıçrayarak uyandı. Kapısı vuruluyordu. Uyku sersemliğiyle:
 — Kim o? diye haykırdı.
 — Aç çabuk.
 . . . . .
-Sabah olmuştu. Kapının aralıklarında bembeyaz ziya çizgileri parlıyordu. O hiç böyle dalıp kalmaz, güneş doğmadan uyanırdı. Doğruldu. Musandıradan atladı. Ayakkabılarını bulmadan yürüdü. Hızla sürmeyi çekti. Birdenbire açılan kapının, dükkânı dolduran aydınlığı içinde, palabıyıklı, yüksek kavuklu dizdarbaşıyı gördü. Arkasında keçe külâhlı, çifte hançerli genç yamakları da duruyorlardı. "Ne var?"  gibi yüzlerine baktı. Dizdarbaşı:
+Sabah olmuştu. Kapının aralıklarında bembeyaz ziya çizgileri parlıyordu. O hiç böyle dalıp kalmaz, güneş doğmadan uyanırdı. Doğruldu. Musandıradan atladı. Ayakkabılarını bulmadan yürüdü. Hızla sürmeyi çekti. Birdenbire açılan kapının, dükkânı dolduran aydınlığı içinde, palabıyıklı, yüksek kavuklu dizdarbaşıyı gördü. Arkasında keçe külâhlı, çifte hançerli genç yamakları da duruyorlardı. "Ne var?" gibi yüzlerine baktı. Dizdarbaşı:
 
 — Ali Usta, dükkânı arayacağız! dedi.
 Koca Ali şaşkınlıkla sordu:
@@ -87,7 +85,7 @@ Koca Ali, kamaşan gözleriyle kapısının temiz eşiğine baktı. Hakikaten el
 Koca Ali yine verecek bir cevap bulamadı. Önüne baktı:
 
 — Arayın...
-Diye geri çekildi. Dizdarla yamakları dükkâna girdiler. Örsün yanından geçen yamaklardan biri haykırdı: 
+Diye geri çekildi. Dizdarla yamakları dükkâna girdiler. Örsün yanından geçen yamaklardan biri haykırdı:
 
 — Ay! İşte, işte...
 — !..
@@ -100,7 +98,7 @@ Koca Ali gayr-i ihtiyarî, dizdarın baktığı tarafa gözlerini çevirdi. Yeni
 — Ya kim koydu?
 — Bilmiyorum.
 . . . . . .
-Koca Ali zaten çok lakırdı söyleyemezdi. Subaşının karşısına çıkartıldığı zaman da, gece geç vakit köprünün üstünde ne aradığını anlatamadı. Dizdarların bulduğu bütün deliller aleyhine çıkıyordu. Budak Bey'in yeni sattığı beşyüz koyun ücreti de  mandıradan çalınmıştı. İki kuvvetli hırsız, bekçi çobanı sımsıkı bağlamışlardı. Sonra canını çıkarıncaya kadar dövmüşler, hatta işkence için bir kolunu da kırmışlardı. Ertesi gün hâkimin  huzurunda bu çoban, hırsızın birini Koca Ali'ye benzettiğini söyledi. Gece geç vakte kadar dükkânına gelmemesi, derinin dükkânda, para keselerinden birinin kapısı önünde bulunması, Koca Ali'nin ithamına kâfi geldi. Ne kadar inkâr etse hırsızlığı te'vil götürmüyordu. Zaten hükümetçe nereden geldiği, nereli olduğu da belli değildi.
+Koca Ali zaten çok lakırdı söyleyemezdi. Subaşının karşısına çıkartıldığı zaman da, gece geç vakit köprünün üstünde ne aradığını anlatamadı. Dizdarların bulduğu bütün deliller aleyhine çıkıyordu. Budak Bey'in yeni sattığı beşyüz koyun ücreti de mandıradan çalınmıştı. İki kuvvetli hırsız, bekçi çobanı sımsıkı bağlamışlardı. Sonra canını çıkarıncaya kadar dövmüşler, hatta işkence için bir kolunu da kırmışlardı. Ertesi gün hâkimin huzurunda bu çoban, hırsızın birini Koca Ali'ye benzettiğini söyledi. Gece geç vakte kadar dükkânına gelmemesi, derinin dükkânda, para keselerinden birinin kapısı önünde bulunması, Koca Ali'nin ithamına kâfi geldi. Ne kadar inkâr etse hırsızlığı te'vil götürmüyordu. Zaten hükümetçe nereden geldiği, nereli olduğu da belli değildi.
 Sol kolunun kesilmesine karar verildi.
 Koca Ali, bu kararı duyunca ömründe ilk defa olarak sarardı. Dudaklarını ısırdı. Karara rızadan başka çare yoktu... Sendeleyerek ayağa kalktı. Hâkime dik bir sesle:
 
@@ -111,7 +109,7 @@ Diye rica etti. bu ömründe ilk ricasıydı. Fakat ihtiyar hâkim çok adildi:
 — ...
 . . . . . .
 Koca Ali'nin kolu kafasından çok kıymetliydi. Çeliğe "çifte su"yu bu iki kol sayesinde veriyor, bu iki el sayesinde serhadlerde dövüşen binlerce gaazîlere çelik kalkanları kıran, ağır zırhları yırtan, demir tolgaları ikiye biçen tüy gibi hafif kılıçlar yetiştiriyor, yok pahasına, pîr aşkına çalışıyordu.
-Onu, Ağa kapısında dizdarların odası altına kapattılar. Kısas gününü burada bekliyor, hıç sesini çıkarmıyor, çolak kalınca örsünün başında çekiç vuramayacağını düşünerek, mâbudu ölen  bir mümin matemini duyuyordu. Kolunun diyetini verecek on parası yoktu... Şimdiye kadar para için çalışmamıştı.
+Onu, Ağa kapısında dizdarların odası altına kapattılar. Kısas gününü burada bekliyor, hıç sesini çıkarmıyor, çolak kalınca örsünün başında çekiç vuramayacağını düşünerek, mâbudu ölen bir mümin matemini duyuyordu. Kolunun diyetini verecek on parası yoktu... Şimdiye kadar para için çalışmamıştı.
 ...Bütün şehir halkı, Koca Ali gibi mahir bir ustanın kolu kesileceğine acıdı. Bu kadar yakışıklı, mert, çalışkan, kuvvetli, güzel bir adamın ölünceye kadar sakat sürünmesine en duygusuz vicdanlar bile dayanamıyordu.
 İşte herkes onu seviyordu.
 Sipâhîler kendilerine pek ucuz kılıç döven bu adamı kurtarmaya sözleştiler. Şehrin en büyük zengini Hacı Mehmed'e müracaat ettiler; bu adam Karun kadar mal sahibi olduğu halde son derece hasisti. Hâlâ şehrin pazar yerinde küçük bir dükkânda kasaplık yapıyordu. Düşündü, taşındı; nazlandı. Suratını ekşitti. Başını salladı. Ama sipâhîlerle hoş geçinmek lazımdı.
@@ -146,7 +144,7 @@ Fakat bu herifin ikide bir de bu yaptığını başa kakmasına tahammül... Öl
 Hacı Kasap'a köle olduğunun tam haftasıydı. Günlerden Cuma idi. Yine erkenden mandıraya gitmiş, koyunları getirmiş, salhânede yüzmüş, dükkandaki çengellere asmıştı. Tezgahın solundaki büyük, yağlı siyah taşta satırları biliyor, yine "Ne yapacağım, ne yapacağım?" diye düşünüyor, dudaklarını ısırıyordu. Daha efendisi gelmemişti. Satırları bitirince, büyük bıçakları bilemeye başladı. "Ne yapacağım, ne yapacağım?" hülyasına öyle dalmıştı ki... Kasabın geldiğini duymadı. Ansızın uğursuzun boğuk sesi yüreğini ağzına getirdi:
 
 — Ne yapıyorsun be?...
-Döndü. Efendi köşesinde oturmuş, çubuğunu tüttürüyordu: 
+Döndü. Efendi köşesinde oturmuş, çubuğunu tüttürüyordu:
 
 — Bıçakları biliyorum, dedi.
 — Hay tembel miskin hay!... Sabahtan beri ne yaptın?

@@ -1,8 +1,6 @@
-# Cemiyet-i Müderrisin Beyannamesi
+## Cemiyet-i Müderrisin Beyannamesi
 
-**Müellif / Kaynak:** Cemiyet-i Müderrisîn (1919) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Cemiyet-i_M%C3%BCderrisin_Beyannamesi) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Cemiyet-i Müderrisîn (1919)
 
 ANADOLU’nun muhterem ve masum ahâlisi!
 TEÂLÎ-İ İSLÂM

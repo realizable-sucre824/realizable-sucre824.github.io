@@ -1,8 +1,6 @@
-# Teşkîlât-ı Esâsîye Kanunu
+## Teşkîlât-ı Esâsîye Kanunu
 
-**Kategori:** Teşkîlât-ı Esâsîye Kanunu · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Te%C5%9Fk%C3%AEl%C3%A2t-%C4%B1_Es%C3%A2s%C3%AEye_Kanunu) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+1921 Anayasası
 
 Madde 1 – Hâkimiyet, bilâ kaydü şart Milletindir. İdare usulü halkın mukadderatını bizzat ve bilfiil idare etmesi esasına müstenittir. Türkiye Devletinin şekli Hükûmeti, Cumhuriyettir.
 
@@ -21,5 +19,3 @@ Madde 7 – Ahkâmı şer'iyenin tenfizi, umum kavaninin vâz'ı, tadili, feshi 
 Madde 8 – Büyük Millet Meclisi hükûmetinin inkısam eylediği devairi kanunu mahsus mucibince intihap kerdesi olan vekiller vasıtasiyle idare eder. Meclisi icraî hususat için vekillere veche tâyin ve ledelhace bunları tebdil eyler.
 
 Madde 9 – Büyük Millet Meclisi Heyeti Umumiyesi tarafından intihap olunan reis bir intihap devresi zarfında Büyük Millet Meclisi Reisidir. Bu sıfatla Meclis namına imza vaz'ına ve Heyeti Vekile mukarreratını tasdika salâhiyettardır. İcra Vekilleri Heyeti içlerinden birini kendilerine reis intihap ederler. Ancak Büyük Millet Meclisi Reisi Vekiller Heyetinin de reisi tabiisidir.
-
-İdare

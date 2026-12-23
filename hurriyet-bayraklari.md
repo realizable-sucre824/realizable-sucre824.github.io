@@ -1,8 +1,6 @@
-# Hürriyet Bayrakları
+## Hürriyet Bayrakları
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/H%C3%BCrriyet_Bayraklar%C4%B1) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 ...O akşam Demirhisar'dan Cuma-yi Bâlâ'ya geç ve yorgun gelmiştim. Gündüz hava pek sıcaktı. Başağrısı bana eski ve pis otelin aç tahtakurularını bile duyurmadı. Fakat sabahleyin zurna ve davul seslerine karışan naralar, türküler beni uyandırdı. Gözlerimi açtım. Tozlu ve soluk kırmızı perdelerden yakıcı bir güneş taşıyor, bütün odayı dolduruyordu. Gerinirken yalancı inkılâbımızın, bu kansız ve hakikatte ancak mânâsız alkış tufanlarından ibaret olan zavallı düzme Türk inkılâbının ikinci senesi olduğunu hatırladım. Evet bugün milli bir bayramdı! "Lâkin, acaba hangi milletin bayramı?" diye düşünerek kalktım. Pencereye yaklaştım. Dışarıda karmakarışık bir kalabalık dalgalanarak, kaynaşarak akıp gidiyordu. Karşıki çürük tahta peykeli Ulah ve Bulgar dükkânları açıktı. Sahipleri bu diyara yeni gelmiş hâkim yabancılar gibi önlerinden geçen sırma cepkenli Türk delikanlılarına gülümseyerek bakıyorlardı. Bu "On Temmuz" alayı, bu nümâyiş hakikaten seyre layıktı. Yüzümü yıkamayı sonraya bırakarak sandalyeyi çektim. Camı açtım ve oturdum. Biraz ileride Yahudinin Kızlı Kahvesi'ndeki gramofon bu hareket ve nümâyişlerden haberi varmış gibi bütün kuvvetiyle, eskisinden ziyâde bir gürültü çıkararak haykırıyor; uzaktan, el şakırtılarıyla ve "Yaşasın!" feryatlarıyla, uğuldayan bir mızıka sesi yaklaşıyordu. Cuma-yi Bâlâ piyade alayından bir müfreze, tebrik için hükümete gidiyordu. Binbaşı —kır saçlı, esmer ve saf çehreli bir adam— beyaz atının üzerinde şaşırmış bir gelin gibi sallanarak ve önüne bakarak gidiyor, arkasından dörder dörder gelen ezeli acemiler, amirleri gibi önlerine bakarak, mızıkanın çaldığı;
 
@@ -89,7 +87,7 @@ Parmağıyla bin metre kadar ilerde, uçurumlu bir yarın kenarındaki küçük 
 Dikkat ediyor, dikkatli dikkatli bakıyordum. Köyün orta yerindeki bir binada kırmızı bayraklar asılmış duruyordu! Gözlerime inanamıyordum:
 
 — Acaba bunlar hürriyet bayrakları mı?
-Dedim. Mülazım taştı. Taşmadı; âdeta fışkırdı. 
+Dedim. Mülazım taştı. Taşmadı; âdeta fışkırdı.
 
 — Körsünüz azizim, bakar körsünüz. Nafile zahmet edip bakmayınız. Hakikatler görmek istidâdı sizde yok. Hâlâ şüphe mi ediyorsunuz? Evet bunlar hürriyet bayraklarıdır. Şu dağ başında kaybolmuş Osmanlı-Bulgar köycüğü On Temmuzu takdis ediyor. İnanmıyor musunuz? Onlar Osmanlı değil midir? Yarın Osmanlı vatanına düşmanlar hücum ettiği vakit sizden evvel onlar koşacaklar, Osmanlılık namına kanlar dökecekler, Osmanlılığı kanlarıyla kurtaracaklar...
 Kendimi tutamadım:
@@ -99,7 +97,7 @@ Kendimi tutamadım:
 Ben susuyor ve dinliyordum. Mülazım coşuyor, Tanzimat tılsımının hülyalarıyla, seraplarıyla dalgalanan Osmanlılık rüyasını, onun tatlı hezeyanlarını tasvir ediyor, artık büyük Osmanlı milletine kimsenin galip gelemeyeceğini söylüyordu. Hâlâ yarın başında, uzakta kırmızı bayrakları görünen Bulgar köyünün karşısında duruyorduk. Birden elimden tuttu:
 
 — İster misiniz, oraya kadar gidelim, dedi, doğruluğuna inanamadığınız Osmanlılığın nasıl kavi ve halis olduğunu kendi gözlerinizle göreceksiniz. Üşenmeyiniz. Gidelim, bu muhterem Osmanlıları, tebrik edelim. Bu büyük gün için öpüşelim.
-Daha ziyâde rica ediyordu. Vâkıâ köy ancak bin metre kadar vardı. Lâkin aradaki dere pek sarptı. Oraya varmak için en aşağı bir saat lazımdı. Yolumuzdan bir buçuk saat kadar kaybedecektik. İstemiyordum. Razlık'a geç kalacağımızı söyledim. Mülazım rica ve ısrar ediyor, mutlaka bu zavallıların samimiyet ve sadakatlerini bana göstermek istiyordu. Ben vazgeçmesini, kendi fikirlerini kabul ettiğimi, kendisiyle bir fikirde olduğumu, deminki sözlerimin şakadan başka bir şey olmadığını söyledikçe o ısrar etti. Nihayet dayanamadım. 
+Daha ziyâde rica ediyordu. Vâkıâ köy ancak bin metre kadar vardı. Lâkin aradaki dere pek sarptı. Oraya varmak için en aşağı bir saat lazımdı. Yolumuzdan bir buçuk saat kadar kaybedecektik. İstemiyordum. Razlık'a geç kalacağımızı söyledim. Mülazım rica ve ısrar ediyor, mutlaka bu zavallıların samimiyet ve sadakatlerini bana göstermek istiyordu. Ben vazgeçmesini, kendi fikirlerini kabul ettiğimi, kendisiyle bir fikirde olduğumu, deminki sözlerimin şakadan başka bir şey olmadığını söyledikçe o ısrar etti. Nihayet dayanamadım.
 
 — Haydi gidelim.
 Dedim. O önden, ben arkadan derin bir uçuruma yuvarlanır gibi indik. Dere kupkuru idi. Etraftaki taşları, kumlu toprak yığınlarını güneş kızdırmış, âdeta bir fırına çevirmişti. Atlarımız bu münasebetsiz seyahattan şaşalamış gibi bazı duruyorlar, gelmemek istiyorlardı. Derenin dibinde köye çıkan yolu bulduk. İndiğimiz kadar çıkacaktık. Nefeslerimiz duruyor, her yirmi adımda bir dinleniyor, tekrar taşları ve çalı köklerini tutarak tırmanıyorduk. Ayaklarımızın altında toprak parçaları yuvarlanıyor, kertenkeleler kaçışıyor, fundaların arasına saklanıyorlardı. İnce yol gayet dikleşti. Ve artık tepeyi tutuyorduk. Bir gayret, bir gayret daha... Hafif bir düzlüğe çıktık. Burası köyün önü idi. Yeni açılmış tarlaların kenarlarında büyük gübre yığınları duruyordu. Kırmızı hürriyet bayrakları takan eve ancak yirmi otuz adım vardı. Durduk. Bizi birden gören zayıf, sarı tüylü ve iri bir köpek havlamaya ve üzerimize atılmaya başladı. Gübreleri burunlarıyla karıştıran irili ufaklı domuzlar, minimini gözleriyle "Bunlar kim?" gibi merak ve tecessüsle bakıyorlardı. Fakat biraz ilerde, tarlanın nihayetinde bel ile çalışan Bulgar, köpeğin havlamasını işitmemiş gibi hiç bize bakmıyor, kim olduğumuzu bile merak etmiyordu.
@@ -116,7 +114,3 @@ Dedim, cevap vermedi. Beni takip etti. Dumanlaşan gözleri yerde idi. Artık ne
 
 🙝🙟
 Tepeye, Karaali hanlarına giden keçi yoluna çıkınca arkama döndüm. Ta derenin öbür tarafında kalan köye baktım. Hakikaten, zehir kadar acı olan bu kırmızı biber dizileri uzaktan pek cazibeli ve al hürriyet bayrakları gibi parlıyor, insana ne olursa olsun bir şeyi alkışlamak "Yaşasın! Yaşasın!" diye haykırmak arzuları veriyordu.
-
-## Dipnotlar
-
-## Kaynakça

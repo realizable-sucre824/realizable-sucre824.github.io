@@ -1,80 +1,74 @@
-# Hasta
+## Hasta
 
-**Müellif / Kaynak:** Mehmed Âkif Ersoy (1873–1936) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Hasta) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-Mehmet Akif Ersoy
-
-4859HastaMehmet Akif Ersoy
+Mehmed Âkif Ersoy
 
 "Vak’a Halkalı Zirâ’at Mektebi’nde geçmişti"
 
 - Bence Doktor, onu siz soyarak dinleyiniz;
 
-Hastalık çünkü değil öyle ehemmiyetsiz. 
+Hastalık çünkü değil öyle ehemmiyetsiz.
 
-Sade bir nezle-i sadriyyemi illet ? (1) Nerede? 
+Sade bir nezle-i sadriyyemi illet ? (1) Nerede?
 
-Çocuğun hali fenalaştı son günlerde, 
+Çocuğun hali fenalaştı son günlerde,
 
-Ameliyata çıkarken sınıf on gün evvel, 
+Ameliyata çıkarken sınıf on gün evvel,
 
-Bu da gelmez mi ? Dedim "Kim dedi, oğlum sana gel? 
+Bu da gelmez mi ? Dedim "Kim dedi, oğlum sana gel?
 
-Nöbet üstünde adam kaçmalı yorgunluktan; 
+Nöbet üstünde adam kaçmalı yorgunluktan;
 
-Hadi yavrum , hadi söz dinle de bir parça uzan." 
+Hadi yavrum , hadi söz dinle de bir parça uzan."
 
-O zamandan beridir za'fi terakki ediyor; 
+O zamandan beridir za'fi terakki ediyor;
 
-Görünen : bir daha kalkınması artık pek zor; 
+Görünen : bir daha kalkınması artık pek zor;
 
-Uyku yokmuş ; gece hep öksürüyormuş; ateşin 
+Uyku yokmuş ; gece hep öksürüyormuş; ateşin
 
-Oluyormuş biraz dindiği 
+Oluyormuş biraz dindiği
 
 - Ben zaten işin,
 
-Bir ay evvel biliyordum ne vahim olduğunu 
+Bir ay evvel biliyordum ne vahim olduğunu
 
-Bana ihtara ne hacet , a beyim. Simdi bunu ? 
+Bana ihtara ne hacet , a beyim. Simdi bunu ?
 
-Maamafih yeniden bakalım dikkatle: 
+Maamafih yeniden bakalım dikkatle:
 
-Hükmü kat' i verelim, etmeye gelmez acele. 
+Hükmü kat' i verelim, etmeye gelmez acele.
 
-- Çağırın hastayı gelsin. 
+- Çağırın hastayı gelsin.
 
-- Kapının perdesini, 
+- Kapının perdesini,
 
-Açarak girdi o esnada düzeltip fesini, 
+Açarak girdi o esnada düzeltip fesini,
 
-Bir uzun boylu çocuk.. Lakin o bir levha idi..! 
+Bir uzun boylu çocuk.. Lakin o bir levha idi..!
 
-Öyle bir levha-i rikkat ki unutmam ebedi, 
+Öyle bir levha-i rikkat ki unutmam ebedi,
 
-Rengi uçmuş yüzünün , gözleri çökmüş içeri. 
+Rengi uçmuş yüzünün , gözleri çökmüş içeri.
 
-Elmacıklar iki baştan çıkıvermiş ileri. 
+Elmacıklar iki baştan çıkıvermiş ileri.
 
-O şakaklar göçerek cepheyi yandan sıkmış; 
+O şakaklar göçerek cepheyi yandan sıkmış;
 
-Fırlamış alnı , damarlarla beraber çıkmış, 
+Fırlamış alnı , damarlarla beraber çıkmış,
 
-Bet-beniz kül gibi olmuş uçarak nur-i şebâb; 
+Bet-beniz kül gibi olmuş uçarak nur-i şebâb;
 
-O yanaklar iki solgun güle dönmüş , bitâb ! 
+O yanaklar iki solgun güle dönmüş , bitâb !
 
-O dudaklar morarıp kavlamış artık derisi; 
+O dudaklar morarıp kavlamış artık derisi;
 
-Uzamış saç gibi kirpiklerinin her birisi! 
+Uzamış saç gibi kirpiklerinin her birisi!
 
-Kafa yük gibi kesilip boynuna, çökmüş bağrı; 
+Kafa yük gibi kesilip boynuna, çökmüş bağrı;
 
-İki değnek gibi yükselmiş omuzlar yukarı. 
+İki değnek gibi yükselmiş omuzlar yukarı.
 
-- Otur oğlum seni dikkatlice bir dinleyelim … 
+- Otur oğlum seni dikkatlice bir dinleyelim …
 
 Soyun evvelce , fakat …
 
@@ -82,145 +76,145 @@ Soyun evvelce , fakat …
 
 Soydu bîçâreyi üç-beş kişi birden , o zaman
 
-Aldı bir heykeli uryân-i sefalet meydan (2) 
+Aldı bir heykeli uryân-i sefalet meydan (2)
 
-Yok bu kemik külçesinin dinlenecek bir ciheti : 
+Yok bu kemik külçesinin dinlenecek bir ciheti :
 
-" Bakmasak hastayı nevmid ederiz belki " diye; 
+" Bakmasak hastayı nevmid ederiz belki " diye;
 
-Çocuğun göğsüne yaklaştım biraz dinlemeye: 
+Çocuğun göğsüne yaklaştım biraz dinlemeye:
 
-Öksür Oğlum … Nefes al…Oldu , giyin; 
+Öksür Oğlum … Nefes al…Oldu , giyin;
 
-Bakayım nabzına... A’ la... Sana yavrum, kodein 
+Bakayım nabzına... A’ la... Sana yavrum, kodein
 
-Yazayım , öksürüyorsun, O , keser, pek iyidir… 
+Yazayım , öksürüyorsun, O , keser, pek iyidir…
 
-Arsenik hapları al , söylerim eczacı verir. 
+Arsenik hapları al , söylerim eczacı verir.
 
-Hadi git, kendine iyi bak… 
+Hadi git, kendine iyi bak…
 
-- Nasıl ettin doktor ? 
+- Nasıl ettin doktor ?
 
-- Edecek yok , çocuk artık yola girmiş, gidiyor ! 
+- Edecek yok , çocuk artık yola girmiş, gidiyor !
 
-Sol taraftan rienin zirvesi (3) tekmil çürümüş; 
+Sol taraftan rienin zirvesi (3) tekmil çürümüş;
 
-Hastalık seyr-i tabiisini almış yürümüş. 
+Hastalık seyr-i tabiisini almış yürümüş.
 
-Devri salisteki asarı o mel'un marazin (4) 
+Devri salisteki asarı o mel'un marazin (4)
 
-Var tamamıyle , değil hiçbir eksik arazin. 
+Var tamamıyle , değil hiçbir eksik arazin.
 
-Bütün a'raz, sehikiyle, zefiriyle…(5) 
+Bütün a'raz, sehikiyle, zefiriyle…(5)
 
-- Yeter !
+- Yeter !
 
-Hastanın çehresi meydan da ! İnsanda meğer 
+Hastanın çehresi meydan da ! İnsanda meğer
 
-Olmasın his denilen şey.. O değil , lakin biz 
+Olmasın his denilen şey.. O değil , lakin biz
 
-Bunu " Tebdil-i hava " derde nasıl göndeririz ? 
+Bunu " Tebdil-i hava " derde nasıl göndeririz ?
 
-Surda üç-beş günü var.. Gönderelim Yolda ölür…. 
+Surda üç-beş günü var.. Gönderelim Yolda ölür….
 
-" Git ! " demek , hem, düşünürsek ne büyük bir zuldür ! 
+" Git ! " demek , hem, düşünürsek ne büyük bir zuldür !
 
-Hadi göndermeyelim .. Var mı fakat imkanı ? 
+Hadi göndermeyelim .. Var mı fakat imkanı ?
 
-Kime dert anlatırız ? Bulsan a derdi anlayanı ! 
+Kime dert anlatırız ? Bulsan a derdi anlayanı !
 
-- Sözünüz doğru , Müdür bey ; ne yapıp yapmalı ; tek
+- Sözünüz doğru , Müdür bey ; ne yapıp yapmalı ; tek
 
-Bu çocuk gitmelidir. Çünkü eminim , pek pek , 
+Bu çocuk gitmelidir. Çünkü eminim , pek pek ,
 
-Daha bir hafta yasar , sonra sirayet de olur ; 
+Daha bir hafta yasar , sonra sirayet de olur ;
 
-Böyle bir hastayı gönderse de mektep ma'zur. 
+Böyle bir hastayı gönderse de mektep ma'zur.
 
-- Bir mübaşşir çağırın. 
+- Bir mübaşşir çağırın.
 
-- Buyrun efendim. 
+- Buyrun efendim.
 
-- Bana bak : 
+- Bana bak :
 
-Hastanın gitmesi herhalde muvafık olacak. 
+Hastanın gitmesi herhalde muvafık olacak.
 
-" Sana tebdil-i hava tavsiye etmiş doktor. 
+" Sana tebdil-i hava tavsiye etmiş doktor.
 
-Gezmiş olsan açılırsın.." diye bir fikrini sor. 
+Gezmiş olsan açılırsın.." diye bir fikrini sor.
 
-" İstemem !" de o fakat dinleme , iknaa çalış ; 
+" İstemem !" de o fakat dinleme , iknaa çalış ;
 
-Kim bilir , belki de biçare çocuk anlamamış ? 
+Kim bilir , belki de biçare çocuk anlamamış ?
 
-- Şimdi tebdil-i hava var mı benim istediğim ?
+- Şimdi tebdil-i hava var mı benim istediğim ?
 
-Bırakın halime artık beni , rahat öleyim ! 
+Bırakın halime artık beni , rahat öleyim !
 
-Üç buçuk yıl bana katlandı bu mektep , üç gün 
+Üç buçuk yıl bana katlandı bu mektep , üç gün
 
-Daha katlansa kıyamet mi kopar ? Hem ne içün 
+Daha katlansa kıyamet mi kopar ? Hem ne içün
 
-Beni yıllarca barındırmış olan bir yerden. 
+Beni yıllarca barındırmış olan bir yerden.
 
-" Öleceksin !" diye koğmak ? Bu koğulmaktır. Ben , 
+" Öleceksin !" diye koğmak ? Bu koğulmaktır. Ben ,
 
-Kimsesiz bir çocuğum nerde gider yer bulurum ? 
+Kimsesiz bir çocuğum nerde gider yer bulurum ?
 
-Etmeyin sokaklarda perişan olurum ! 
+Etmeyin sokaklarda perişan olurum !
 
-Anam ölmüş babamın bilmiyorum hiç yüzünü ; 
+Anam ölmüş babamın bilmiyorum hiç yüzünü ;
 
-Sanki atideki mevhum refahım giderek, 
+Sanki atideki mevhum refahım giderek,
 
-Onu çalkandığı hüsranlar , içinden çekecek ! 
+Onu çalkandığı hüsranlar , içinden çekecek !
 
-Kardeşim kurduğun amali devirmekte ölüm ; 
+Kardeşim kurduğun amali devirmekte ölüm ;
 
-Beni göm hurfe-i nisyana , (6) ben artık öldüm ! 
+Beni göm hurfe-i nisyana , (6) ben artık öldüm !
 
-Hangi bir derdim için ağlıyayım , bilmiyorum. 
+Hangi bir derdim için ağlıyayım , bilmiyorum.
 
-Döktüğüm yaşları çok görmeyiniz ; mağdurum ! 
+Döktüğüm yaşları çok görmeyiniz ; mağdurum !
 
-O kadar sa'y-i beliğin (7) bu sefalet mi sonu ? 
+O kadar sa'y-i beliğin (7) bu sefalet mi sonu ?
 
-Biri evvelce eğer söylemiş olsaydı bunu , 
+Biri evvelce eğer söylemiş olsaydı bunu ,
 
-Çalışıp ömrümü çılgınca heba etmezdim, 
+Çalışıp ömrümü çılgınca heba etmezdim,
 
-Ben bu müstakbele mazimi feda etmezdim! 
+Ben bu müstakbele mazimi feda etmezdim!
 
-Merhamet bilmeyen insanlara bak , Yarabbi , 
+Merhamet bilmeyen insanlara bak , Yarabbi ,
 
-Koğuyorlar beni bir sail-i avere (8) gibi ! 
+Koğuyorlar beni bir sail-i avere (8) gibi !
 
-- Seni bir kerre koğan yok, bu sözün pek haksız. 
+- Seni bir kerre koğan yok, bu sözün pek haksız.
 
 " İstemem yollamayın " dersen eğer, kal, yalnız..
 
 Hastasın..
 
-- Hem Verem'im! Söyle, ne var saklayacak ! 
+- Hem Verem'im! Söyle, ne var saklayacak !
 
 - Yok canim , öyle değil…
 
 - Öyle ya herkes ahmak,
 
-Bırakırlar mi , eğer gitmemiş olsam acaba? 
+Bırakırlar mi , eğer gitmemiş olsam acaba?
 
-Doğrudur gitmeliyim.. Koşturunuz bir araba. 
+Doğrudur gitmeliyim.. Koşturunuz bir araba.
 
-Son sınıftan iki vicdanlı refikin koluna 
+Son sınıftan iki vicdanlı refikin koluna
 
-Dayanıp çıktı o biçare , sefalet yoluna. 
+Dayanıp çıktı o biçare , sefalet yoluna.
 
-Atarak arkaya bir lemba-i lebriz-i elem , 
+Atarak arkaya bir lemba-i lebriz-i elem ,
 
-Onu teb'id edecek paytona yaklaştı " Verem"! 
+Onu teb'id edecek paytona yaklaştı " Verem"!
 
-Tuttu bindirdi çocuklar sararak her yerini, 
+Tuttu bindirdi çocuklar sararak her yerini,
 
 Öptüler girye-i matem (10) dökerek gözlerini;
 
@@ -230,6 +224,6 @@ Tuttu bindirdi çocuklar sararak her yerini,
 
 Götür İstanbul’a bir yerde bırak ki; guraba,
 
-- Kimsenin onlara aldırmadığı bir sırada - 
+- Kimsenin onlara aldırmadığı bir sırada -
 
 Uzanıp ölmeye bir şilte bulurlar orada!

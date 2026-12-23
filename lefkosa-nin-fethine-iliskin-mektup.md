@@ -1,8 +1,6 @@
-# Lefkoşa'nın fethine ilişkin mektup
+## Lefkoşa'nın fethine ilişkin mektup
 
-**Müellif / Kaynak:** Osmanlı Tarihî Mektubu (1570) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Lefko%C5%9Fa%27n%C4%B1n_fethine_ili%C5%9Fkin_mektup) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Sultan II. Selim (1570)
 
 Kıbrus fethi mektubudur
 İstidâmet-i devlet-i ebed-peyvend-i rûz-efzûn ed´iyesine ve istikâmet ü haşmet-i ser-bülend-i saâdet-makrûn esniyesine resm-i ihlâs ve kâide-i ihtisâs üzere bi´l-gudüvvi ve´l-âsâl müdâvemet ü iştigâl gösterildikden sonra zamîr-i münîr-i mihr-tenvîr ve hâtır-ı âtır-ı müşterî-tedbîrlerine ma´rûz-ı saâdet-hâh budur ki adû-yı fitne-cûy u dalâlet-hûya müteallik olan kılâ-ı üstüvâr-ı nâmdârdan esâs-ı üstüvârı ka´r-ı zemîne lenger ve kulle-i felek-süvârı kavs-i kuzah gibi çarh-ı berîne kemer salup top u tüfeng ile etrâf u cevânibi tertîb ü tezyîn olup me´vâ-yı erbâb-ı dalâl ve makarr-ı melâîn-i dalâlet-meâl olan kal´a-i Lefkoşı bâ-emr-i hazret-i Zülcelâl-i lâ-yezâl sene semâne seb´în ve tis´a-mie(978) Saferü´l muzafferinin yirmi beşinci günü muhâsara olınup üzerlerine âteş-feşân toplar merdüm-gıdâ darb-zenler havâle olınup asâkir-i ikbâl-ittisâl ile rûz u leyâlde top u tüfeng ile ceng-âşûb olup der ü dîvârları gırbâl u kefgîr-misâl harâb u yebâb olup ve bu cânibden dahi tedârük olunan toprak mahalline varup yer yer kulleler yapılup lâkin cebr ile kal´aları içine idhâl itdükleri reâyâ ve berâyânun yürüyüş mahallinde murg-ı rûh-ı bî-fütûhları çengâl-i şâhîn-i ecelpervâzda halâs eylemek murâd olunmağın âyîn-i bâtılları üzere defeâtla muktedâ-yı erbâb-ı fesâd ve pîşvâ-yı zümre-i pür-inâd olan beglerine ve

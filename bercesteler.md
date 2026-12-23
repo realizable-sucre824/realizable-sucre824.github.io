@@ -1,9 +1,12 @@
-# Bercesteler
+## Bercesteler
 
-**Kategori:** Nefi gazelleri · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Bercesteler) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Nef‘î
 
----
-
-Telif durumu: 
-
-Bu eser, başka bir eserin bilimsel olmayan metodlarla oluşturulmuş bir transkripsiyonu veya faksimilesi olup ana eserden bağımsız bir telif hakkı korumasına sahip değildir. 5846 sayılı Fikir ve Sanat Eserleri Kanunu'un işlenmiş eserleri tanımlayan 6. maddesine göre; henüz yayımlanmamış olan bir eserin ilmi araştırma ve çalışma neticesinde yayımlanmaya elverişli hale getirilmesi (ilmi bir araştırma ve çalışma mahsulü olmayan alelade transkripsiyonlarla faksimileler istisna olmak üzere) halinde oluşturulan eser telif korumasına tâbi olacaktır. Ancak bu eser kanunun gösterdiği istisna kapsamında olduğundan kamu malıdır.
+Gönül ne gök ne elâ ne lâciverd arıyor
+Ah bu gönül bu gönül kendine derd arıyor
+Ne tende cân ile sensiz ümmîd-i sıhhat olur
+Ne cân bedende gam-ı firkatinle rahat olur
+Ne şeb ki kûyine yüz sürmesem ölürüm
+Ne gün ki kaametini görmesem kıyâmet olur
+Mecnun ne bilir kaaide-i nâz u niyâzı
+Aşık mı sanır kendin o meczûb-ı muhabbet

@@ -1,8 +1,6 @@
-# Hikmet-102
+## Hikmet-102
 
-**Müellif / Kaynak:** Hoca Ahmed Yesevî (1093–1166) · **Kategori:** Tasavvuf ve Divan Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Hikmet-102) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Hoca Ahmed Yesevî
 
 Sübhân İzim fermân kılsa kudret birle
 Aşıkları gavğa kılıp yürür bolğay

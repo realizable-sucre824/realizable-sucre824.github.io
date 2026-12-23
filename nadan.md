@@ -1,8 +1,6 @@
-# Nâdan
+## Nâdan
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/N%C3%A2dan) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 İstanbul üç gündür sis içindeydi. Topkapı Sarayı'nı, açık kül rengi kalın bir bulut sarmış, sanki bütün dünyadan ayırmıştı. İhtiyar padişah, artık mermer havuzlu küçük bahçenin lale tarhlarını bile göremiyor, gamsız zamanlarında yaptığı gibi murassâ çerçeveli camlara hohlayıp parmağı ile "Çifte vav" yazamıyordu. Yeniçeriler kazan devirmişler, sipâhî zorbaları zâbitlerini parçalamışlar, payitahtı yağmaya hazırlanmışlardı. Serhatteki ordunun hali de perişandı. Ecelin gadriyle tecrübeli vezirler kalmamış, fedakar beyler er meydanlarında can vermişlerdi. Bu korkunç buhranın önünü alacak bir adam yoktu. Son ümit "Köse Vezir"deydi. Vaziyetin fenalığını herkesten ziyâde kavrayan akıllı padişah, işte şimdi onu çağırtmıştı. Mühürünü ona verecekti.
 Tahtın karşısındaki sırmalı, büyük perde kımıldadı. Kocaman kavuklu, mini mini, nahif bir ihtiyar, belirsiz, bir gölge gibi içeri girdi. Gözleri yerde, elpençe yürüdü. Tahtın basamağına diz çöktü. Takbîl resminden sonra, padişah, asabi eliyle soldaki erguvanî bir kumaştan yapılmış şilteyi gösterdi.
@@ -60,7 +58,7 @@ Bu, vezirin hapsedildiğinden beri söylediği ilk sözdü. Çoban gözyaşları
 — . . . . . .
 Derdini söyleyen Eşek Hasan, birdenbire ağlarken gülmeye, hıçkırıklara kahkaha karıştırmaya başladı. "Tıpkı sakalı seninkine benziyordu." diye tafsilata bile girişiyordu. Köse Vezir hiç cevap vermedi. Kalktı. Kapıyı vurdu. Başını içeri uzatan sivri kavuklu nöbetçiye:
 
-—  Efendimize arzedin. Mühr-i hümâyunlarını kabul ettim... dedi.
+— Efendimize arzedin. Mühr-i hümâyunlarını kabul ettim... dedi.
 🙝🙟
 Bir sene sonra harp bitmiş, yeniçeriler terbiye edilmiş, sipâhîler nizama konulmuş, hırsızlar, uğursuzlar temizlenmişti. Devlet yine, eski kuvvetini buldu. Padişahın gamlı yüzü güldü. Artık neşesi tamamıyle yerine gelmişti. Yalnız sadrazamına, o nâdan herifin yaptığı ölümden beter şeyin ne olduğunu bilmek istiyordu. Bir gün bunu sordu. Geçirdiği kırk günlük azabı birden hatırlayınca, yeni bir tokat yemiş gibi Köse Vezir'in yüzü kıpkırmızı oldu. Verecek bir cevap bulamadı. Kekeleyerek:
 

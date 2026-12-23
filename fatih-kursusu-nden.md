@@ -1,12 +1,6 @@
-# Fatih Kürsüsü'nden
+## Fatih Kürsüsü'nden
 
-**Müellif / Kaynak:** Mehmed Âkif Ersoy (1873–1936) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Fatih_K%C3%BCrs%C3%BCs%C3%BC%27nden) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-Mehmet Akif Ersoy
-
-4856Fatih Kürsüsü'ndenMehmet Akif Ersoy
+Mehmed Âkif Ersoy
 
 Birinci zümreyi teşkil eden zavallı avam,
 
@@ -48,13 +42,13 @@ Bu bir; ikincisi: ye'sin ne olsa esbabı,
 
 Onun atalet-i külliyedir ki icabı,
 
-Teressübâtını etmiştik önceden tahlil. 
+Teressübâtını etmiştik önceden tahlil.
 
 Üçüncü zümreyi kimlerdir eyleyen teşkil?
 
 Evet, şebâb-I münevver denen şu nesl-i sefih.
 
-- Fakat nezihini borcumdur eylemek tenzih-  
+- Fakat nezihini borcumdur eylemek tenzih-
 
 Bu züppeler acaba hangi cinsin efradı?
 

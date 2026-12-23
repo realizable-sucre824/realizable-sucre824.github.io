@@ -1,8 +1,6 @@
-# Derdim Çoktur Kangısına Yanayım
+## Derdim Çoktur Kangısına Yanayım
 
-**Kategori:** Türkiye'de yayımlanan kamu malı eserler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Derdim_%C3%87oktur_Kang%C4%B1s%C4%B1na_Yanay%C4%B1m) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Pir Sultan Abdal
 
 —2 —
 

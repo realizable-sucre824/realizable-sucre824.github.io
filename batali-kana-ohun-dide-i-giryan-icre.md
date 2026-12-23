@@ -1,9 +1,18 @@
-# Batalı kana ohun dîde-i giryân içre
+## Batalı kana ohun dîde-i giryân içre
 
-**Kategori:** Gazeller · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Batal%C4%B1_kana_ohun_d%C3%AEde-i_giry%C3%A2n_i%C3%A7re) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Fuzûlî
 
----
-
-Telif durumu: 
-
-Bu eser, başka bir eserin bilimsel olmayan metodlarla oluşturulmuş bir transkripsiyonu veya faksimilesi olup ana eserden bağımsız bir telif hakkı korumasına sahip değildir. 5846 sayılı Fikir ve Sanat Eserleri Kanunu'un işlenmiş eserleri tanımlayan 6. maddesine göre; henüz yayımlanmamış olan bir eserin ilmi araştırma ve çalışma neticesinde yayımlanmaya elverişli hale getirilmesi (ilmi bir araştırma ve çalışma mahsulü olmayan alelade transkripsiyonlarla faksimileler istisna olmak üzere) halinde oluşturulan eser telif korumasına tâbi olacaktır. Ancak bu eser kanunun gösterdiği istisna kapsamında olduğundan kamu malıdır.
+Batalı kana ohun dîde-i giryân içre
+Bir elifdür sanasan kim yazılur cân içre
+Yeridür sîne-i sûzânuma külhan deseler
+Anca kim yandı ohun sîne-i sûzan içre
+Cânı ten içre ne sahlardum eger bilse idüm
+Ki degül gizlü gam-ı lâ'l-i lebün cân içre
+Ala gör ohlarını dîdelerümden ey dil
+Hayfdur olmaya nâ-geh ite müjgân içre
+Çâk gönlüm yarasında yaraşur peykânun
+Akd-i şebnem hoş olur gonca-i handân içre
+Kaddüne serv demiş goncalarun ta'nından
+Duramaz bâd-ı sabâ hîç gülistân içre
+Ey Fuzûlî kime sûz-ı dilümi şerh edeyüm
+Yoh menüm kimi yanan âteş-i hicrân içre

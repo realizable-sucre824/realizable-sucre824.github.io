@@ -1,8 +1,6 @@
-# Rüşvet
+## Rüşvet
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/R%C3%BC%C5%9Fvet) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Çarşı meydanının büyük çınar ağaçları, yere düşen gölgelerini alacalandırarak, fısıldıyorlardı. Kuvvetli bir rüzgâr esiyordu. Avukat Hacı Namık Efendi, kağıtlarım uçmasın diye, zümrüt bir kameriyeye benzeyen küçük dükkanının camlarını indirdi. Sonra gitti, açık kapıyı iterken heybesi omuzunda, semerli atının yuları elinde, sarıklı, kısa boylu yuvarlak bir köylünün yaklaştığını gördü:
 

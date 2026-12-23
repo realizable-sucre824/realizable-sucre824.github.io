@@ -1,8 +1,6 @@
-# Ferman
+## Ferman
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Ferman) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Sanki bir tûfandı. Gök delinmiş gibi fasılasız yağmurlar yağıyor ve bütün ordu Semlin'e doğru sel, çamur, sis ve bora içinde ilerliyordu. Belgrad - Şabaç yolu çökmüştü. Karanlık ormanlara, sarp yokuşlara, uçurumlu dağlara alışkın olmayan nakliye develeri, yedekçileriyle beraber kaybolmuşlardı. Zâbitler bağırıyor, boru sesleri işitiliyor, atlar kişniyordu. Hatta padişahın otağı bile meydanda yoktu. Bu kısa yol, üç gündür bitip tükenemiyordu.
 Konak yerine, yalnız sadrâzamın çadırı kurulabilmişti. Padişah gerdûnesinin penceresinden kendi otağını göremeyince, etrafındaki ıslanmış, allı yeşilli, sırmalı esvablarıyla gözleri kamaştıran iri ve çevik muhafızlarına:
@@ -14,8 +12,8 @@ Dedi.
 Hiç kimse cevap vermedi. Herkes önüne bakıyor ve şakır şakır yağmur yağıyordu. İhtiyar padişah hastaydı. Fakat ayaklarındaki nikris sızılarını duymuyor, Kurban Bayramı namazını Semlin'de kılmayı düşünüyordu. Artık eskisi gibi ata binemiyor, hatta vezirleriyle istişâre için bile gerdûnesinden çıkamıyordu.
 Konak yerinde otağ-ı hümâyunu görmeyen bütün ordu, âsumânî bir gazap karşısında donakalmış; günahkâr bir cemaat gibi birdenbire sustu. Sesler, borular, uğultular, hatta atların kişnemesi bile kesildi. Yalnız yerlere ve çalılara düşen yağmur damlalarının şıkırtışı duyuluyordu. Sadrazam ne yapmıştı? Tâ İstanbul'dan beri padişahtan bir konak ileri gidiyor, yolları düzeltiyor, otağ-ı hümâyunu kurduruyordu. Bu onun vazifesiydi.
 Fakat hangi otağ-ı hümâyun?..
-Yağmurun loş gölgeleri içinde, koca kavuğu ve uzun boyuyla Sokullu'nun, elleri önünde bağlı, gözleri yerde, yavaş yavaş gerdûneye yaklaştığı görüldü. Ulaklar açılarak yol veriyordu. Arkasından üç tuğlu vezirler de geliyordu. Kavuğundan sızan sular solgun yüzüne, sarı sakalına akıyordu. Som sırma 
-perdenin yanına gelince: 
+Yağmurun loş gölgeleri içinde, koca kavuğu ve uzun boyuyla Sokullu'nun, elleri önünde bağlı, gözleri yerde, yavaş yavaş gerdûneye yaklaştığı görüldü. Ulaklar açılarak yol veriyordu. Arkasından üç tuğlu vezirler de geliyordu. Kavuğundan sızan sular solgun yüzüne, sarı sakalına akıyordu. Som sırma
+perdenin yanına gelince:
 
 — Padişahım, merhamet ediniz, kulunuzun çadırına teşrif buyurunuz, dedi.
 — Bizim otağımız niçin yapılmadı?
@@ -103,8 +101,8 @@ Fermanı tekrar çevreye sardı. Koynuna koyacaktı. Fakat göğsünün görünm
 
 — Sakın, sakın!
 Dedi. İçinde tutuşan merak ateşi öldürücü bir sıtma gibi her yerini sarsıyordu. Hararetten yanan elleri, sanki kendi iradesiyle inat eden başka bir vücudun âza imiş gibi torbayı açtı. Üçe katlanmış kâğıdı çıkardı. Tosun Bey, iradesine isyan eden ellerinin cinayetinden titredi. Bir ferman açılabilir miydi? Fakat kımıldayamıyor, ellerine hükmedemiyordu. Zincire vurulmuş, hareketsiz yatarken, başkasının işlediği cinayeti karışmadan seyreder gibi, ellerinin hiyanetine bakakaldı. Kendisini dinlemeyen bu eller, fermanı da açtı. Tosun Bey az ışık veren kandilin ziyâsıyla ancak gördüğü satırları okudu. Taş odanın beyaz duvarları, nakışlı tavan, halı örtülmüş döşeme etrafında dönmeye başladı. Deli oluyordu.
-Cinayetten sonra kaçan katiller gibi elleri iki tarafına düştü. Açık ferman dizlerinin üstünde kaldı. "... İşbu emr-i şerifimizin hâmili devletimize vücudu muzır olan Tosun Bey kulumun da hemen, vücudundan başın kesesin ve şöyle bilesin ki..." Gözünü bu cümleden ayıramıyordu. Aşağısını okuyamadı. Demek, gece gündüz, hıç durmadan koşarak getirdiği, rüyasında vücudunu yakan bu kırmızı kese, kendi idam fermanıydı. Şaşkınlığı çok sürmedi. Belki elli defa ölümün pek yakından geçerek korkunç kanatlarını sürttügü geniş ve parlak alnını tuttu. Arkasına dayandı. Sağındaki pencereden siyah ve dağınık bulutların geçişine baktı. Bir an öyle durdu. Derin bir nefesle göğsünü kabarttı: :— Ama niçin? Ama niçin? 
-Dedi. Sadakatten, cesaretten, fedakarlıktan, harpten, hücumdan başka ne yapmıştı? Tâ on beş yaşından beri... On senedir at sırtından inmiyordu. Bütün dünyayı dolaşıyor, en nâmdar kahramanların çekindikleri yere gözünü kırpmadan atılıyordu. Muhâsaradaki burçların içine, yüzlerce zırhlı düşmanın arasına, tek başına yalın kılıç atıldığı zamanlar ölmediği halde, şimdi bir celladın, âdî,köpek bir çingenenin satırı altında mı can verecekti? Maziyi hep birden düşünüyor ve kırılır gibi olan cesareti yavaş yavaş yerine geliyordu. Doğruldu. Ayağa kalktı. Ferman ve kese yere düştü: 
+Cinayetten sonra kaçan katiller gibi elleri iki tarafına düştü. Açık ferman dizlerinin üstünde kaldı. "... İşbu emr-i şerifimizin hâmili devletimize vücudu muzır olan Tosun Bey kulumun da hemen, vücudundan başın kesesin ve şöyle bilesin ki..." Gözünü bu cümleden ayıramıyordu. Aşağısını okuyamadı. Demek, gece gündüz, hıç durmadan koşarak getirdiği, rüyasında vücudunu yakan bu kırmızı kese, kendi idam fermanıydı. Şaşkınlığı çok sürmedi. Belki elli defa ölümün pek yakından geçerek korkunç kanatlarını sürttügü geniş ve parlak alnını tuttu. Arkasına dayandı. Sağındaki pencereden siyah ve dağınık bulutların geçişine baktı. Bir an öyle durdu. Derin bir nefesle göğsünü kabarttı: :— Ama niçin? Ama niçin?
+Dedi. Sadakatten, cesaretten, fedakarlıktan, harpten, hücumdan başka ne yapmıştı? Tâ on beş yaşından beri... On senedir at sırtından inmiyordu. Bütün dünyayı dolaşıyor, en nâmdar kahramanların çekindikleri yere gözünü kırpmadan atılıyordu. Muhâsaradaki burçların içine, yüzlerce zırhlı düşmanın arasına, tek başına yalın kılıç atıldığı zamanlar ölmediği halde, şimdi bir celladın, âdî,köpek bir çingenenin satırı altında mı can verecekti? Maziyi hep birden düşünüyor ve kırılır gibi olan cesareti yavaş yavaş yerine geliyordu. Doğruldu. Ayağa kalktı. Ferman ve kese yere düştü:
 
 — Ben kafamı kolay kolay vermem.
 Dedi. Pencereye yaklaştı. Siyah bulutlar daha hızlı geçiyor, tan yeri morlaşıyor, çiftliğin yanından akan küçük bir derenin hüzünlü ve hafif şırıltısı işitiliyordu. Bütün Rumeli, bütün Anadolu kendisini tanırdı. Anadolu'ya atlayınca hangi şehzadenin yanına gitse, muhabbetle kabul olunacağına emindi. On kişiye, yüz kişiye değil, icabında bin kişiye karşı koyabilecek bir cesareti vardı. Sonra kuvveti, mahareti, çevikliği... Bütün memlekette daha bir eşi yoktu. Bir kere Anadolu'ya kapağı atınca, ele geçmek imkansızdı. İran'a, Turan'a kadar vura kıra gider, nâmına birçok şanlar, şerefler ilave ederdi... Tekrar kalbi:

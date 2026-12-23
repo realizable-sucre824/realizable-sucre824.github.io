@@ -1,10 +1,8 @@
-# Üç Nasihat
+## Üç Nasihat
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/%C3%9C%C3%A7_Nasihat) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Ömer Seyfettin
 
----
-
-Durmuş'un bir anasından başka kimsesi yoktu. Fakirdi. Ama gençti, kuvvetli idi. Öküzünün biri ölünce tarlasını süremedi. Para kazanmak, tekrar çiftliğini düzebilmek için gurbete gitmeye karar verdi. Gurbet, İstanbul demektir. Köyde kim çaresiz kalırsa, kimin işi bozulursa, İstanbul yolunu tutar. Durmuş da torbasını omuzladı. Çarıklarını sıktı, eline bir değnek aldı, gurbetçilerin arasına katıldı. Dere tepe aştı. Nihayet İstanbul'a geldi. İki gün hemşerilerinin kahvesinde pinekledi. Ne iş tutacağını bilmiyordu. Bir sanatı yoktu. 
+Durmuş'un bir anasından başka kimsesi yoktu. Fakirdi. Ama gençti, kuvvetli idi. Öküzünün biri ölünce tarlasını süremedi. Para kazanmak, tekrar çiftliğini düzebilmek için gurbete gitmeye karar verdi. Gurbet, İstanbul demektir. Köyde kim çaresiz kalırsa, kimin işi bozulursa, İstanbul yolunu tutar. Durmuş da torbasını omuzladı. Çarıklarını sıktı, eline bir değnek aldı, gurbetçilerin arasına katıldı. Dere tepe aştı. Nihayet İstanbul'a geldi. İki gün hemşerilerinin kahvesinde pinekledi. Ne iş tutacağını bilmiyordu. Bir sanatı yoktu.
 
 — Bari uşak olayım, dedi.
 Kapı aramaya başladı. Bir hafta geçti. Münasip bir yer bulamadı. Bir gün kahvede Müstakim Efendi isminde birini salık verdiler; evi Edirnekapı'da idi. Durmuş gitti. Bu efendiyi buldu. Ak sakallı, nur yüzlü bir ihtiyar... Eteğini öptü:
@@ -97,7 +95,7 @@ Artık İstanbul'da durmak istemedi. Ama memlekete nasıl gidecekti? Cebinde ü�
 
 — İşte gidiyorum efendim, dedi.
 İhtiyar kalktı, "Yolun açık olsun. Al şu hediyelerimi, anana götür" diye ona iki büyük somun uzattı.
-Durmuş içinden, "Hay münasebetsiz herif, şu gönderdiği hediyelere bak!" diye kızdı. Ama belli etmedi. Somunları aldı. Kahveye geldi. Heybesine koydu. Sılacılarla beraber Üsküdar'a geçti. Handa bekleyen beygirlere bindiler. Geceleyin, ay aydınlığında yola düzüldüler. Dere tepe, düz gittiler. Dağlar aştılar. Bir gün, bir ormanın kenarında taşkınca bir suya rastgeldiler. Geçecek yerini bulamıyorlardı. Durmuş, bu kadar bir su karşısında hemşerilerinin ürkekliğine güldü. Atını suya sürecekti. Tam bu esnada efendisinin verdiği öğüt aklına geldi: 
+Durmuş içinden, "Hay münasebetsiz herif, şu gönderdiği hediyelere bak!" diye kızdı. Ama belli etmedi. Somunları aldı. Kahveye geldi. Heybesine koydu. Sılacılarla beraber Üsküdar'a geçti. Handa bekleyen beygirlere bindiler. Geceleyin, ay aydınlığında yola düzüldüler. Dere tepe, düz gittiler. Dağlar aştılar. Bir gün, bir ormanın kenarında taşkınca bir suya rastgeldiler. Geçecek yerini bulamıyorlardı. Durmuş, bu kadar bir su karşısında hemşerilerinin ürkekliğine güldü. Atını suya sürecekti. Tam bu esnada efendisinin verdiği öğüt aklına geldi:
 
 "Yolunu, izini bilmediğin yere gitme!"
 Dizgini topladı. Atının ön ayakları suyun içinde idi. Yanındaki arkadaşı durmadı. Atını sürdü. İki adım atmca birdenbire suyun içinde kayboldu. Çıksın diye beklediler. Çıkmadı. O vakit civarda bir çoban buldular. Suyun geçilecek yerini öğrendiler. Meğerse orası bir girdapmış... Durmuş, efendisinin öğüdünü hatırlayarak, atını o zavallıdan evvel sürmediğine şükretti. Bir senelik hakkını helal etti. Yolda hemşerileri ona yiyecek de veriyorlardı. Bir gün karnı çok acıktı. "Efendinin hediye gönderdiği şu somunlardan birisini koparıp yesem" dedi. Elini heybesine atarken tam bir senelik emek sarf ederek işittiği öğüt aklına geldi:

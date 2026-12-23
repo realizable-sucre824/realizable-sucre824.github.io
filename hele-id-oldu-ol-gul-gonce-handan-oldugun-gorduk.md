@@ -1,9 +1,20 @@
-# Hele İd Oldu Ol Gül-gonce Handân Olduğun Gördük
+## Hele İd Oldu Ol Gül-gonce Handân Olduğun Gördük
 
-**Kategori:** Mefaîlün mefaîlün mefaîlün mefâîlün kalıbıyla yazılmış şiirler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Hele_%C4%B0d_Oldu_Ol_G%C3%BCl-gonce_Hand%C3%A2n_Oldu%C4%9Fun_G%C3%B6rd%C3%BCk) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Bâkî
 
----
-
-Telif durumu: 
-
-Bu eser, başka bir eserin bilimsel olmayan metodlarla oluşturulmuş bir transkripsiyonu veya faksimilesi olup ana eserden bağımsız bir telif hakkı korumasına sahip değildir. 5846 sayılı Fikir ve Sanat Eserleri Kanunu'un işlenmiş eserleri tanımlayan 6. maddesine göre; henüz yayımlanmamış olan bir eserin ilmi araştırma ve çalışma neticesinde yayımlanmaya elverişli hale getirilmesi (ilmi bir araştırma ve çalışma mahsulü olmayan alelade transkripsiyonlarla faksimileler istisna olmak üzere) halinde oluşturulan eser telif korumasına tâbi olacaktır. Ancak bu eser kanunun gösterdiği istisna kapsamında olduğundan kamu malıdır.
+Hele îd oldu ol gül-gonce handân olduğun gördük
+Demâg-ı telh-kâmın şekkeristan olduğun gördük
+O sîm endâmı aldık halka-î ağûuşa bir kerre
+O elmâsın hele zîb-i nigin-dân olduğun gördük
+Meh ü mihrin senin olsun felek biz îd-gehlerde
+Hilâl ebrûların hurşîd-i tâbân olduğun gördük
+O kâfir-beççe bir peymâne sahbâ sundu kim alıp
+Derûn-i lâleden âteş fürûzân olduğun gördük
+Niyâz ü nâz ü nûş ü bahş ü ibrâm-ı kenâr ü bûs...
+Bugün meclisde zevkin böyle tûfân olduğun gördük
+Yalan olmaz o şûhun görmedik mey içtiğin ammâ
+Bir iki kerrecik hem-bezm-i mestân olduğun gördük
+Gülistân görmedik gül kokmadık ammâ ruhün meyden
+Gül-ender-gül gülistân-der-gülistân olduğun gördük
+Bi-hamdillâh yine kilk-i Nedîmâ-yı sühân-sâzın
+Gazel-perdâz-ı bezm-i sadr-ı zî-şân olduğun gördük

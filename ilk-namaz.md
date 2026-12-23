@@ -1,8 +1,6 @@
-# İlk Namaz
+## İlk Namaz
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/%C4%B0lk_Namaz) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Oh, bu sabah ne kadar soğuktu, yatağımın hararetlerini terk ettiğim vakit, çılgın fırtınalarla haykırarak, tehditkâr rüzgarlarla camları döğerek, geçen gecenin bütün bürûdetini massetmiş olan soğuk terliklere çıplak ayaklarımı sokunca, içimde bakıyye-i leyl bir üşümenin titrediğini hissettim. Hizmetçim tabii ki uyuyordu, onu bu yakıcı soğukta sıcak yatağından kaldırmaya acırdım. Odamın kapısını açtım. Dışarıda kesici ve parçalayıcı kışın, müfteris soğukları yüzümü ve ellerimi tokatladılar. Bu merhametsiz tokatların altında kollarımı sıvadım. Abdestimi aldım. Odama dönünce yalancı bir sıcaklık, bir nefes-i teselli gibi, havlunun altından kollarıma, yüzüme, ıslanmış saçlarıma temas ediyordu. Daha fecr-i sâdık uyanmamıştı. Fecr-i kâzibin donuk, kırmızı sükuneti gecenin serâdik-i zalâm-ı bâridini parçalayarak büyüyor ve genişliyordu. Pencereye dayandım. Önümde, zîr-i pâyimdeki bütün evler, ebedî bir uykunun uyanılmaz kabuslarını itmâm ediyor gibi câmid ve bî-hayat duruyorlardı. Deniz, nâmahdut bir incimâd-ı laciverdi ile uyuyor ve fecrin zâil gölgeleriyle titreyen uzak ve sisli sahillere beyaz dalgalarıyla nihayetsiz bir hatt-ı fasıl çiziyordu.
 Evlerin arasında fakir ve nâçiz, fakat bir azamet-i maneviye ile semaya doğru yükselen Eski Cami'in küçük ve ihtiyar minaresi daha boştu. Sonra... Bu dakika-i ezeliyette, bütün o intihâ-i leyâl sincâbî zulmetler, mâî bir şeffafiyet-i sürh gibi takattur ederken, minarenin şerefesinde genç müezzin zıll-ı zâifi hareket etti. Ben hırkama bütün bütün büründüm. Soğuktan büzülmüş ve mütefekkir, bu kainat-ı melul ve esmere karşı unutulmaz bir hitab-ı ulûhiyetin hâtırası gibi derinden akis ve ruhumu lerze-rîz-i haşyet eden ezanı dinlerken, onbeş senedir kalkabildiğim bu büyük ve meşbû-ı ruhaniyet sabahların birincisini düşünüyordum. Ah, onbeş sene evvel...

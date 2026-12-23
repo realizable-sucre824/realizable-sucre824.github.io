@@ -1,17 +1,28 @@
-# Cumhuriyet Marşı
+## Cumhuriyet Marşı
 
-**Kategori:** Marşlar · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Cumhuriyet_Mar%C5%9F%C4%B1) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+İsmail Hikmet Ertaylan / Zeki Üngör (1923)
 
----
-
-Telif durumu: 
-
-Bu eser, kültürel öneminden ötürü Türkiye Cumhuriyeti'nde kamuya maledilmiştir ya da 5846 sayılı Fikir ve Sanat Eserleri Kanunu'na göre eserin koruma süresi dolmuştur. Kanun'un 27. maddesine göre:
-
-Koruma süresi eser sahibinin yaşadığı müddetçe ve ölümünden itibaren 70 yıl devam eder.
-
-Sahibinin ölümünden sonra alenileşen (herkesçe bilinir duruma gelen) eserlerde koruma süresi ölüm tarihinden sonra 70 yıldır.
-
-12. maddenin birinci fıkrasındaki hallerde (sahibinin adı belirtilmeyen eserlerde) koruma süresi, eserin aleniyet tarihinden sonra 70 yıldır; meğer ki eser sahibi bu sürenin bitmesinden önce adını açıklamış bulunsun.
-
-İlk eser sahibi tüzelkişi ise, koruma süresi aleniyet tarihinden itibaren 70 yıldır.
+Özgür, çağdaş vatandaşım,
+Yetmiş beşe erdi yaşım,
+Cumhuriyet kurulalı,
+Eğilmiyor benim başım.
+Vatan benim, bayrak benim,
+Tek ulusum, tek bedenim.
+Atatürk'ü aldık öncü,
+Bizler olduk tek güvenci,
+Yaşatmaya yemin ettik,
+Kadın, erkek, yaşlı, genci.
+Uygar benim, laik benim,
+Tek ulusum, tek bedenim.
+Yürüyoruz hep ileri,
+Geçtik nice ülkeleri,
+Aydınlatır yolumuzu,
+Cumhuriyet ilkeleri.
+Bilim benim, teknik benim,
+Tek ulusum, tek bedenim.
+Kendim seçtim meclisimi,
+Orda duydum gür sesimi,
+Bu uğurda seve seve ,
+Veririm son nefesimi.
+Asker benim, şehit benim,
+Tek ulusum, tek bedenim.

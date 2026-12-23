@@ -1,8 +1,6 @@
-# İlk Cinayet
+## İlk Cinayet
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/%C4%B0lk_Cinayet) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Ben hep acı içinde yaşayan bir adamım! Bu sıkıntı âdeta kendimi bildiğim anda başladı. Belki daha dört yaşında yoktum. O gün bugündür, yaptığım değil, hatta düşündüğüm kötülüklerin bile vicdanımda tutuşturduğu sonsuz cehennem sıkıntıları içinde hâlâ kıvranıyorum. Beni üzen şeylerin hiçbirini
 unutmadım. Anılarım sanki yalnız hüzün için yapılmış.

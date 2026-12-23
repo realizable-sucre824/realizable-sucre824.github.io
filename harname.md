@@ -1,21 +1,6 @@
-# Harnâme
-
-**Müellif / Kaynak:** Şeyhî (1371–1431) · **Kategori:** Tasavvuf ve Divan Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Harn%C3%A2me) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-| 
-
- |  Bu çalışmanın düzen ve biçim olarak Vikikaynak standartlarına ulaşması için elden geçirilmesi gerekmektedir.
-Eğer yardım etmek isterseniz,  yardım sayfasına bakabilirsiniz. 
+## Harnâme
 
 Şeyhî
-
-11177HarnâmeŞeyhî
-
- | “
-
- | 
 
 Zevk içinde cihân velî ŞEYHî
 
@@ -386,7 +371,3 @@ Ne kadar kim cihân-ı bî-ihlâs
 Ol şehün işi izz ü nâz olsun
 
 Düşmeninün gam ü niyaz olsun
-
- | ”
-
- |

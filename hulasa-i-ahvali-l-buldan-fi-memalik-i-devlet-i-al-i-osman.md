@@ -1,8 +1,6 @@
-# Hülâsâ-i Ahvâli’l-Buldan fi Memâlik-i Devlet-i Âl-i Osmân
+## Hülâsâ-i Ahvâli’l-Buldan fi Memâlik-i Devlet-i Âl-i Osmân
 
-**Müellif / Kaynak:** Osmanlı Coğrafya ve Tarih Risalesi · **Kategori:** Tarih ve Seyahatname · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/H%C3%BCl%C3%A2s%C3%A2-i_Ahv%C3%A2li%E2%80%99l-Buldan_fi_Mem%C3%A2lik-i_Devlet-i_%C3%82l-i_Osm%C3%A2n) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ahmed Cevdet Paşa
 
 (161a)…Kızıl Adalar dahî Kartal Nâhiyesi’ne dahil olup, Maltepe ve Üsküdâr arasında Bostancıbaşı köprüsü nâmıyla çay üzerinde bir büyük taş köprü vardır. Buradan ilerisi Üsküdâr şehri [tarafından] idare olunur. Bir mikdâr Üsküdâr’a doğru gidildiğinde Üsküdâr Bağlarına girilir. Bağların iç taraflarında Ayrılık
 Çeşmesi nâmıyla bir büyük çeşme ve leziz su akar ve koruluk meşcer saffeler ile bir mesîre olup Anadolı’ya giden râhiller ve ‘ale’l-husûs Hüccâc-ı Kirâm’a ihvânıyla mahall-i vedâ’ add olundığından Ayrılık Çeşmesi deyu isim tesmiyye olunmuşdur. Du‘a Meydânı, Ayrılık Çeşmesi’yle Üsküdâr arasında bir düz ve çayırlık meydân ve vâsi’a ve bir tarafında meşcer setler ve mâ-i lezîz-i cârî ve müferrah bir mesîre olup hüccâc-ı kirâmın mürûr ve ubûrunda mevki‘-i du‘a olmağla Du‘a Meydânı deyu isim tesmiyye olunmuşdur İbrâhim Ağa Çayırı, Üsküdâr bağları arasında bir düz çayır

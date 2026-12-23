@@ -1,12 +1,6 @@
-# Fatih Camii
+## Fatih Camii
 
-**Müellif / Kaynak:** Mehmed Âkif Ersoy (1873–1936) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Fatih_Camii) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-Mehmet Akif Ersoy
-
-4855Fatih CamiiMehmet Akif Ersoy
+Mehmed Âkif Ersoy
 
 Yatarken yerde ilhâdıyle haşr olmuş sefil efkâr,
 
@@ -166,7 +160,7 @@ Sufuf ayakta müselsel cibâl-i velveledâr
 
 Gibiydi. Her birisinden duyuldu sîne-fıkâr,
 
-Birer enîn-i tazarru ; birer niyâz-ı hazîn,
+Birer enîn-i tazarru ; birer niyâz-ı hazîn,
 
 Ki kalb-i rahmeti sızlattı şüphesiz o enîn!
 
@@ -193,12 +187,3 @@ Evet, hurûş ederek işte rahmet-i Subbûh,
 Bütün yüreklere serpildi kubbeden bir rûh:
 
 Rûh-i itmînan.
-
- | 
-Kaynak:  | 
-
-Telif durumu: 
-
- | 
-
- |

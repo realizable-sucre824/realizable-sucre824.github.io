@@ -1,8 +1,6 @@
-# Vire
+## Vire
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Vire) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 İki senedir Goça taraflarını alan, talan eden on altı bin kişilik Türk ordusundan şimdi, bu kalede yadigâr gibi, yüz elli asker kalmıştı. Onlar da işte iki yazdır padişahın gelmesini bekliyorlardı. Mutlaka alınacak olan "Kızılelma"nın yolu buradandı. Sonbahar başında bir gece Hamza Bey'in ulaklarından bir genç gelmişti. Ondan padişahın Acemistan hudûdunda olduğunu öğrendiler. Vâkıâ cephaneleri çoktu, silahları mükemmeldi. Lâkin sadece üç dört aylık erzakları vardı. Ne yapacaklardı? "Tata"ya giden geçitler kapalıydı. Etrafta her nevi kuşlar uçuşuyor... Ama, hiçbir kervan geçmiyordu.
 
@@ -22,7 +20,7 @@ Dedi.
 — Fakat elli kişi bu kaleyi tutamaz.
 — Biz on gün içinde döneriz.
 — On gün değil, on saat içinde neler olur...
-Barhan Bey, pek çok düşünen, hiç faka basmayan, akıllı cesurlardandı. Küçük, siyah gözleri daima karanlık bir inin derinliklerinden bakar gibi parlardı. Ne asildi, ne de kul.. Şehzâde Beyazıd'ın bütün Anadolu'yu hayrette bırakan meşhur pehlivanı kahraman Kuduz Ferhad'ın üvey kardeşiydi. Lâkin ona hiç benzemezdi. Kuduzun çelik zırhları kağıt gibi yırtan pençeleri, kalın demir kalkanları bir dokunuşta delen yumruğu, çeki taşını pamuk torbası gibi zahmetsizce kaldırıp, yirmi adım öteye atıveren bazusu Barhan Bey'de yoktu. Barhan Bey'in kısa vücudu, yuvarlak omuzları üstünde, hatta biraz sakil görünen kocaman bir başı vardı. Ağırlığından daima bir tarafa eğilmiş gibi duran bu başın içinde sönmez ateş, sönmez bir zekâ alevi tutuşuyordu. İşte bu mukaddes alev, onu daha pek genç iken en namlı kumandanların sırasına yükseltti. Yıllarca süren muharebenin hudutsuz meydanındaki en son nokta, en ileri kale, padişahın emriyle ona emanet edilmişti. Ordu gelinceye kadar ne yapıp yapıp, bu ücra kaleyi bırakmamak vazifesiydi. Halbuki akın için askerinden bir kısmını ayırsa, düşman hemen haber alacak, fazla kuvvetle kaleye yüklenecekti. Hem kuvveti ikiye ayırmak hiç münasip değildi. Zaten kuvvet de ne idi? Yüz  elli kişi...
+Barhan Bey, pek çok düşünen, hiç faka basmayan, akıllı cesurlardandı. Küçük, siyah gözleri daima karanlık bir inin derinliklerinden bakar gibi parlardı. Ne asildi, ne de kul.. Şehzâde Beyazıd'ın bütün Anadolu'yu hayrette bırakan meşhur pehlivanı kahraman Kuduz Ferhad'ın üvey kardeşiydi. Lâkin ona hiç benzemezdi. Kuduzun çelik zırhları kağıt gibi yırtan pençeleri, kalın demir kalkanları bir dokunuşta delen yumruğu, çeki taşını pamuk torbası gibi zahmetsizce kaldırıp, yirmi adım öteye atıveren bazusu Barhan Bey'de yoktu. Barhan Bey'in kısa vücudu, yuvarlak omuzları üstünde, hatta biraz sakil görünen kocaman bir başı vardı. Ağırlığından daima bir tarafa eğilmiş gibi duran bu başın içinde sönmez ateş, sönmez bir zekâ alevi tutuşuyordu. İşte bu mukaddes alev, onu daha pek genç iken en namlı kumandanların sırasına yükseltti. Yıllarca süren muharebenin hudutsuz meydanındaki en son nokta, en ileri kale, padişahın emriyle ona emanet edilmişti. Ordu gelinceye kadar ne yapıp yapıp, bu ücra kaleyi bırakmamak vazifesiydi. Halbuki akın için askerinden bir kısmını ayırsa, düşman hemen haber alacak, fazla kuvvetle kaleye yüklenecekti. Hem kuvveti ikiye ayırmak hiç münasip değildi. Zaten kuvvet de ne idi? Yüz elli kişi...
 Sipahi Mahmud tekrar sordu:
 
 — Erzak bitince ne yapacağız?
@@ -200,7 +198,7 @@ Diye haykırdılar.
 . . . . .
 
 🙝🙟
-Kalede kapalı kalanlar, Barhan Bey'in karşısında, ümitsiz bir inatla üç gün daha dayandılar. Geceleri dar kapıdan çıkmaya çalışıyorlardı. Fakat aksi gibi ayın on dördü idi. Her taraf gündüzden daha aydınlıktı. Sipahiler, dar kapıdan kayan her gölgeyi hemen deviriyorlardı. İçeride dudaklar kurumuş, susuzluk cana tak demişti. Cephaneleri de tükeniyordu. Sonlarını, akıbetlerini düşünmeye başladılar. Nihayet "Vire" şartını anlamak için silahlarının hepsini kalenin bedenlerinden aşağı atmaya karar verdiler. Dördüncü günü sabahı burcun etrafında ansızın bir ok, yay, kılıç, kalkan, tüfek, meç yağmuru başladı. Bu yağmur beş dakika kadar sürdü. Yeniçeriler, sipahiler, azepler için  bu silahları kucak kucak toplayıp tümseğin arkasına taşıdılar. Barhan Bey, hepsini dikkatle saydırdı. Denk denk bağlattı. Tam üç yüz kişinin silahları olduğuna kanaat getirdi. Sonra askerleriyle beraber kalenin kapısına doğru ilerledi. Bağırdı:
+Kalede kapalı kalanlar, Barhan Bey'in karşısında, ümitsiz bir inatla üç gün daha dayandılar. Geceleri dar kapıdan çıkmaya çalışıyorlardı. Fakat aksi gibi ayın on dördü idi. Her taraf gündüzden daha aydınlıktı. Sipahiler, dar kapıdan kayan her gölgeyi hemen deviriyorlardı. İçeride dudaklar kurumuş, susuzluk cana tak demişti. Cephaneleri de tükeniyordu. Sonlarını, akıbetlerini düşünmeye başladılar. Nihayet "Vire" şartını anlamak için silahlarının hepsini kalenin bedenlerinden aşağı atmaya karar verdiler. Dördüncü günü sabahı burcun etrafında ansızın bir ok, yay, kılıç, kalkan, tüfek, meç yağmuru başladı. Bu yağmur beş dakika kadar sürdü. Yeniçeriler, sipahiler, azepler için bu silahları kucak kucak toplayıp tümseğin arkasına taşıdılar. Barhan Bey, hepsini dikkatle saydırdı. Denk denk bağlattı. Tam üç yüz kişinin silahları olduğuna kanaat getirdi. Sonra askerleriyle beraber kalenin kapısına doğru ilerledi. Bağırdı:
 
 — Hepiniz iç avluya toplanın!
 Silahsız düşman, kendi lisanlarıyla tekrarladıkları bu emre bir koyun sürüsü usluluğu ile itaat etti... Barhan Bey, yalınkılıç sipahilerle kapıdan girdi. Avlu dolmuştu. İstese şimdi hepsini kılıçtan geçirebilirdi. Ama, hayır... Ona kafa değil... Erzak lazımdı.
@@ -225,7 +223,3 @@ Dedi. Üç gündür kirli renginden korkup tadamadıkları suları kana kana iç
 
 🙝🙟
 Bir ay geçmeden rehin asilzadelerle şövalyeleri kurtarmak için Prens Petonleç'in gönderdiği büyük erzak kervanı kalenin önüne yıkıldı. Dolu çuvallar, şişkin kazeviler, ağır tulumlar, birer birer içeri taşınıyordu. İç eyaletlerden çok uzaklardaki bu garip kalecik, mutlaka "Kızılelma"yı alacak büyük ordunun gelmesini, artık birkaç yıl daha rahat rahat bekleyecekti.
-
-## Dipnotlar
-
-## Kaynakça

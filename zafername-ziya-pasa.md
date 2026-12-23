@@ -1,8 +1,6 @@
-# Zafername (Ziya Paşa)
+## Zafername (Ziya Paşa)
 
-**Kategori:** Eleştirel şiirler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Zafername_%28Ziya_Pa%C5%9Fa%29) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ziyâ Paşa
 
 Zât-ı Hazret-i Sadâret-penâhî'nin girid memuriyetlerinde muzafferiyetlerine dâ'ir İzmid Matasarrıfı Sa'âdetlü Fazıl Paşa Hazretleri'nin Nazm Eylediği Zafer-Nâme'dir
 
@@ -236,7 +234,7 @@ Aldadup Avrupa'yı âlemi etdin iğfal
 
 Bu ne tâli' ki cihân hasmın iken bunca zemân
 
- Müstakillen olasın taht-nişîn-I ikbâl
+ Müstakillen olasın taht-nişîn-I ikbâl
 
 Müslüman la’net eder gayr-I müselmân la’net
 

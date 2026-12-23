@@ -1,8 +1,6 @@
-# Gizli Mâbed
+## Gizli Mâbed
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Gizli_M%C3%A2bed) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Geçen gün Tokatlıyan'da Sermet bana genç bir Frenk takdim etti. Sorbon'dan arkadaşmış! Kumral, çini mavi gözlü, güzel, narin, nazik bir çocuk! Azgın bir "Şark" meftunu! İlk lafı bu oldu:
 
@@ -21,7 +19,7 @@ Dedim.
 Diye mübalâğalı bir tehâlükle başımı salladım: "Sabit fikir"lerinin hududunu aşamayan Frenkler ne masumdurlar! Bu genç Avrupalı da bunlardan biriydi. Türkiye'ye dair konuşmaya başladık. İddia ediyordu ki, biz kendimizi tanımıyoruz; en güzel, en zengin, en bediî sokaklarımıza pis diyoruz. Artık güzellikten mahrum Avrupa binalarına, muazzam caddelere; tabiatı öldüren hendese çizgilerine kıymet veriyoruz... Rumlara hiddeti, garez derecesini geçiyordu. Beyoğlu'ndan öyle nefret etmişti ki: "Ne iğrenç Garp karikatürü, yarabbi!" derken âdeta sarararak tiksiniyordu. Kafası Loti'nin muhayyilesiyle doluydu. Bizim sefalet, vahşet, cehalet dediğimiz perişanlıklarımıza o "harika!" diyor, bu nihayetsiz mezbeleler, baykuşlu viraneler karşısında nasıl olup da bediî bir heyecan duymadığımıza şaşıp kalıyordu. Nihayet kendisinin, Avrupalılaşmamış bir Türk evine götürülmesini benden rica etti. Aklıma birdenbire Karagümrük'te oturan ihtiyar süt annem geldi. Bu gayet sofu ve gayet stoik, gayet muhafazakâr bir kadındır, kendinden büyük eski Arap halayıkçığıyla oturur, kocasından kalan ufacık bir iratla rahat rahat geçinir.
 
 — Öyleyse sizi hiç Avrupalılaşmamış ihtiyar bir dulun evine götüreyim!
-Dedim. Teşekkür etti. Sevindi: 
+Dedim. Teşekkür etti. Sevindi:
 
 — Ne vakit?..
 — Bugün, hatta isterseniz şimdi.

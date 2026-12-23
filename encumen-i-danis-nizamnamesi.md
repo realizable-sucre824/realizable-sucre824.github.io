@@ -1,10 +1,6 @@
-# Encümen-i Daniş Nizamnamesi
+## Encümen-i Daniş Nizamnamesi
 
-**Müellif / Kaynak:** Osmanlı Bilimler Akademisi Nizamnamesi (1851) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Enc%C3%BCmen-i_Dani%C5%9F_Nizamnamesi) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-= Encümen-i Daniş Nizamnamesi (1850) =
+Osmanlı Devlet Belgesi (1851)
 
 ### Encümen-i Daniş Terkibi ve Azasının Seçim Şekli
 Birinci Bend

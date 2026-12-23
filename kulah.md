@@ -1,8 +1,6 @@
-# Külah
+## Külah
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/K%C3%BClah) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Mıstık, katmerli bir muhacirdi. Bulgaristan'da doğmuş, büyüyüp biraz aklı başına gelince hemen sınırın on dakika ötesine kapağı atmıştı. "Türkiye değil mi? Sınırı geçer geçmez Bağdat'a kadar hepsi eşit!" diyordu. Az zamanda Babyak'taki Türkçe bilmez Pomakların akıl hocası oldu. Bulgaristan'da kalan akrabalarıyla mektuplaşmaya gerek yoktu. Onlarla, Bulgar sınır karakolundaki nöbetçinin süngüsü altında, küçük bir hediye karşılığında, saatlerce oturup konuşabilirdi. Kurnazlığı sayesinde memleketinden çıkmadan muhacir olmuştu. Hatta içtiği "Karasu" bile doğduğu kasabadan geçiyordu. Fakat bir gün Babyak mıntıkasında "sınır düzenlemesi" yapıldı. Yerleştiği köy yine Bulgarlara kalınca, yuvasını bozmaya mecbur oldu. Bu sefer hudut kenarının içerilere eşit olmadığını anladı. Ta Nevrekop'a kadar indi. Dört beş sene geçmeden Balkan Harbi patladı. Hemen annesiyle İstanbul'a kaçtı. Dimetoka'nın methiyle kulakları dolmuştu. Kalktı, oraya gitti. Bir köye yerleşti.
 İçinden "Artık biz ölünceye kadar savaş olmaz!" diyordu. Köyünün kahvesinde Birinci Cihan Harbi'nin havadislerine inanamadı. Fakat...
@@ -17,7 +15,7 @@ Mıstık, henüz geldiği kasabanın hanından girerken yine bu herifi gördü. 
 
 — Hayvan almaya mı geldin?
 — Sana ne?
-. . . . . . . 
+. . . . . . .
 
 — Neye geldimse geldim.
 Mıstık, kirli zayıf elini seyrek sarı bıyıklarına kaldırdı. Çakır gözleri bakacak yer bulamadı. Renksiz dudaklarını kısarak gülümsedi:
@@ -28,7 +26,7 @@ Molla da gülümsedi. Döndüler. Hanın avlusuna doğru yan yana yürüdüler. 
 Mıstık koynundan tütün kesesini çıkardı. Molla'ya uzatırken, peykenin yanındaki pencereden içeriye bağırdı:
 
 — Bize iki kahve getir.
-Molla:    
+Molla:
 
 — Ben oruçluyum! dedi.
 Mıstık anlamadı:

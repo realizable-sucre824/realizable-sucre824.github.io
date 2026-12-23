@@ -1,8 +1,6 @@
-# Niçin Zengin Olmamış?
+## Niçin Zengin Olmamış?
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Ni%C3%A7in_Zengin_Olmam%C4%B1%C5%9F%3F) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 "Bir Sultanî mualliminin hâtırat defterinden üç dört sahîfe"
 . . . . . . . . . . . . . . . . . . . . . . .

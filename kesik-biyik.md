@@ -1,8 +1,6 @@
-# Kesik Bıyık
+## Kesik Bıyık
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Kesik_B%C4%B1y%C4%B1k) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Darvin denilen adamın sözüne inanmalı. Evet. İnsanlar mutlaka maymundan türemişler! Çünkü işte neyi görsek hemen taklit ediyoruz; oturmayı, kalkmayı, içmeyi, yürümeyi, hâsılı hâsılı her şeyi…
 Ne kadar adamlar vardır ki hiç ihtiyaç yokken «monokl» dediğimiz tek gözlükleri takarlar. Çünkü terzide seyrettikleri moda albümlerinde­ki resimler tek sözlüklüdür.

@@ -1,10 +1,7 @@
-# Kâtip Çelebi'nin deniz ve donanma hakkında korsanlara öğütleri
+## Kâtip Çelebi'nin deniz ve donanma hakkında korsanlara öğütleri
 
-**Müellif / Kaynak:** Kâtip Çelebi (1609–1657) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/K%C3%A2tip_%C3%87elebi%27nin_deniz_ve_donanma_hakk%C4%B1nda_korsanlara_%C3%B6%C4%9F%C3%BCtleri) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Kâtip Çelebi
 
----
-
-## İlgili metin
 Tenbih. Gizli değildir ki bu Osmanlı Devleti'nde en büyük dayanak olup şanına iş-güç edinüp önem verilmek ön sırada bulunan deniz işleridir. Zira, bahtı-gelişen devletin revnak ve unvanı iki karaya ve iki denize(1) hükmetmektedir. Bundan başka Osmanlı ülkesinin çoğu adalar ve kıyılar olduğundan hele saltanatın yöresi, yani İstanbul'un velinimetinin iki deniz olduğunda hiç şüphe yoktur. Bundan sonra, dünyanın dört bölüğünden biri olan Avrupa'ya İslamlar yakın zamanlarda geçüp burası ile ilgilendiler. Eski padişahlar, olağan-üstü sayılacak savaşlar ve tedbirlerle ancak Rumeli, Bosna ve Üngürus (Macaristan)'un birazını ele geçirebildiler. Söylenen yerler Avrupa'nın bir kıyısıdır. Bu kadarını elde tutmak, gözetüp korumak denizlerin elde bulunmasına bağlı olduğu için geçmişte büyük himmet ederlerdi. Bugün de önemil olan gafleti koyup yine elden geleni yapmaktır. Cenab-ı Hakk başarı versin. Bundan sonra öğütleri söylemeğe başlayalım.
 Birinci Öğüt budur ki, kapudan kendi korsan değil ise deniz işinde ve deniz savaşı üzerinde korsanlarla danışık edüp dinleye. Yalnız kendi bildiğine gidenler çoğu pişman olagelmişlerdir. Hele bu yolda bir yanlış yapılırsa ziyanı yalnız kendisine değildir.
 İkinci Öğüt budur ki, donanma gemileri mümkün oldukça Tersane-i Amire'de yapıla, hem zamanıyla yetişür, tez olur, hem de reayaya zulüm o kadar hafif olur.
@@ -64,6 +61,4 @@ Barut perdaht olmak: Barutun nemi alınmak, kimya yoluyla barutu temizlemek ve p
 Levent yazmak: Levent, XV. yüzyıl sonuyla XVI. yüzyılda Türk korsan gemilerinde çalışan ve Akdeniz'de iş gören güçlü, kuvvetli denizci "Korsan" Türklerden Osmanlı donanması hizmetine girmiş olan savaşçı asker. Donanmanın yaya tüfekçi askeri. Levent yazmak. Deniz kıyısındaki Türklerle "levend-i rumi" denilen adalardaki Rumlardan Türk gemilerine savaşçı deniz eri toplamak. Bunların alınması için bir kılıç veya mızrak, yahut ta bir tüfek veya tabancaları olması yeterdi.
 Vesselam: '"ve"s-selamü ala men ittebaa el-hüda (esenlik doğru yolu tutanların üzerine olsun) ayetinin (Taha süresi, 47) bir parçasının kısaltılmış şekli olup "işte bu kadar, artık bitti" anlamına sözü kısa kesmek deyimi olarak kullanılır.
 
-## Kaynakça
 Katip Çelebi - Tuhfetü'l Kibar Fi Esfari'l Bihar
-İlgili metin

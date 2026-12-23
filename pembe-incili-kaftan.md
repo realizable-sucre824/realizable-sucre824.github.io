@@ -1,8 +1,6 @@
-# Pembe İncili Kaftan
+## Pembe İncili Kaftan
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Pembe_%C4%B0ncili_Kaftan) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Büyük kubbeli serin Dîvan, bugün daha sakin, daha gölgeliydi. Pencerelerden süzülen mavi, mor, sincâbî bahar ışıkları, çinilerinin yeşil derinliklerinde birikiyor, koyulaşıyordu. Yüksek ipek şiltelere diz çökmüş yorgun vezirler, önlerindeki halının renkli nakışlarına bakıyorlar, uzun beyaz sakalını zayıf eliyle tutan ihtiyar sadrazamın sönük gözleri, gayet uzak, gayet karanlık şeyler düşünüyor gibi, mevcûd olmayan noktalara dalıyordu.
 
@@ -77,7 +75,7 @@ Muhsin Çelebi biraz durdu. Yutkundu. Gülümsedi:
 
 — Çünkü ben boyun eğmem, el etek öpmem, dedi; halbuki zamanın devletlileri mevkilerine hep boyun eğip, el etek hatta ayak öpüp, bin türlü tabasbusla, riya ile, tekâpu ile çıktıklarından etraflarına daima hep bu zelil mazilerinin çirkin hareketlerini tekrarlayanları toplarlar. Gözdeleri, nedimleri, himaye ettikleri, hep denî riyakarlar, ahlâksız müdâhinler, namussuz maskaralar, haysiyetsiz dalkavuklardır. Mert, doğru, izzetinefis sahibi, hür, vicdanının sesine kulak veren bir adam gördüler mi, hemen garez olur, mahvına çalışırlar. Gedik Ahmed Paşa niçin hançerlendi, paşam?
 — ....
-Sadrazam yavaşça dişlerini sıktı. Gözlerini süzdü. Tuttuğu kağıdı buruşturdu. Hiddetlenemiyordu. Ama hiddetlendiği zamanlarda olduğu gibi yanaklarına bir titreme geldi. Vezirken değil, hatta daha beylerbeyi iken bile karşısında akranlarından kimse böyle dümdüz laf söyleyememişti. Tekrar "Acaba deli mi?" diye düşündü. Deli değilse... Bu ne küstahlıktı. Bu derece küstahlık, "nizamı âleme" muhalif değil miydi? Gözlerini daha beter süzdü. İçinden, "Şunun başını vurdursam..." dedi. Kapıcılara bağırmak için ağzını açacaktı. Ansızın vicdanının -neresi olduğu bilinmeyen bir yerinden gelen- derin sesini işitti: "İşte, sen de tabasbus, riya, tekâpu yollarından yükselenler gibi, serbest, düz, bir lafı çekemiyorsun! Sen de karşında mert bir insan değil, ayaklarını yalayan bir köpek, zilletinin altında iki kat olmuş bir maskara, bir rezil istiyorsun!"  Süzgün gözlerini açtı. Avucunda sıktığı kağıdı yanına koydu. Tekrar Muhsin Çelebi'ye baktı. Ortasında geniş bir kılıç yarasının izi parlayan yüksek alnı...al yanakları...yeni tıraşlı beyaz, kalın boynu...biraz büyücek, eğri burnu...ince sarığı...tıpkı Şehnâme sahifelerinde görülen eski kahramanların resimlerine benziyordu. Evet, bu, alnında yarası görülen kılıcın yere düşüremediği canlı bir kahramandı. İnsaflı sadrazam, vicdanının ruhuna akseden sesini, gururunun karanlığı ile boğmadı. "Tam bizim aradığımız adam işte..." dedi. Bu kadar pervasız bir adam devletine, milletine yapılacak hakareti de çekemez, ölümden korkarak, göreceği hakaretlere eyvallah diyemezdi. Kavuğunu hafifçe salladı:
+Sadrazam yavaşça dişlerini sıktı. Gözlerini süzdü. Tuttuğu kağıdı buruşturdu. Hiddetlenemiyordu. Ama hiddetlendiği zamanlarda olduğu gibi yanaklarına bir titreme geldi. Vezirken değil, hatta daha beylerbeyi iken bile karşısında akranlarından kimse böyle dümdüz laf söyleyememişti. Tekrar "Acaba deli mi?" diye düşündü. Deli değilse... Bu ne küstahlıktı. Bu derece küstahlık, "nizamı âleme" muhalif değil miydi? Gözlerini daha beter süzdü. İçinden, "Şunun başını vurdursam..." dedi. Kapıcılara bağırmak için ağzını açacaktı. Ansızın vicdanının -neresi olduğu bilinmeyen bir yerinden gelen- derin sesini işitti: "İşte, sen de tabasbus, riya, tekâpu yollarından yükselenler gibi, serbest, düz, bir lafı çekemiyorsun! Sen de karşında mert bir insan değil, ayaklarını yalayan bir köpek, zilletinin altında iki kat olmuş bir maskara, bir rezil istiyorsun!" Süzgün gözlerini açtı. Avucunda sıktığı kağıdı yanına koydu. Tekrar Muhsin Çelebi'ye baktı. Ortasında geniş bir kılıç yarasının izi parlayan yüksek alnı...al yanakları...yeni tıraşlı beyaz, kalın boynu...biraz büyücek, eğri burnu...ince sarığı...tıpkı Şehnâme sahifelerinde görülen eski kahramanların resimlerine benziyordu. Evet, bu, alnında yarası görülen kılıcın yere düşüremediği canlı bir kahramandı. İnsaflı sadrazam, vicdanının ruhuna akseden sesini, gururunun karanlığı ile boğmadı. "Tam bizim aradığımız adam işte..." dedi. Bu kadar pervasız bir adam devletine, milletine yapılacak hakareti de çekemez, ölümden korkarak, göreceği hakaretlere eyvallah diyemezdi. Kavuğunu hafifçe salladı:
 
 — Seni Tebriz'e elçi göndereceğiz.
 Muhsin Çelebi sordu:
@@ -89,7 +87,7 @@ Muhsin Çelebi sordu:
 — Seviyorum.
 Hakim sadrazam doğruldu. Arkasına dayandı:
 
-—  Pekâlâ  öyleyse, dedi, bu habis "elçiye zeval yok" kaidesini kabul etmez. Bizimle rekabet davasındadır. Er meydanında hakkımızda yapamadıklarını bizim göndereceğimiz elçiye yapmak ister. İhtimal işkenceyle idam eder. Çünkü Allah'tan korkusu yoktur. Halbuki elçimize yapılacak hakaret devletimize demektir. Bize öyle bir adam lazım ki, hakaret görünce başından korkmasın... Bu hakareti aynıyla o habise iade etsin... Devletini seversen sen bu fedakarlığı kabul edeceksin!
+— Pekâlâ öyleyse, dedi, bu habis "elçiye zeval yok" kaidesini kabul etmez. Bizimle rekabet davasındadır. Er meydanında hakkımızda yapamadıklarını bizim göndereceğimiz elçiye yapmak ister. İhtimal işkenceyle idam eder. Çünkü Allah'tan korkusu yoktur. Halbuki elçimize yapılacak hakaret devletimize demektir. Bize öyle bir adam lazım ki, hakaret görünce başından korkmasın... Bu hakareti aynıyla o habise iade etsin... Devletini seversen sen bu fedakarlığı kabul edeceksin!
 Muhsin Çelebi hiç düşünmedi:
 
 — Ettim efendim, fakat bir şartla, dedi.
@@ -149,7 +147,3 @@ Cevabını alınca onları başından savdı. Geniş bir nefes aldı. Evine uğr
 — Ya ne yaptın?
 — Hiç!
 Sadrazam ısrar etti, tekrar tekrar sordu. Kaftanın ne olduğunu bir türlü anlayamadı. Muhsin Çelebi, yaptığı ile iftihar edecek kadar küçük ruhlu değildi. O akşam Üsküdar'a döndü. Ertesi günü yedi bin altına geri almak için kendisini bulan Sırmakeş Toroğlu'na da kaftanı ne yaptığını söylemedi. Meraklı İstanbul'da, hiç kimse, meşhur Pembe İncili Kaftan'ın "nasıl, nerede, niçin" bırakıldığını öğrenemedi. Tebriz sarayındaki macera, tarihin karanlığına karıştı, sır oldu. Fakat eski zengin Muhsin Çelebi, bu kaftan için girdiği borçları verip çiftliğini, mandırasını, iradlarını rehinden kurtaramadı. Elçilikten yadigar kalan atı ile murassâ takımını satıp Kuzguncuk'ta minimini bir bahçe aldı. Onu ekip biçti. Çoluğunun çocuğunun ekmeğini çıkardı. Ölünceye kadar Üsküdar pazarında sebzevatçılık etti. Pek fakir, pek acı, pek mahrum bir hayat geçirdi. Ama yine ne kimseye boyun eğdi, ne de bütün servetini bir anda yere atmakla gösterdiği fedakarlığa dair gevezelikler yaparak boşu boşuna pohpohlandı!
-
-## Dipnotlar
-
-## Kaynakça

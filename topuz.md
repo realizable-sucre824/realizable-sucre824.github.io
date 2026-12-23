@@ -1,8 +1,6 @@
-# Topuz
+## Topuz
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Topuz) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Küçük pâyitahtın karışık sokakları bugün çok kalabalıktı. Tıpkı ilkbaharda bir bayram gibi... Bütün kadınlar, bol beyaz yenli, sırma yelekli pazar esvaplarını giymişler, beyaz poturlu dinç erkeklerin dolu testilerle sundukları şarapları içerek coşuyorlardı. Genç, ihtiyar, kadın, çocuk... Nihayetsiz bir "Hurrâ" zinciri, bağırarak, sallanarak kalabalığın içinden geçiyor, canlı bir girdap dalgası halinde, döne döne, sarayın meydanında birikiyordu. Kiliselerin çanları uğulduyordu. Saray kapısının önünde cesur Boyar atlıları saf saf olmuş, bekliyorlardı. Sabahtan beri çektiği şaraplarla epeyce başı dönen meşhur kumandan tolgasının siperini geri itti. Atının ağır üzengileri üstünde biraz kalktı. İleriye baktı. Yanındaki birinci zâbitine:
 
@@ -14,7 +12,7 @@ Küçük pâyitahtın karışık sokakları bugün çok kalabalıktı. Tıpkı i
 — Hem de "Bizans'a lâyıkız" derler.
 — Nerede o incelik?
 — Nerede?..
-—  .....
+— .....
 Önlerinde birdenbire genişleyen sık bir "hurrâ" halkası ikisini de susturdu. Gemlerini kastılar. Atlarını biraz çektiler. Kumandan, istiklâlini kazanan halkın bu deli, bu sarhoş sevincine bakıyor, keyifleniyordu. Yarı baygın kızlar, şen delikanlıların kucaklarında, gaydaların âhengine ayak uyduruyorlar, "Yaşasın prens! Yaşasın prens!" nakaratını haykırışarak yeni hükümdarlarının şerefine testileri deviriyorlar, oynuyorlar, sıçrıyorlardı... Son Eflâk tacını giyen papazı, Tergoviç'te bozan Mehmed Bey, bir sene vardı ki, kendisini sancak beyi ilan etmişti. Ama, Eflâklılar, bu hâkime boyun eğmemiş, Zips Kontu Zapolya'dan imdat istemişlerdi. İşte bu tehlikeli ittifaktan ürken Mehmed Bey çarçabuk onların haklarını, imtiyazlarını, istiklâllerini vermişti. Açık mavi, bulutsuz ufukta yükselen güneşin aydınlığı kahraman Boyar atlılarının uzun mızraklarını yaldızlıyordu. Kumandan, zırhlı göğsünü kabartan tatlı bir teessürle bir halka, bir askerine bakıyor; mahmuzlarıyla dokunarak atını şahlandırıyordu. Birinci zâbit, onun gibi iri yarı, yakışıklı değildi. Kara kuru bir şey... Uzun saçları kırdı. Köse yüzü hem zayıf, hem buruşuktu. Neşeli kumandan, hora tepenler geçince, yine atını ileri sürdü.
 
 — Kansız bir zafer kazandık!
@@ -94,7 +92,7 @@ Tercüman, kumandana anlattı. Aldığı cevabı Türkçe tekrarladı:
 — Pekâlâ...
 — Haydi.
 ..........
-Kumandan, atını şahlandırarak "Hurrâ, hurrâ!.." diye kendisini alkışlayan keyifli halka boyun kırarak kabarıyordu. Bu ne zaferdi! İşte koca bir Türk elçisi arkasından yaya geliyordu. Sarayın kapısına gelince attan atladı. Tercüman vasıtasıyla nasıl arkasından huzura  gireceklerini, nasıl selam vereceklerini, nasıl dîvân duracaklarını, elçiyle "meşin kılıflı bir davul, kırmızı torbaya konulmuş bir sancak, ağır bir topuz" taşıyan üç askere anlattı. Kılıcını çekti. Taş basamakları bir hamlede çıktı. Büyük dehlizi geçti. Yeni mâbeyinin adamları, Türk elçisini görmek için kapılara üşüşüyorlardı. Elçi, büyük kavuğunu sallaya sallaya yürüyordu! Adımları hem seyrek, hem ağırdı. Etrafında kendine bakanlara gülümsüyor, selamlar veriyordu. İri, siyah gözleri pek şen, pek parlaktı. Sağ kaşı yukarı kalkıktı. Kavuğunun kenarına dokunuyordu. Kumandan taç salonuna gelince durdu, döndü. Türkler'in kıyafetinde teşrifata mugâyir bir şey var mı gibi dikkatle hepsini bir süzdü. Sonra eliyle elçinin pek öne eğilmiş kavuğunu düzeltti. Biraz geri itti. Prensin huzurunda nasıl eğileceklerini işaretle anlattı. Sonra iki tarafında yalın kılıç nöbetçiler duran yüksek kapı perdesini açtı. Önden girdi. Tahtta oturan prense ilerledi. Yerlere kadar eğildi. Geri çekildi. Dışarı çıktı. Elçiyle üç Türk ortada kaldılar... Yüksek tahtın etrafına bütün Boyar reisleri, meşhur muharipler, voyvodalar dizilmişlerdi. Hepsi ayakta duruyorlardı. Açık pencerelerden giren çiğ bir aydınlık, bu ağır saray sükununa karışıyor, kalabalık salona tenha bir mâbed hali veriyordu. Elçi koynundan çıkardığı beratı öptü. Başına koydu. Sonra yere bakarak ilerledi. Tahtta murassâ bir heykel gibi kımıldamayan prense uzattı. Prensin sağ elinde altın bir asâ vardı. Sol eliyle aldığı bu kağıda gayet ehemmiyetsiz bir şeymiş gibi baktı. Sonra solundaki mavi sorguçlu genç mâbeyincisine verdi. Elçi yine gözleri yerde, geri geri gitti. Ortadaki neferin omuzundan topuzu aldı. Bu gayet ağır, altın yaldızlı, sarı parlak kabzalı bir aletti. Yere bakarak yürüyor, gülümsüyordu. Bütün gözler hareketini takip ediyordu. Tahtın önüne geldi. Ansızın... Gözle görülmeyecek bir çabuklukla havaya kaldırdığı bu müthiş topuzu prensin elmaslı tacına öyle bir indirdi ki...
+Kumandan, atını şahlandırarak "Hurrâ, hurrâ!.." diye kendisini alkışlayan keyifli halka boyun kırarak kabarıyordu. Bu ne zaferdi! İşte koca bir Türk elçisi arkasından yaya geliyordu. Sarayın kapısına gelince attan atladı. Tercüman vasıtasıyla nasıl arkasından huzura gireceklerini, nasıl selam vereceklerini, nasıl dîvân duracaklarını, elçiyle "meşin kılıflı bir davul, kırmızı torbaya konulmuş bir sancak, ağır bir topuz" taşıyan üç askere anlattı. Kılıcını çekti. Taş basamakları bir hamlede çıktı. Büyük dehlizi geçti. Yeni mâbeyinin adamları, Türk elçisini görmek için kapılara üşüşüyorlardı. Elçi, büyük kavuğunu sallaya sallaya yürüyordu! Adımları hem seyrek, hem ağırdı. Etrafında kendine bakanlara gülümsüyor, selamlar veriyordu. İri, siyah gözleri pek şen, pek parlaktı. Sağ kaşı yukarı kalkıktı. Kavuğunun kenarına dokunuyordu. Kumandan taç salonuna gelince durdu, döndü. Türkler'in kıyafetinde teşrifata mugâyir bir şey var mı gibi dikkatle hepsini bir süzdü. Sonra eliyle elçinin pek öne eğilmiş kavuğunu düzeltti. Biraz geri itti. Prensin huzurunda nasıl eğileceklerini işaretle anlattı. Sonra iki tarafında yalın kılıç nöbetçiler duran yüksek kapı perdesini açtı. Önden girdi. Tahtta oturan prense ilerledi. Yerlere kadar eğildi. Geri çekildi. Dışarı çıktı. Elçiyle üç Türk ortada kaldılar... Yüksek tahtın etrafına bütün Boyar reisleri, meşhur muharipler, voyvodalar dizilmişlerdi. Hepsi ayakta duruyorlardı. Açık pencerelerden giren çiğ bir aydınlık, bu ağır saray sükununa karışıyor, kalabalık salona tenha bir mâbed hali veriyordu. Elçi koynundan çıkardığı beratı öptü. Başına koydu. Sonra yere bakarak ilerledi. Tahtta murassâ bir heykel gibi kımıldamayan prense uzattı. Prensin sağ elinde altın bir asâ vardı. Sol eliyle aldığı bu kağıda gayet ehemmiyetsiz bir şeymiş gibi baktı. Sonra solundaki mavi sorguçlu genç mâbeyincisine verdi. Elçi yine gözleri yerde, geri geri gitti. Ortadaki neferin omuzundan topuzu aldı. Bu gayet ağır, altın yaldızlı, sarı parlak kabzalı bir aletti. Yere bakarak yürüyor, gülümsüyordu. Bütün gözler hareketini takip ediyordu. Tahtın önüne geldi. Ansızın... Gözle görülmeyecek bir çabuklukla havaya kaldırdığı bu müthiş topuzu prensin elmaslı tacına öyle bir indirdi ki...
 ...Salonun içinde kimse kımıldayamadı. Hepsi olduğu yerde dondu. Taş kesildi. Akabinde kaftanının altından büyük bir kılıç sıyıran elçi, Ulahça:
 
 — İşte gördünüz ya... İstiklâl sevdasına düşen asi cezasını buldu!
@@ -104,7 +102,7 @@ Diye haykırdı. Gözleri alevlenmiş, boyu birdenbire bir dev kadar büyümüş
 Sonra sancağı tutana da:
 
 — Haydi, çabuk koş, meydana sancağı dik!
-Emrini verdi. 
+Emrini verdi.
 
 — Başüstüne...
 — Başüstüne...
@@ -119,7 +117,3 @@ Sebebi bilinmez bir korkunun şaşırtıcı heyecanıyla dilleri tutulmuş kurt 
 
 🙝🙟
 Sarayın dışındaki muhafızlar da, içerdekiler gibi şaşırdılar. Korkudan kımıldayamadılar. Silahlarını yerlere atıp teslim oldular. Yalnız iki kişinin... Davul çalana "Teşrifatı bozuyorsunuz!" diye kılıç kaldıran sarhoş kumandanla, dolu dizgin kaçmak isteyen birinci zâbitin kelleleri uçuruldu! İşte bu kadar..
-
-## Dipnotlar
-
-## Kaynakça

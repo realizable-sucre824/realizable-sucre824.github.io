@@ -1,20 +1,6 @@
-# Oğuz Kağan Destanı
+## Oğuz Kağan Destanı
 
-**Müellif / Kaynak:** Anonim Türk Destanı · **Kategori:** Kadim Türk Metinleri · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/O%C4%9Fuz_Ka%C4%9Fan_Destan%C4%B1) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-| 
-
- | Bu sayfada devam eden bir çalışma vardır.
-
-Dilerseniz, siz de yardım edebilirsiniz:
-
-Eğer çalışma yarıda kalmışsa, çalışmayı başlatan kişiyle iletişime geçip, sayfanın durumunu ona sorabilirsiniz.
-
-Sayfanın geçmişinden  sayfa üzerinde uğraşanları görebilirsiniz.
-
- | Üzerinde 7 günden fazla değişiklik yapılmayan sayfalardan kaldırılmalıdır.
+Anonim (Türk Destanı)
 
 bolsun-ğıl dep dediler. anung angağu-su
 
@@ -108,13 +94,13 @@ song dedi, kim: şung-kar-nung ang(a)ğu-
 
 sı uşbu durur: (?) buğu y(i)di, aduğ y(i)di: çıdam
 
-öldürdi, demür bolsa:  kıyant(kat)-nı şung-
+öldürdi, demür bolsa: kıyant(kat)-nı şung-
 
 kar y(i)di: ya okum öldürdi, y(e)s bolsa, dep dedi.
 
-kiddi. dakı  kıyant(kat)-nıng anguğu-su uşbu
+kiddi. dakı kıyant(kat)-nıng anguğu-su uşbu
 
-durur: (?) k(e)ne kün-lerde bir kün 
+durur: (?) k(e)ne kün-lerde bir kün
 
 oğuz kağan bir yir-de dengri-ni çalbarğu-
 
@@ -126,7 +112,7 @@ ay-dın koğulğu-luğ-rak
 
 irdi. oğuz kağan yürüdi, kördi, kim:
 
-uşbu yaruk-nung ara-sında bir kız 
+uşbu yaruk-nung ara-sında bir kız
 
 bar irdi, yalğuz oldurur irdi. yakşı körük-
 
@@ -152,7 +138,7 @@ yarudı. üç irkek oğul-nı doğurdı. birin-çi
 
 si-ge kün adı koydı-lar, üçün-çü
 
-sü-ge yulduz ad koy-dılar. k(e)ne bir kün 
+sü-ge yulduz ad koy-dılar. k(e)ne bir kün
 
 oğuz kağan av-ğa kiddi. bir
 
@@ -195,17 +181,3 @@ doy birdi. il kün-ge çar-lığ
 [EKSİK]
 
 çarlap kinge-şdi-ler, keldi-ler. kırık şire
-
- | 
-
-Kaynak: Bang, W.; Rahmeti, G.R. (1936). Oğuz Kağan Destanı. istanbul Üniversitesi Edebiyat Fakültesi Türk Dili Semineri Neşriyatı
-
-Telif durumu: 
-
- | 
-
- | 
-
-Bu maddede yer alan eser anonimdir
-
-Anonim eser, sahibinin kim olduğu bilinmeyen/tespit edilemeyen eserdir. Telif hakkı koruması, genellikle eserin sahibinin bilindiği durumlarda geçerli olur. Bu nedenle sahibi bilinmeyen, anonim eserler telif hakkıyla korunmaz, yani kamu malıdır. Yine de, aksi durumun öngörüldüğü hâllerde bu durumun sayfada belirtilmesi ve ilgili telif şablonunun konulması gereklidir. Aksi takdirde Vikikaynak telif hakkı politikasının ihlali söz konusu olabilir ve sayfa silinebilir.

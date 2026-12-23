@@ -1,9 +1,18 @@
-# N'ola Fahr Etse Yazarken Hame Na't u Midhatin
+## N'ola Fahr Etse Yazarken Hame Na't u Midhatin
 
-**Kategori:** Gazeller · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/N%27ola_Fahr_Etse_Yazarken_Hame_Na%27t_u_Midhatin) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Nef‘î
 
----
-
-Telif durumu: 
-
-Bu eser, başka bir eserin bilimsel olmayan metodlarla oluşturulmuş bir transkripsiyonu veya faksimilesi olup ana eserden bağımsız bir telif hakkı korumasına sahip değildir. 5846 sayılı Fikir ve Sanat Eserleri Kanunu'un işlenmiş eserleri tanımlayan 6. maddesine göre; henüz yayımlanmamış olan bir eserin ilmi araştırma ve çalışma neticesinde yayımlanmaya elverişli hale getirilmesi (ilmi bir araştırma ve çalışma mahsulü olmayan alelade transkripsiyonlarla faksimileler istisna olmak üzere) halinde oluşturulan eser telif korumasına tâbi olacaktır. Ancak bu eser kanunun gösterdiği istisna kapsamında olduğundan kamu malıdır.
+N'ola fahr etse yazarken hame na't u midhatin,
+Ol Resul-i Kibriyanın vasf-ı zat-ı devletin.
+Bi-nazir mahbub-ı Hak'tır görmemiş mislin felek,
+Nurdan bir serve benzetmiş görenler kametin.
+Hilkat-i dünya bais zat-ı pakindir senin,
+Arşdan a'la ya Resulallah kadr ü rif'atin.
+Hamd ola Hakk'a bizi çün ümmetinden eyledi,
+Şükrün etmek nice mümkündür bu uzma nimetin.
+Daima zikr-i salatım ola evradım benim,
+Olur ise ey şeh-i taht-ı risalet himmetin.
+Mülhem oldun yazmaya bu nüsha-i vassafi çün,
+Ta şefaat eyleye bu na't-ı pake himmetin.
+Nin salat ile selam eyler revan-ı pakine,
+Eyler İlhami reca nakd-ı şefaat ruhsatin.

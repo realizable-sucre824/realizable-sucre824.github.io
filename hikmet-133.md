@@ -1,8 +1,6 @@
-# Hikmet-133
+## Hikmet-133
 
-**Müellif / Kaynak:** Hoca Ahmed Yesevî (1093–1166) · **Kategori:** Tasavvuf ve Divan Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Hikmet-133) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Hoca Ahmed Yesevî
 
 Muhabbetsiz halâyıkdın her kim kaçsa
 Ariflerni suhbetide cevlân kılur

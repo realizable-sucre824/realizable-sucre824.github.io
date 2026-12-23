@@ -1,17 +1,14 @@
-# Âdem Oğlu
+## Âdem Oğlu
 
-**Kategori:** Yunus Emre · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/%C3%82dem_O%C4%9Flu) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Yunus Emre
 
----
-
-Telif durumu: 
-
-Bu eser, kültürel öneminden ötürü Türkiye Cumhuriyeti'nde kamuya maledilmiştir ya da 5846 sayılı Fikir ve Sanat Eserleri Kanunu'na göre eserin koruma süresi dolmuştur. Kanun'un 27. maddesine göre:
-
-Koruma süresi eser sahibinin yaşadığı müddetçe ve ölümünden itibaren 70 yıl devam eder.
-
-Sahibinin ölümünden sonra alenileşen (herkesçe bilinir duruma gelen) eserlerde koruma süresi ölüm tarihinden sonra 70 yıldır.
-
-12. maddenin birinci fıkrasındaki hallerde (sahibinin adı belirtilmeyen eserlerde) koruma süresi, eserin aleniyet tarihinden sonra 70 yıldır; meğer ki eser sahibi bu sürenin bitmesinden önce adını açıklamış bulunsun.
-
-İlk eser sahibi tüzelkişi ise, koruma süresi aleniyet tarihinden itibaren 70 yıldır.
+Miskin Âdem oğlanı, nefse zebun olmuşdur
+Hayvan canavar gibi, otlamağa kalmıştır
+Hergiz ölümün sanmaz, ölesi günin anmaz
+Bu dünyadan usanmaz, gaflet önin almışdur
+Oğlanlar öğüt almaz, yiğitler tevbe kılmaz
+Kocalar taat kılmaz, sarp rüzgâr olmuştur
+Beğler azdı yolundan, bilmez yoksul halinden
+Çıktı rahmet gölünden, nefs gölüne dalmışdur
+Yunus sözi alimden, zinhar olma zalimden
+Korkadurın ölümden,cümle doğan ölmüşdür.

@@ -1,8 +1,6 @@
-# Sened-i İttifak
+## Sened-i İttifak
 
-**Müellif / Kaynak:** Osmanlı Devlet Belgesi (1808) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Sened-i_%C4%B0ttifak) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Osmanlı Devlet Belgesi (1808)
 
 Elhamdü lillâhillezi eyyidül islâmi biricâlin kaamu alâ sakîn vahldu ve ittifak vessalâtu vesselâmu alâ seyyidina Muhammedillezi refea an ûmmetihin nifâku veşşikak ve alâ âllhi veasnabihillezi içtehidu fi sebllihi bilvifak.
 
@@ -25,9 +23,3 @@ Elhamdü lillâhillezi eyyidül islâmi biricâlin kaamu alâ sakîn vahldu ve i
 Zeyl
 
 İşbu senedi muteberin havi olduğu şeriatı dinü Devleti Aliye'nin te'yid ve ihyası emri ehemmine esas olup aleddevam düştürül amel tutulması vacib olmağla tebeddüli zaman ve zevat ile tağyiri mümkün olmamak içûn Makamı Sadaret ve Mesnedi Fetvâyı bundan böyle teşrif edecek zevat dahi ibtidai nasb ve mesnedlerlne kuudlarında bu senedi hatmü imza edüp harf ve harf icrasına ikdam eyliyeler. Ve hini tebeddülde meşgale takibiyle İşbu hatmi sened maddesi teehhür kesbetmemek içün gerek Vekâlet-i Mutlaka gerek Meşihati Islâmiyye tebeddül ettiği gibi derakab Beylikçiyi Divanı Hümâyun bulunanlar asıl senedi kalemden alıp kethüda ve reisûlvakt olanlara ihtar birle Vekâleti Mutlaka yahut Meşihatı Islâmiye mesanidine kuud eden zevata hatmü imza ettirmek üzere bu nizam dahi Divanı Hümayun Kalemine kayd ile düştürül amel tutula ve işbu senedin iktiza edenlere suretleri verileceğine mebni bir sureti Nezdi Alii Taçdâride mahfuz olup daimen ve müstemirren icrasına bizzat Şevketmeab Efendimizin nezareti seniyeleri şamil ola vesselam.
-
- | 
-
-Kaynak: Gözübüyük, A. Şeref; Kili, Suna (1985). Türk Anayasa Metinleri: Senedi İttifak'tan Günümüze. İstanbul: Türkiye İş Bankası Kültür Yayınları. s. 3-7
-
-Telif durumu:

@@ -1,8 +1,6 @@
-# Fon Sadriştayn’ın Karısı
+## Fon Sadriştayn’ın Karısı
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Fon_Sadri%C5%9Ftayn%E2%80%99%C4%B1n_Kar%C4%B1s%C4%B1) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 O gün İstanbul'da kalsam bile hiçbir iş yapamayacaktım. Müthiş, acı, anlatılmaz bir sinir nöbeti yine beni kıvrandırıyordu. Bu korkunç hali bilmeyenler ne kadar mesutturlar! İnsanın birdenbire bütün ümitleri, bütün zevki, bütün neşesi kaybolur. Gözünün önünde hayat, hava, ufuk, her şey kararır. Dostlar düşman görünür. Sevgililerden nefret edilir... Ben işte bu sinir denilen ateşsiz cehennemin içine düşünce kendimi kırlara atarım. Tenha korular, sevinçli mazilere benzeyen gölgeli yollar, dallarda geçmiş bir saadetin canlı hâtıraları gibi uçuşan kuşlar bana ilâhi bir teselli füsunuyla tesir eder; hafiflerim. Beynimdeki ağırlık yumuşar. Şakaklarımın ateşi söner.
 O gün yine böyle perişan bir haldeydim. Hafiflemek, beynimdeki granit ağırlığı yumuşatmak, başımın kaynayan hararetlerini söndürmek için bir Boğaziçi vapuruna atladım. İlkbahardı. Tatlı bir rüzgâr esiyor... Vapur ilerledikçe aklım başıma geliyor gibi oluyordu.
@@ -15,24 +13,24 @@ Dedim. Hem gayr-i ihtiyarî düşünmeye başladım. İşte bu, sinirleri adalâ
 
 — Vay, Fon Sadriştayn!.. diye haykırdı, nereye böyle?
 — Tarabya'ya...
-—  Ne yapacaksın?
+— Ne yapacaksın?
 — Almanya'dan bizimkinin bir akrabası gelmiş. Onun adresini anlayacağım.
 . . . . . .
 O kadar güzel Türkçe söylüyordu ki, insan vücudunu, yüzünü görmese, ismini işitmese, şivesine aldanacak, Türk diyecekti. Vapur tekrar kalktı. Alman, gazetesine devam etmedi. Mendili gibi dikkatle katlayıp cebine koydu. Sahillere bakmaya başladı. Bilmem nasıl oldu, nazarlarımız birbirine çarptı. Mavi, iri, biraz kanlı Alman gözleri... Fakat o kadar sevimli, o kadar hoş ki...
 Ben, arkamdan bile birisinin bana baktığını hisseder, rahatsız olurum. Herkes benim gibi midir bilmem! Artık mor tepeli, beyaz yalılı, cennet sahillere bakamıyor, Alman'ın gözlerini üzerimde hissediyordum. Evet, bana bakıyordu. Hissimde yanılmamak için yavaşça gözlerimi çevirdim. Hemen onun gözlerini gördüm; gülüyordu. Ağzıyla değil, bütün yüzüyle, bütün vücuduyla gülüyordu:
 
-—  Beni tanıyamadınız mı?
+— Beni tanıyamadınız mı?
 Dedi.
 
-—  Hayır...
+— Hayır...
 Dedim.
 
-—  Halbuki ben sizi tanıdım.
+— Halbuki ben sizi tanıdım.
 — Yanılıyorsunuz, Herr, diye gülümsedim, benim hiçbir Alman tanıdığım yoktur.
-—  Ben Alman değilim.
-—  Nesiniz?
+— Ben Alman değilim.
+— Nesiniz?
 — Türk...
-—  Halbuki isminiz?
+— Halbuki isminiz?
 — Ha, ismim diye lafımı kesti, demin benimle konuşan gevezeden işittiniz. Fon Sadriştayn, değil mi? Bu benim ismim değil, lakabımdır. Benim ismim "Sadrettin" dir. Çok zayıflamışsınız ama, yine sizi tanıdım. Ben sizin sınıf arkadaşınızım.
 Dikkatle tekrar yüzüne baktım. Hayır, hayır... Yanılıyordu! Ben böyle bir Herkül'ü mektepte değil, hattâ bütün hayatımda görmemiştim. O ne göğüstü yarabbi!
 
@@ -40,22 +38,22 @@ Dikkatle tekrar yüzüne baktım. Hayır, hayır... Yanılıyordu! Ben böyle bi
 . . . . . . . .
 Alman gülmeye başladı.
 
-—  Biraz haklısınız dedi, fakat benim vücuduma bakmayınız. Gözlerime bakınız. Mektepte iken, hatta iki üç sene evvel ben son derece cılızdım. Mektepte siz, bütün arkadaşlarım benim cılızlığımla eğlenir, arkamdan hep "Yuha! Serçe Pehlivan!" diye haykırırdınız. Serçe Pehlivan! Şimdi hatırlıyor musunuz?
-—  ! ! !
+— Biraz haklısınız dedi, fakat benim vücuduma bakmayınız. Gözlerime bakınız. Mektepte iken, hatta iki üç sene evvel ben son derece cılızdım. Mektepte siz, bütün arkadaşlarım benim cılızlığımla eğlenir, arkamdan hep "Yuha! Serçe Pehlivan!" diye haykırırdınız. Serçe Pehlivan! Şimdi hatırlıyor musunuz?
+— ! ! !
 Ağzım biraz açık kaldı. Kollarım yanıma düştü. Öyle büyük, öyle hayalin kabul edemeyeceği bir hayret içindeydim ki... Kendimi toplayamıyordum. Mazinin birden önüme açılan hâtırası içinde Serçe Pehlivan'ı, Sıska Sadrettin'i gördüm. İri mavi gözlü, ince, zayıf, bitkin bir çocuk! Jimnastik muallimi onu derste daima bir tarafa ayırır: "Sen yalnız seyret oğlum" derdi. O kadar zayıftı ki, muallim, eğer barfikse asılacak olursa, kollarının mutlaka kopacağını söylerdi. Hayır hayır... Bu mümkün değildi. Sıska Sadrettin, yürümeye, lakırdı söylemeye, gülmeye üşenen Serçe Pehlivan...
 Gayr-i ihtiyarî başımı sallıyor:
 
-—  Hayır, hayır...
+— Hayır, hayır...
 Diyordum. Alman:
 
 — Vallahi ben işte, Serçe Pehlivan'ım! dedi.
 Fakat nasıl oluyordu? Bu mümkün müydü? İnsan bu kadar değişebilir miydi? Her şeyin bir hududu vardı. Bir sıska ne kadar kuvvetlense bir Herkül, bir sıhhat heykeli olamazdı.
 Güldüm, dudaklarımı kıvırdım:
 
-—  O halde âb-ı hayat içmiş olmalısınız.
+— O halde âb-ı hayat içmiş olmalısınız.
 — Evet, âb-ı hayat içtim, dedi, fakat Hızır aleyhisselâmınki gibi, hiç sabahı olmayan gecelerin içinden aylarca giderek bulunmuş gizli bir membâdan değil...
-—  Ya nereden?
-—  Kırk sekiz saatlik bir yerden, Almanya'dan!
+— Ya nereden?
+— Kırk sekiz saatlik bir yerden, Almanya'dan!
 — .....
 Bu laftan birşey anlamadım. Anlamadığımı o da gördü, güldü:
 
@@ -67,7 +65,7 @@ Hararetle Alman kadınını anlatırken dolgun bileklerine, geniş kalçalarına
 Dedim.
 Fon Sadriştayn:
 
-—  Pekala, gayet basit!
+— Pekala, gayet basit!
 Diye başladı anlatmaya... Dinlerken sinirleniyor, göğsümde sıkıcı bir ağırlık duyuyordum.
 
 — "Mektepten çıktıktan sonra seninle hiç tesadüf etmedik. Dışarı gittiğini işitmiştim. Benim başıma neler geldi, neler... Hükümet dairelerinde, kalem müdürlerinden, mümeyyizlerinden, kapıcılarından hiçbir tanıdığımız olmadığı için tabiî hiçbir kaleme giremedim. Girsem de tabiî hiç terakki edemeyecektim. Mecburiyet tahtında hükümet memuriyetinden vazgeçtim. Biraz resim yaptığımı bilirsin. Almanca'ya da çalışmıştım. Çat pat konuşuyordum. Anadolu Şimendifer Kumpanyası'na müracaat ettim. İmtihan oldum. Resim şubesine girdim. On lira maaşım vardı. Anam babam, ben pek küçükken ölmüşler. Beni halam büyütmüştü. Onunla oturuyordum. Fakat bilmem niçin her gün daha ziyade zayıflıyordum. Halam dermansızlığıma baktıkça, "Evlenmelisin Sadrettin, diyordu, senin rahata ihtiyacın var. Bekarlık sana yaramıyor..." Ben de bu lafa inandım. Evlenmeye kalktım. Maaşım yetişmezse halam da ayda birkaç lira verecekti. Kız aramaya başladı. Her gün evden görücü gittiler. Nihayet gayet şık, gayet güzel, Fransızca konuşur, piyano çalar bir kız buldular. Akrabalarımızdan birinin evinde güya bizi tesadüf ettirdiler. Konuştuk. Birbirimizi beğendik. Bu, zayıf, açık sarı saçlı, saz benizli, sinemalarda aşkla elem rollerine çıkan aktrislere benzer narin bir kızdı. Canlanmış, insan şekline girmiş bir şiirdi. Uzatmayayım... Nişanlandık. Nikahlandık. Düğün oldu. Karımı gelin gibi halamın yanına almıştık. Bir ay kadar asayiş yolunda gitti. Karım yemeklere iniyor, odasında oturuyor, bir de sokağa gezmeye çıkıyordu. İkinci ayın başında halam "Bu gelin değil, Allahın cezası..!" diye söylenmeye başladı. Bir akşam geldim. Karım karşıma geçti. Çatık kaşla sordu:

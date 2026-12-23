@@ -1,8 +1,6 @@
-# İki Cihana Sığmazam
+## İki Cihana Sığmazam
 
-**Kategori:** Azerbaycan türküleri · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/%C4%B0ki_Cihana_S%C4%B1%C4%9Fmazam) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Seyyid Nesîmî
 
 Bende sığar iki cihan, ben bu cihana sığmazam
 

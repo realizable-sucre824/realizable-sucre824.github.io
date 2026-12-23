@@ -1,10 +1,8 @@
-# Kerâmet
+## Kerâmet
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Ker%C3%A2met) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Ömer Seyfettin
 
----
-
-Yangın yarım saatten beri devam ediyordu. Fakat mahallenin ahalisi iki ev sonra söneceğine kâildiler. Çünkü bir zât-ı şerifin türbesi vardı. Mümkün değil, o tutuşmazdı! Şiddetli bir kıble rüzgarı esiyor, alevleri, kıvılcımları saçan tahta parçalarını, türbenin üzerine, türbenin altındaki evlerin çatılarına fırlatıyordu. İtfaiye bölüğü, tulumbalar son gayretlerini sarf ediyorlardı. Polisler etrafı ablukaya almışlar, kaçırılan eşyanın yağmasına meydan vermiyorlardı. Çiroz Ahmet etrafına bir göz gezdirdi. Bu kaşarlanmış bir külhanbeyi idi. Onca yangın demek vurgun demekti. Ama mahalle çok fakirdi. Biliyordu ki, şu yanan zavallı kulübeciklerin içinde yatak yorgandan başka bir şey yoktu. Halbuki vurgunda âdet “yükte hafif, pahada ağır şeyler” i bulmaktı. 
+Yangın yarım saatten beri devam ediyordu. Fakat mahallenin ahalisi iki ev sonra söneceğine kâildiler. Çünkü bir zât-ı şerifin türbesi vardı. Mümkün değil, o tutuşmazdı! Şiddetli bir kıble rüzgarı esiyor, alevleri, kıvılcımları saçan tahta parçalarını, türbenin üzerine, türbenin altındaki evlerin çatılarına fırlatıyordu. İtfaiye bölüğü, tulumbalar son gayretlerini sarf ediyorlardı. Polisler etrafı ablukaya almışlar, kaçırılan eşyanın yağmasına meydan vermiyorlardı. Çiroz Ahmet etrafına bir göz gezdirdi. Bu kaşarlanmış bir külhanbeyi idi. Onca yangın demek vurgun demekti. Ama mahalle çok fakirdi. Biliyordu ki, şu yanan zavallı kulübeciklerin içinde yatak yorgandan başka bir şey yoktu. Halbuki vurgunda âdet “yükte hafif, pahada ağır şeyler” i bulmaktı.
 
 — Allah belasını versin! Faydasız yangın!
 Diye başını salladı. Ahali türbenin önüne toplanmıştı.

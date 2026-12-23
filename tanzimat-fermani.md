@@ -1,8 +1,6 @@
-# Tanzimat Fermanı
+## Tanzimat Fermanı
 
-**Müellif / Kaynak:** Sultan Abdülmecid / Mustafa Reşid Paşa (1839) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Tanzimat_Ferman%C4%B1) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Sultan Abdülmecid (1839)
 
 Bismillâhirrahmânirrahîm
 
@@ -19,9 +17,3 @@ Ve keyfiyyât-ı meşrûha usûl-i atîkayı bütün bütün tağyîr ü tecdîd
 Hemân Rabbimiz teâlâ hazretleri cümlemizi muvaffak buyursun ve bu kavânîn-i müessesemin hilâfına hareket edenler Allâhu te'âlâ hazretlerinin la'netine mazhar olsunlar ve ile'l-ebed felâh bulmasınlar. (Âmîn)
 
 Fî 26 Şaban, sene 1255, yevm pazar
-
- | 
-
-Kaynak: Gözübüyük, A. Şeref; Kili, Suna (1985). Türk Anayasa Metinleri: Senedi İttifak'tan Günümüze. İstanbul: Türkiye İş Bankası Kültür Yayınları. s. 11-13
-
-Telif durumu:

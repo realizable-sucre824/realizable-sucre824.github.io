@@ -1,9 +1,18 @@
-# Ey Musavvir Yâr Timsâline Sûret Vermedün
+## Ey Musavvir Yâr Timsâline Sûret Vermedün
 
-**Kategori:** Kasideler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Ey_Musavvir_Y%C3%A2r_Tims%C3%A2line_S%C3%BBret_Vermed%C3%BCn) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Fuzûlî
 
----
-
-Telif durumu: 
-
-Bu eser, başka bir eserin bilimsel olmayan metodlarla oluşturulmuş bir transkripsiyonu veya faksimilesi olup ana eserden bağımsız bir telif hakkı korumasına sahip değildir. 5846 sayılı Fikir ve Sanat Eserleri Kanunu'un işlenmiş eserleri tanımlayan 6. maddesine göre; henüz yayımlanmamış olan bir eserin ilmi araştırma ve çalışma neticesinde yayımlanmaya elverişli hale getirilmesi (ilmi bir araştırma ve çalışma mahsulü olmayan alelade transkripsiyonlarla faksimileler istisna olmak üzere) halinde oluşturulan eser telif korumasına tâbi olacaktır. Ancak bu eser kanunun gösterdiği istisna kapsamında olduğundan kamu malıdır.
+Ey musavvir yâr timsâline sûret vermedün
+Zülf ü ruh çekdün velî tâb u terâvet vermedün
+Işk sevdâsından ey nâsih meni men' eyledün
+Yoh imiş aklın mana yahşi nasîhat vermedün
+Dün ki fursat düşdü hâk-i dergehünden kâm alam
+N'oldu ey göz yaşı göz açmağa fursat vermedün
+Göz yumup âlemde isterdüm açam ruhsâruna
+Cânum aldun göz yumup açınca möhlet vermedün
+Bu mıdur rahmün ki hâlün eyler iken kasd-i cân
+Çıhdı hattun kim anı men'e de ruhsât vermedün
+Verme hüsn ehline yâ Rab kudret-i resm-i cefâ
+Çün vefâ çekmekde ışk ehline tâkat vermedün
+Ey Fuzûlî öldün efgân etmedün rahmet sana
+Rahm kıldun halka efgânunla zahmet vermedün

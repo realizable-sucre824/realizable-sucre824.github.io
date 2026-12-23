@@ -1,12 +1,6 @@
-# Küfe
+## Küfe
 
-**Müellif / Kaynak:** Mehmed Âkif Ersoy (1873–1936) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/K%C3%BCfe) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
-
-Mehmet Akif Ersoy
-
-17136KüfeMehmet Akif Ersoy
+Mehmed Âkif Ersoy
 
 Beş on gün oldu ki, mu'tâda inkıyâd ile ben
 
@@ -60,11 +54,11 @@ Ne istedin küfeden yavrum? Ağzı yok, dili yok,
 
 Baban sekiz sene kullandı... Hem de derdi ki: "Çok
 
-Uğurlu bir küfedir, kalmadım hemen yüksüz... 
+Uğurlu bir küfedir, kalmadım hemen yüksüz...
 
 Baban gidince demek kaldı âdetâ öksüz!
 
-Onunla besliyeceksin ananla kardeşini. 
+Onunla besliyeceksin ananla kardeşini.
 
 Bebek misin daha öğrenmedin mi sen işini?"
 
@@ -90,7 +84,7 @@ Adın nedir senin, oğlum?
 
 -Hasan, dinle. Zararlı sen çıkacaksın bütün bu hiddetle.
 
-Benim de yandı içim anlayınca derdinizi... 
+Benim de yandı içim anlayınca derdinizi...
 
 Fakat, baban sana ısmarlayıp da gitti sizi.
 

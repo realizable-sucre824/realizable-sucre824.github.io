@@ -1,17 +1,18 @@
-# Ergenekon (Ziya Gökalp)
+## Ergenekon (Ziya Gökalp)
 
-**Kategori:** Ziya Gökalp Şiirleri · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Ergenekon_%28Ziya_G%C3%B6kalp%29) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Ziya Gökalp
 
----
+Yurt girince yâd eline,
+Ergenekon oldu bize!
+Çıktık onun ilk seline,
+Açtık otağ, kurduk düze.
 
-Bu eser, kültürel öneminden ötürü Türkiye Cumhuriyeti'nde kamuya maledilmiştir ya da 5846 sayılı Fikir ve Sanat Eserleri Kanunu'na göre eserin koruma süresi dolmuştur. Kanun'un 27. maddesine göre:
+Yüce dağlar çöktü, yollar açıldı,
+Cihan Türk'e tekrar oldu merhale;
+Her bucaktan yeni bir nur saçıldı,
+Kurultaylar kurduk, geçtik şölenle!
 
-Koruma süresi eser sahibinin yaşadığı müddetçe ve ölümünden itibaren 70 yıl devam eder.
-
-Sahibinin ölümünden sonra alenileşen (herkesçe bilinir duruma gelen) eserlerde koruma süresi ölüm tarihinden sonra 70 yıldır.
-
-12. maddenin birinci fıkrasındaki hallerde (sahibinin adı belirtilmeyen eserlerde) koruma süresi, eserin aleniyet tarihinden sonra 70 yıldır; meğer ki eser sahibi bu sürenin bitmesinden önce adını açıklamış bulunsun.
-
-İlk eser sahibi tüzelkişi ise, koruma süresi aleniyet tarihinden itibaren 70 yıldır.
-
-Kaynakça
+Bozkurt dedi: «Hakanlığa sen yürü!»
+Üç tuğ ile yola çıktı her çeri;
+Altaylardan Tuna boyuna doğru
+Akın ettik, aldık bütün yerleri!

@@ -1,8 +1,6 @@
-# Bomba
+## Bomba
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Bomba) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Duvarları ve tavanı uzun bir kışın isleriyle kararmış bu yer odasında mahpus gibi duran bodur ve çirkin ocak, içindeki odunları sanki hiddetle yakıyor, bir an evvel yutmaya çalışıyordu. Hızla tutuşarak uzayan ve sönen alevler, mandolinle heyecanlı sosyalist marşını çalan genç Boris'i, karşısında ezelî ve nihayet bulmaz millî çorabını ören güzel karısı Magda'yı hafif ve akıcı bir kırmızıya boyuyor, bütün odayı kaplayan büyük ve kötürüm gölgelerini titretiyordu. Dışarıda vahşi ve soğuk bir şubat gecesi vardı. Kudurmuş bir rüzgar küçük pencerenin örtülmüş kapaklarına çarpıyordu. Ortadaki kalın ayaklı kaba ve iri masanın etrafında, yine kaba ve biçimsiz sandalyeler duruyor, çalınan mandolinin keskin sesini dinler gibi uyukluyorlardı. Ocağın üstündeki harap ve ihtiyar saat gece yarısının geçmiş olduğunu gösteriyordu. Boris mandolinini duvara dayadı. Ayağa kalktı. Birden tavanı kaplayan gölgesiyle gerindi. Magda seri tığlarının ucundan güzel gözlerini kaldırdı:
 
@@ -73,7 +71,7 @@ Magda, boynunun altında ansızın bir acı duydu. Çorabını bıraktı. Boris'
 Boris, kolunu Magda'nın beline, kalçasının üzerine koydu. Onu kucağına çekti, oturttu. Dudaklarından öptü. Bir an, bir dakika, uzun bir dakika böyle kaldılar. Boris diğer eliyle karısının kabarık memesini tuttu. Bütün avucunu dolduran bu yumuşak ve nefis kabarıklığı yavaş yavaş, dalgalandırarak sıktı. İkisinin de gözleri küçülüyor ve titriyorlardı. Magda'nın başı Boris'in kuvvetli göğsüne düştü. Boris dudaklarını bu çok ve kumral saçların arasına koydu:
 
 — Müsterih ol, Magdacığım, artık hiç korkmayacak, mesut olacaksın!..
-Genç kadın iri ve çıplak bacaklarını kocasının kavî bacaklarına dolaştırdı. Sıktı. Bütün vücudu takallûs etti ve sordu: 
+Genç kadın iri ve çıplak bacaklarını kocasının kavî bacaklarına dolaştırdı. Sıktı. Bütün vücudu takallûs etti ve sordu:
 
 — Ah, mesut olacak mıyız? Nasıl? Söyle, nasıl?
 Boris mesut ve mahzuz:
@@ -220,7 +218,7 @@ Kız "Sıs zdrave" dedikten sonra çıktı. Kapıyı açık bırakmıştı. Şid
 Magda ağlamaya başladı. Ta içinden gelen hıçkırıklarla sarsılıyor:
 
 — Ah, gitme, gitme Borisciğim...
-Diye yalvarıyordu. Boris onu öperek teselli ve teskin etmeye çalıştı. Eğer gitmezse gelip mutlaka bir edepsizlik edeceklerini, Baba İstoyan gitse zavallı ihtiyardan hakaret ve işkencelerle para isteyeceklerini anlattı ve ilave etti: 
+Diye yalvarıyordu. Boris onu öperek teselli ve teskin etmeye çalıştı. Eğer gitmezse gelip mutlaka bir edepsizlik edeceklerini, Baba İstoyan gitse zavallı ihtiyardan hakaret ve işkencelerle para isteyeceklerini anlattı ve ilave etti:
 
 — Hainler, babamın her şeyi sattığını haber aldılar. Hicret edeceğimizi tahmin ettiler. Şimdi bütün servetimiz olan sekizyüz lirayı isteyecekler. Babam giderse işkence ve tahkir edecekler. Şimdi ben giderim. Onlarla konuşur, kendileriyle beraber dağa çıkmaya razı olduğumu söylerim. Ve paraların da henüz alınmadığını, bir hafta sonra elimize geçeceğini anlatır ve kandırırım. Yarın akşam bizi burada bulamazlar...
 Magda meyus ve perişan:
@@ -258,7 +256,7 @@ Dedi. Dışarıdan ahenksiz bir ses cevap verdi:
 
 — Siz kimsiniz?
 — Kaptan Raçof, Pançe, Sandre...
-İhtiyar, yıldırımla vurulmuş gibi dondu kaldı. Bunlar en müthiş, en kanlı, en merhametsiz, en gaddar komitalardı. Namları bütün ova köylerini titretiyordu. İhtiyar bir hayal gibi kapıya yürüdü. Açtı. Uzun boylu, kahverengi esvaplı, omuzunda manliher, bir adam göründü. Gözleri küçük ve kanlıydı. Zayıf ve gayet çirkin bir boynu vardı. Baba İstoyan, yalnız Bulgar köylülerine has olan o esir ve mazlum tavır ile eğildi, yine bu köylülere has olan o çolak ve sahte selamla voyvodayı selamladı. 
+İhtiyar, yıldırımla vurulmuş gibi dondu kaldı. Bunlar en müthiş, en kanlı, en merhametsiz, en gaddar komitalardı. Namları bütün ova köylerini titretiyordu. İhtiyar bir hayal gibi kapıya yürüdü. Açtı. Uzun boylu, kahverengi esvaplı, omuzunda manliher, bir adam göründü. Gözleri küçük ve kanlıydı. Zayıf ve gayet çirkin bir boynu vardı. Baba İstoyan, yalnız Bulgar köylülerine has olan o esir ve mazlum tavır ile eğildi, yine bu köylülere has olan o çolak ve sahte selamla voyvodayı selamladı.
 
 — Buyurunuz Gospodin!
 Dedi. Raçof'un arkasında iki kişi daha vardı. Bunlar da manliher tüfekleriyle müsellâh idiler. Bellerinde ve göğüslerinde çaprazvari fişeklikler bulunuyordu. Biri kısa boylu, esmerdi. Diğeri Raçof gibi sarı, fakat daha genç ve daha az çirkindi. Magda'nın gözleri açılmış ve yüzü bembeyaz olmuştu. Koştu. Raçof'un ayaklarına sarıldı. Öpmeye başladı, ağlayarak istirham ediyordu:
@@ -379,7 +377,3 @@ Genç kadın kulak kabarttı. Bu tehdit, sanki meçhul ve vahşi uçurumlardan, 
 — Hey, Magda, dikkat et, bomban patlayacak.
 Horozların umumi ötüşleri rüzgarı söndürmüş zannolunacaktı. Uzakta samanlıkların üstünde yalancı bir fecir, mor gözlerini açıyordu. Genç kadın şuursuz bir tefekkürle düşündü. Bu haydutlar her şeyi, akla gelmeyen vahşetleri yapabilirlerdi. İhtimal bu bombayı ateş alması için, saniyeli tıpasını tanzim etmiş, öyle bırakmışlardı. Şimdi birden patlayacak ve zavallı Borisciği gelince yıkılmış bir evle tanınmaz kanlı et ve kemik parçalarından başka bir şey bulamayacaktı. Mihânikî bir istical ile bu felaket oyuncağını kaldırmaya koştu. Ta masanın orta yerinde duruyordu. Elini uzattı. Kaldırdı. Öbür eliyle altından tutmuştu. Ilık bir ıslaklık hissetti. Eline baktı: Kanlanmıştı. Kan?.. Sonra bu tehlikeli ve tahmin ettiği kadar ağır olmayan bombayı önüne koydu. Kadranını, fitilini görmek istiyordu. Yavaşça siyah bezi çözdü. İkinci bir bez daha vardı. Bu bez kandan kıpkırmızı idi. O bezi de çözdü. Kumral saçlar meydana çıktı. Baktı, baktı, dikkatle baktı...
 Ve birden öyle müthiş, öyle keskin, öyle feci, öyle korkunç bir nâra attı ki, ocağın başındaki Baba İstoyan sıçradı ve gelinine koştu. Zavallının gözleri çerçevesinden çıkmış, karışık saçları dimdik olmuş, omuzları gerilmiş, iki eliyle tuttuğu bir şeye haşyet ve dehşetle bakıyordu. Dikkat etti. O tuttuğu şey, oğlunun, güzel ve kumral Boris'in vücudundan koparılmış kesik ve kanlı kafası idi....
-
-## Dipnotlar
-
-## Kaynakça

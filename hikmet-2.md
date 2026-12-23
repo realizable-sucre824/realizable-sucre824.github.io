@@ -1,8 +1,6 @@
-# Hikmet-2
+## Hikmet-2
 
-**Müellif / Kaynak:** Hoca Ahmed Yesevî (1093–1166) · **Kategori:** Tasavvuf ve Divan Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Hikmet-2) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Hoca Ahmed Yesevî
 
 Eyâ dostlar kulak salıng ayduğumğa
 Ne sebebdin altmış üçde kirdim yerge

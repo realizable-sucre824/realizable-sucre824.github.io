@@ -1,8 +1,6 @@
-# Perili Köşk
+## Perili Köşk
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Perili_K%C3%B6%C5%9Fk) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Sermet Bey döndü, arkasındaki bekçiye:
 
@@ -37,10 +35,10 @@ Dedi. Bekçi bir küfür işitmiş gibi Sermet beyin yüzüne baktı.
 — Haydi anahtarı alalım.
 — Peki, ama...
 Döndüler. Sık ağaçlar arasından yalnız üst katının çatısı görünen kırmızı aşıboyalı bir eski eve doğru yürüyorlardı.
-İhtiyar bekçi yolda beyaz köşkün tarihini kısaca anlattı. On senedir buraya girenler bir aydan ziyade oturamamışlardı. Evvela peri görünüyor, sonra büyük büyük taşlar atıyor, nihayet gelip camları kırıyor, içeridekilere geceleri hiç rahat vermiyordu. Kiracılardan ikisinin yüreğine inmiş, üçünün evlatlıkları çarpılmış, birisinin karısı korkudan altı aylık çocuğunu düşürmüştü. Gölgelerinde koyunlar otlayan çiçekli badem ağaçlarının altından geçtiler. Kırmızı köşkün  yeşil kapısını çaldılar.
+İhtiyar bekçi yolda beyaz köşkün tarihini kısaca anlattı. On senedir buraya girenler bir aydan ziyade oturamamışlardı. Evvela peri görünüyor, sonra büyük büyük taşlar atıyor, nihayet gelip camları kırıyor, içeridekilere geceleri hiç rahat vermiyordu. Kiracılardan ikisinin yüreğine inmiş, üçünün evlatlıkları çarpılmış, birisinin karısı korkudan altı aylık çocuğunu düşürmüştü. Gölgelerinde koyunlar otlayan çiçekli badem ağaçlarının altından geçtiler. Kırmızı köşkün yeşil kapısını çaldılar.
 
 🙝🙟
-Hacı Niyâzi Efendi eski bir evkaf memuruydu. Hürriyette tazminat olarak daireden çekilmiş, ev alıp satmakla geçinmeye başlamıştı. Fakat çok doğru bir adamdı. Senede belki yüz ev sattığı halde kendi perili köşkünü hariçten gelip Hanya'dan Konya'dan haberi olmayan enayi bir müşteriye sokmuyor: "Allah'tan korkarım neme lazım!" diyordu. Köşkünün perili olduğunu hiç saklamazdı. Kapıyı kendi açtı.  Bekçi,Sermet Bey'in evi gezmek istediğini söyledi:
+Hacı Niyâzi Efendi eski bir evkaf memuruydu. Hürriyette tazminat olarak daireden çekilmiş, ev alıp satmakla geçinmeye başlamıştı. Fakat çok doğru bir adamdı. Senede belki yüz ev sattığı halde kendi perili köşkünü hariçten gelip Hanya'dan Konya'dan haberi olmayan enayi bir müşteriye sokmuyor: "Allah'tan korkarım neme lazım!" diyordu. Köşkünün perili olduğunu hiç saklamazdı. Kapıyı kendi açtı. Bekçi,Sermet Bey'in evi gezmek istediğini söyledi:
 
 — Pekâlâ, buyurun! Dedi.
 Önlerine düştü. Bahçeden geçtiler. Hacı Niyâzi Efendi sokakta sarı aba cübbesinin cebinden pirinç bir anahtar çıkardı. Bahçe kapısını açtı. Sermet Bey'e:
@@ -51,7 +49,7 @@ Dedi. Yürüdüler, bahçe hakikaten biraz vahşiydi. Bakımsızlıktan, ayak ba
 — Kirası ne kadar?
 — Çok istemiyorum. Yüz seksen lira. Ama üç seneliğini peşin isterim.
 — Niçin?
-— Bakınız beyim, niçin: Düşmanlarım, köşk kiracısız kalsın diye peri lafı çıkarmışlar. Birisi girdi mi, herkes fi-sebîlillâh peri propagandasına başlar. Nihayet kiracılar işittikleri yalanı, gördük sanıyorlar. Mesela kış ortası köşkü başıma bırakıp savuşuyorlar. Daha fenası, çıkanlar  da propagandacılara katılıyor. İki sene daha böyle giderse malımı ne satabileceğim, ne de kiracı bulabileceğim.
+— Bakınız beyim, niçin: Düşmanlarım, köşk kiracısız kalsın diye peri lafı çıkarmışlar. Birisi girdi mi, herkes fi-sebîlillâh peri propagandasına başlar. Nihayet kiracılar işittikleri yalanı, gördük sanıyorlar. Mesela kış ortası köşkü başıma bırakıp savuşuyorlar. Daha fenası, çıkanlar da propagandacılara katılıyor. İki sene daha böyle giderse malımı ne satabileceğim, ne de kiracı bulabileceğim.
 Sermet Bey sordu:
 
 — Köşkünüz ne kadar boş kaldı?

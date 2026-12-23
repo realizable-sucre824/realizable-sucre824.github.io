@@ -1,14 +1,8 @@
-# Güneş Kasidesi
-
-**Müellif / Kaynak:** Klasik Divan Kasidesi · **Kategori:** Tasavvuf ve Divan Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/G%C3%BCne%C5%9F_Kasidesi) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+## Güneş Kasidesi
 
 Ahmed Paşa
 
 Ahmet Paşa'nın Fatih Sultan Mehmet'i övmek için yazdığı güneş redifli kaside
-
-11264Güneş KasidesiAhmed Paşa
 
 Der mehd-i Sultan Muhammed Han
 
@@ -108,7 +102,7 @@ Sensin ol kim şeh-nişin-i bezm-gahında müdam
 
 Ya süleyman tahdıdur ya cam-i iskender güneş
 
-Saki-i bezmün ele cam aldugınca dir hıred 
+Saki-i bezmün ele cam aldugınca dir hıred
 
 Ya güneş sagardadur ya gezdürür sagar güneş
 
@@ -291,12 +285,3 @@ Maha ta hayt-i şua ile çeker mıstar güneş
 Ömr-i hasmun defterin tumar-veş dürsün felek
 
 İce ki eczasından eyyamun düzer defter güneş
-
- | 
-Kaynak:  | 
-
-Telif durumu: 
-
- | 
-
- |

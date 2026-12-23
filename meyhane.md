@@ -1,152 +1,146 @@
-# Meyhane
+## Meyhane
 
-**Müellif / Kaynak:** Mehmed Âkif Ersoy (1873–1936) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Meyhane) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
+Mehmed Âkif Ersoy
 
----
+Canım sıkıldı dün akşam, sokak sokak gezdim;
 
-Mehmet Akif Ersoy
+Sonunda bir yere saptım ki, önce bilmezdim.
 
-5266MeyhaneMehmet Akif Ersoy
+Bitince bir sıra ev, sonra bir de vîrâne,
 
-Canım sıkıldı dün akşam, sokak sokak gezdim; 
+Dikildi karşıma bir han kılıklı meyhâne.
 
-Sonunda bir yere saptım ki, önce bilmezdim. 
+Basık tavanlı, karanlık, sefil bir dükkân;
 
-Bitince bir sıra ev, sonra bir de vîrâne, 
+İçinde bir masa, yâhud civar tabutluktan
 
-Dikildi karşıma bir han kılıklı meyhâne. 
+Atılma çok ölü görmüş acıklı bir teneşir!
 
-Basık tavanlı, karanlık, sefil bir dükkân; 
+Yanında hurdası çıkmış bir eski püskü sedir.
 
-İçinde bir masa, yâhud civar tabutluktan 
+Sakat, bacaksız on, on beş hasırlı iskemle,
 
-Atılma çok ölü görmüş acıklı bir teneşir! 
+Kırık dökük şişeler, bir de çinko tepsiyle,
 
-Yanında hurdası çıkmış bir eski püskü sedir. 
+Beş on kadeh, iki üç testi... Sonra tezgâhlık
 
-Sakat, bacaksız on, on beş hasırlı iskemle, 
+Eden yan üstüne devrilme kirli bir sandık.
 
-Kırık dökük şişeler, bir de çinko tepsiyle, 
+Sönük sönük yanıyor rafta isli bir lâmba...
 
-Beş on kadeh, iki üç testi... Sonra tezgâhlık 
+Önünde bir küme: Fes, takke, hırka, salta, aba
 
-Eden yan üstüne devrilme kirli bir sandık. 
+Kımıldanıp duruyorken, sefil bir sohbet,
 
-Sönük sönük yanıyor rafta isli bir lâmba... 
-
-Önünde bir küme: Fes, takke, hırka, salta, aba 
-
-Kımıldanıp duruyorken, sefil bir sohbet, 
-
-Bu isli zulmete vermekte büsbütün vahşet: 
+Bu isli zulmete vermekte büsbütün vahşet:
 
 -Kuzum Dimitri, bu aksam biraz ziyâdece ver...
 
--Ziyâde, anladık amma ya içtiğin şişeler? 
+-Ziyâde, anladık amma ya içtiğin şişeler?
 
 -Çizersin...
 
--Öyle mi? Lakin, silinmiyor çetele! 
+-Öyle mi? Lakin, silinmiyor çetele!
 
 Bakın tavan tebeşirden görünmez oldu...
 
--Hele! 
+-Hele!
 
--Bizim peşin paramız... Anladın mı dün guruşu? 
+-Bizim peşin paramız... Anladın mı dün guruşu?
 
--Ayol tükendi mezem... Bari koy biraz turşu. 
+-Ayol tükendi mezem... Bari koy biraz turşu.
 
-Arattı kendini ustan... Dinince dinlersin! 
+Arattı kendini ustan... Dinince dinlersin!
 
--Hasan be, sen de nasıl nazlı nazlı söylersin! 
+-Hasan be, sen de nasıl nazlı nazlı söylersin!
 
-Nedir o türkü... Aman başka yok mu?... Hah, şöyle! 
+Nedir o türkü... Aman başka yok mu?... Hah, şöyle!
 
--Ömer, ne nazlanıyorsun? Biraz da sen söyle. 
+-Ömer, ne nazlanıyorsun? Biraz da sen söyle.
 
--Nevâzil olmuşum, Ahmed, bırak sesim yok hiç... 
+-Nevâzil olmuşum, Ahmed, bırak sesim yok hiç...
 
--Sesin mi yok? Açılır şimdi: Bir imam suyu iç! 
+-Sesin mi yok? Açılır şimdi: Bir imam suyu iç!
 
--Yarın ne iştesin Osman? -Ne işteyim... Burada! 
+-Yarın ne iştesin Osman? -Ne işteyim... Burada!
 
--Dimitri çorbacı, doldur! Ne durmuşun orada? 
+-Dimitri çorbacı, doldur! Ne durmuşun orada?
 
--O kim gelen? 
+-O kim gelen?
 
 -Baba Ârif.
 
--Sakallı, gel bakalım... 
+-Sakallı, gel bakalım...
 
-Yanaş. 
+Yanaş.
 
--Selâmünaleyküm. 
+-Selâmünaleyküm.
 
--Otur biraz çakalım... 
+-Otur biraz çakalım...
 
--Dimitri, hey, parasız geldi sanma, işte para! 
+-Dimitri, hey, parasız geldi sanma, işte para!
 
--Ey anladık a kuzum... 
+-Ey anladık a kuzum...
 
--Sar be yoldaşım cigara... 
+-Sar be yoldaşım cigara...
 
--Aman bizim Baba Ârif susuz musuz içiyor! 
+-Aman bizim Baba Ârif susuz musuz içiyor!
 
--Onun bi dalgası olmak gerek: Tünel geçiyor. 
+-Onun bi dalgası olmak gerek: Tünel geçiyor.
 
--Moruk, kaçıncı kadeh? Şimdicik sızarsın ha! 
+-Moruk, kaçıncı kadeh? Şimdicik sızarsın ha!
 
 -Sızarsa mis gibi yer, yetmemiş adam değil a.
 
-Yavaş yavaş kafalar, kelleler kızışmıştı, 
+Yavaş yavaş kafalar, kelleler kızışmıştı,
 
-Ağız, burun, hele sesler bütün karışmıştı; 
+Ağız, burun, hele sesler bütün karışmıştı;
 
-Dikildi ağzına baktım, açık duran kapının, 
+Dikildi ağzına baktım, açık duran kapının,
 
-Fener elinde bir erkek, yanında bir de kadın. 
+Fener elinde bir erkek, yanında bir de kadın.
 
-Beş on dakika süren bir düşünceden sonra, 
+Beş on dakika süren bir düşünceden sonra,
 
-Kadın da girdi o zulmet-serâ-yı menfûra. 
+Kadın da girdi o zulmet-serâ-yı menfûra.
 
 Gözünde ebr-i te'essür, yüzünde hûn-i hicâb,
 
-Vücûdu ra'şe-i nâçâr-ı ye's içinde harâb, 
+Vücûdu ra'şe-i nâçâr-ı ye's içinde harâb,
 
-Teveccüh eyleyerek sonradan gelen Baba'ya: 
+Teveccüh eyleyerek sonradan gelen Baba'ya:
 
--Demek taşınmalı artık çoluk çocuk buraya! 
+-Demek taşınmalı artık çoluk çocuk buraya!
 
-Ayol, nedir bu senin yaptığın? Utan azıcık... 
+Ayol, nedir bu senin yaptığın? Utan azıcık...
 
-Anan da, ben de, yumurcakların da aç kaldık! 
+Anan da, ben de, yumurcakların da aç kaldık!
 
-Ne iş, ne güç, gece gündüz içip zıbar sâde; 
+Ne iş, ne güç, gece gündüz içip zıbar sâde;
 
-Sakın düşünme çocuklar aceb ne yer evde? 
+Sakın düşünme çocuklar aceb ne yer evde?
 
-Evet, sen el kapısında sürün işin yoksa! 
+Evet, sen el kapısında sürün işin yoksa!
 
-Getir bu sarhoşa yutsun, getir paran çoksa! 
+Getir bu sarhoşa yutsun, getir paran çoksa!
 
 Zavallı ben... Çamaşır, tahta, her gün uğraş da,
 
-Sonunda bir paralar yok, el elde baş başta! 
+Sonunda bir paralar yok, el elde baş başta!
 
-O tahtalar, çamaşırlar da geçti: Yok hâlim... 
+O tahtalar, çamaşırlar da geçti: Yok hâlim...
 
-Ayakta sallanışım zorlanır Hudâ âlim! 
+Ayakta sallanışım zorlanır Hudâ âlim!
 
 Çalışmadın, beni hep bunca yıl çalıştırdın;
 
-O yavrucakları çıplak, sefil alıştırdın; 
+O yavrucakları çıplak, sefil alıştırdın;
 
-Bilir mahalleli kim aldığın zamanda beni, 
+Bilir mahalleli kim aldığın zamanda beni,
 
-Çehiz çimenle donatmıştı beybabam evini. 
+Çehiz çimenle donatmıştı beybabam evini.
 
-Ne oldu şimdi o eşya? Satıp kumarda yedin! 
+Ne oldu şimdi o eşya? Satıp kumarda yedin!
 
 Evet, kumarda yedin, hem de karşılarda yedin!
 
@@ -200,50 +194,50 @@ Alıp dolaşmadayım yatsı vakti dünyâyı.
 
 Anam benim gibi evlâd doğurmaz olsaydı,
 
-Bu hâli görmeden evvel gözüm yumulsaydı!  
+Bu hâli görmeden evvel gözüm yumulsaydı!
 
-Herif! Şu halime bak, merhametli ol azıcık... 
+Herif! Şu halime bak, merhametli ol azıcık...
 
 Bırak o zıkkımı, içtiklerin yeter artık.
 
-Efendiler, ağalar, siz de bir nasihat edin, 
+Efendiler, ağalar, siz de bir nasihat edin,
 
-Sizin belki var evlâdınız... 
+Sizin belki var evlâdınız...
 
 -Hasan, ne dedin?
 
--Bırak, köpoğlu kadın amma çalçeneymiş hâ! 
+-Bırak, köpoğlu kadın amma çalçeneymiş hâ!
 
--Benimki çok daha fazlaydı. 
+-Benimki çok daha fazlaydı.
 
--Etme! 
+-Etme!
 
 -Elbet ya!
 
-Onun için boşadım. Sen işitmedin mi Halim? 
+Onun için boşadım. Sen işitmedin mi Halim?
 
 -Kadın lâkırdısı girmez kulağıma zati benim.
 
-Senin kadın dediğin âdetâ pabuç gibidir: 
+Senin kadın dediğin âdetâ pabuç gibidir:
 
 Biraz vakti taşınır, sonradan değiştirilir.
 
-Kadın bu sözleri duymaz, tazallüm eylerdi; 
+Kadın bu sözleri duymaz, tazallüm eylerdi;
 
-Herif mezar taşı tavrıyla sâde dinlerdi; 
+Herif mezar taşı tavrıyla sâde dinlerdi;
 
-Açılıp ağzı nihâyet, açılmaz olsa idi! 
+Açılıp ağzı nihâyet, açılmaz olsa idi!
 
-Taşıp döküldü, içinden şu lâ'net-i ebedî: 
+Taşıp döküldü, içinden şu lâ'net-i ebedî:
 
--Cehennem ol seni hınzır orospu, git Boşsun! 
+-Cehennem ol seni hınzır orospu, git Boşsun!
 
--Ben anladım işi, sen komşu, iyice sarhoşsun; 
+-Ben anladım işi, sen komşu, iyice sarhoşsun;
 
-Ayıltınız şunu yâhu! 
+Ayıltınız şunu yâhu!
 
--İlişmeyin! 
+-İlişmeyin!
 
--Bırakın! 
+-Bırakın!
 
 Herif ayıldı mı, bilmem, düşüp bayıldı kadın!

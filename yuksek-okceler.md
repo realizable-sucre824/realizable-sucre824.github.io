@@ -1,11 +1,9 @@
-# Yüksek Ökçeler
+## Yüksek Ökçeler
 
-**Müellif / Kaynak:** Ömer Seyfettin (1884–1920) · **Kategori:** Klasik Türk Edebiyatı · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Y%C3%BCksek_%C3%96k%C3%A7eler) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Ömer Seyfettin
 
 Hatice Hanım, pek genç dul kalmış zengin bir hanımcağızdı. On üç yaşında iken altmış yaşında bir kocaya vardığı için "izdivaç" denen şeyden nefret etmişti. İşte hemen hemen on sene vardı ki, erkeğin hayali zihnine, romatizma, balgam, pamuk, vandoz, tentürdiyot yığınlarından yapılmış pis, abus, lanet bir heyulâ şeklinde gelirdi.
-"Gençler başkadır!"  diyenlere:
+"Gençler başkadır!" diyenlere:
 
 — Aman, aman! Onlar da bir gün olup ihtiyarlamazlar mı? Sonra dertlerini kim çeker?
 Diye haykırırdı.
@@ -48,7 +46,3 @@ Aşçı, işçi, artık eve ne kadar adam aldıysa, hepsi arsız, hırsız, yüz
 Benzine kan geldi. Vâkıâ yine, başı dönmeye başladı. Fakat sesi işitilmeyen ökçesiz terlik giydireceğini düşünerek doktora kendini göstermiyor:
 
 — Hiç olmazsa şimdi yüreğim rahat ya, diyordu.
-
-## Dipnotlar
-
-## Kaynakça

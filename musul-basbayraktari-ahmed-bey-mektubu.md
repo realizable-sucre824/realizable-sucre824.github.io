@@ -1,8 +1,6 @@
-# Musul Başbayraktarı Ahmed Bey Mektubu
+## Musul Başbayraktarı Ahmed Bey Mektubu
 
-**Müellif / Kaynak:** Ahmed Bey (Osmanlı Belgesi) · **Kategori:** Osmanlı Belgeleri ve Risaleler · **Asıl Nüsha:** [Türkçe Vikikaynak](https://tr.wikisource.org/wiki/Musul_Ba%C5%9Fbayraktar%C4%B1_Ahmed_Bey_Mektubu) · **Hukuki Statü:** Kamu Malı (5846 s. FSEK)
-
----
+Musul Başbayraktarı Ahmed Bey
 
 Cevâb-nâme-i mektub-i Ahmed Beg Mîr-liva-i Musul iştiyâk-nâme ez-canib-i Mevlânâ Fuzûlî-i Bagdadi rahimehu
 Şükr kim re'yümce devran etdi çarh-ı çenberî
