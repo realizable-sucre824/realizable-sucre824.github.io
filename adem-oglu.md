@@ -2,13 +2,24 @@
 
 Yunus Emre
 
-Miskin Âdem oğlanı, nefse zebun olmuşdur
+Miskin
+
+Âdem oğlanı, nefse zebun olmuşdur
+
 Hayvan canavar gibi, otlamağa kalmıştır
+
 Hergiz ölümün sanmaz, ölesi günin anmaz
+
 Bu dünyadan usanmaz, gaflet önin almışdur
+
 Oğlanlar öğüt almaz, yiğitler tevbe kılmaz
+
 Kocalar taat kılmaz, sarp rüzgâr olmuştur
+
 Beğler azdı yolundan, bilmez yoksul halinden
+
 Çıktı rahmet gölünden, nefs gölüne dalmışdur
+
 Yunus sözi alimden, zinhar olma zalimden
-Korkadurın ölümden,cümle doğan ölmüşdür.
+
+Korkadurın ölümden, cümle doğan ölmüşdür.
